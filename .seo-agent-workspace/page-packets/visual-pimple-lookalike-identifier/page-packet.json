@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "schemaVersion": "2.1.0",
+    "pageId": "P1-Visual-Lookalike-Identifier",
+    "cluster": "Pillar 1: AI Diagnostics & Visual Symptom Identification",
+    "createdDate": "2026-11-26",
+    "author": "MyMirror Clinical Editorial Team",
+    "reviewer": "Dr. Lipy Mehta, MD Dermatology",
+    "targetUrl": "https://mymirror.fit/acne/visual-pimple-identifier-bumps-on-face/",
+    "slug": "acne/visual-pimple-identifier-bumps-on-face",
+    "metaTitle": "Visual Pimple & Face Bump Identifier: What Are These Bumps On My Face? | MyMirror",
+    "metaDescription": "Struggling with small bumps on your face that won't go away? Learn how to tell apart fungal acne, closed comedones, milia, and deep pimples with our visual guide and free 60s AI face scan.",
+    "ogImage": "https://mymirror.fit/assets/types-of-acne.webp",
+    "twitterImage": "https://mymirror.fit/assets/types-of-acne.webp"
+  },
+  "primaryCta": {
+    "label": "Start Free 60s AI Face Scan",
+    "destination": "https://mymirror.fit/scan/",
+    "microcopy": "Upload a selfie in daylight • Instant zone-by-zone diagnosis"
+  },
+  "secondaryCta": {
+    "label": "Check Interactive Face Map",
+    "destination": "https://mymirror.fit/acne/face-map.html"
+  },
+  "sections": [
+    "trust-bar",
+    "hero",
+    "quick-triage",
+    "lookalike-breakdown",
+    "comparison-matrix",
+    "video-explainer",
+    "indian-skin-rules",
+    "pharmacy-solutions",
+    "ai-scan-banner",
+    "faqs",
+    "medical-references"
+  ]
+}
