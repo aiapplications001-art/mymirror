@@ -46,7 +46,7 @@
    - Blind Pimples / Deep Nodules (The Painful Under-Skin Volcanoes)
    - Sebaceous Hyperplasia (The Tiny Donut Bumps on Oily Skin)
 5. **Interactive Comparison Table (The Master Lookalike Matrix):** High-contrast, clean table.
-6. **Video Consultation Embed:** Dr. Dray breaking down Fungal Acne vs. Closed Comedones in plain language.
+6. **Video Consultation Embed:** Dr. Aleksandra Brown, DO, FAAD breaking down how to identify different types of skin bumps in plain language.
 7. **The "Don't Squeeze" Rule & The Indian Trap:** Why squeezing closed comedones or parlor cleanups cause dark PIH marks on Indian skin.
 8. **Real Pharmacy & OTC Product Guide:** Legitimate Indian pharmacy topicals (Nizral 2%, Sebogel 2%, Adaferin 0.1%, Aziderm 10%) with real images and zero catalog slop.
 9. **Interactive Mid-Page AI Diagnostic Inset:** Full-width Notion-style card routing to `/scan/`.
