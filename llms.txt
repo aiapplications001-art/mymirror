@@ -176,6 +176,10 @@ MyMirror publishes science-backed skincare guides for Indian users, covering acn
 
 ---
 
+## Seasonal Skincare Routines
+
+- [Winter Skincare Routine for Dry, Flaky Indian Skin](https://mymirror.fit/skincare-routines/winter-skincare-routine-for-dry-flaky-indian-skin/): Step-by-step morning and night routine for tight, flaky Indian winter skin with ceramide barrier science, dermatologist-backed product picks, and Indian climate tweaks
+
 ## AI Skin Analysis
 
 - [MyMirror AI Skin Scanner](https://face3layerscanner.onrender.com/): Free AI tool that analyses skin type, pore size, oiliness, and acne pattern from a photo
