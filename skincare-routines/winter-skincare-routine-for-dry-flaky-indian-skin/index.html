@@ -770,6 +770,29 @@
       display: flex; justify-content: space-between; align-items: center; gap: 6px;
     }
     .product-price { color: var(--success); }
+    .product-review-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--brand-dark);
+      background: var(--brand-light);
+      padding: 4px 8px;
+      border-radius: 6px;
+      margin-bottom: 8px;
+    }
+    .product-notes {
+      list-style: none;
+      margin: 0 0 10px;
+      padding: 0;
+      font-size: 12px;
+      color: var(--text-muted);
+      display: grid;
+      gap: 3px;
+    }
+    .product-notes li.pro { color: var(--success); font-weight: 600; }
+    .product-notes li.con { color: var(--text-light); }
 
     /* Video + Science Split */
     .video-container {
@@ -1295,7 +1318,13 @@
                 </div>
                 <div class="product-tag">Step 1 • Gentle Wash</div>
                 <div class="product-title">Cetaphil Gentle Skin Cleanser</div>
-                <p class="product-desc">Soap-free lotion wash with glycerin, vitamin B3, and B5 that cleanses without winter tightness.</p>
+                <div class="product-review-row"><span>★ 4.8 / 5 Derm Score</span><span>1 Clinical Review</span></div>
+                <p class="product-desc">Soap-free lotion wash with glycerin, vitamin B3, and B5. Dr. Lipy Mehta notes zero winter tightness after rinsing.</p>
+                <ul class="product-notes">
+                  <li class="pro">+ Non-foaming pH-gentle daily wash</li>
+                  <li class="pro">+ Glycerin + B3 shield delicate skin</li>
+                  <li class="con">- Too mild to remove waterproof eye makeup alone</li>
+                </ul>
               </div>
               <div class="product-meta">
                 <span>AM &amp; PM wash</span>
@@ -1310,7 +1339,13 @@
                 </div>
                 <div class="product-tag">Step 2 • Light Barrier Cream</div>
                 <div class="product-title">Minimalist 0.3% Ceramides</div>
-                <p class="product-desc">Fragrance-free cream with 5 ceramides and madecassoside for flaky yet breakout-prone cheeks.</p>
+                <div class="product-review-row"><span>★ 4.7 / 5 Derm Score</span><span>1 Clinical Review</span></div>
+                <p class="product-desc">Fragrance-free cream with 5 ceramides and madecassoside. Dr. Lipy Mehta recommends it for flaky yet breakout-prone cheeks.</p>
+                <ul class="product-notes">
+                  <li class="pro">+ 5 ceramides + calming madecassoside</li>
+                  <li class="pro">+ Breathable finish suits combo skin</li>
+                  <li class="con">- Too light alone on freezing northern nights</li>
+                </ul>
               </div>
               <div class="product-meta">
                 <span>Combo-dry skin</span>
@@ -1325,7 +1360,13 @@
                 </div>
                 <div class="product-tag">Step 2 • Everyday Rich Cream</div>
                 <div class="product-title">CeraVe Moisturising Cream</div>
-                <p class="product-desc">Three essential ceramides and hyaluronic acid in a soft matte finish that sits smoothly under SPF.</p>
+                <div class="product-review-row"><span>★ 4.9 / 5 Derm Score</span><span>1 Clinical Review</span></div>
+                <p class="product-desc">Three essential ceramides and hyaluronic acid. Dr. Lipy Mehta rates its soft matte barrier lock top tier under SPF.</p>
+                <ul class="product-notes">
+                  <li class="pro">+ Physiological 3-ceramide blend</li>
+                  <li class="pro">+ Non-greasy matte daytime wear</li>
+                  <li class="con">- Slightly pricier per gram than basic creams</li>
+                </ul>
               </div>
               <div class="product-meta">
                 <span>Flaky cheeks</span>
@@ -1340,7 +1381,13 @@
                 </div>
                 <div class="product-tag">Step 2 • Budget Pharmacy</div>
                 <div class="product-title">Venusia Max Intensive Cream</div>
-                <p class="product-desc">Four plant butters plus hyaluronic acid made for cold North Indian wind and rough cheeks.</p>
+                <div class="product-review-row"><span>★ 4.7 / 5 Derm Score</span><span>1 Clinical Review</span></div>
+                <p class="product-desc">Four plant butters plus hyaluronic acid. Dr. Lipy Mehta picks it as an accessible North Indian wind shield.</p>
+                <ul class="product-notes">
+                  <li class="pro">+ Four plant butters lock water fast</li>
+                  <li class="pro">+ Value-packed 150g pharmacy pack</li>
+                  <li class="con">- Can feel dense in warm daytime humidity</li>
+                </ul>
               </div>
               <div class="product-meta">
                 <span>Best value jar</span>
@@ -1355,7 +1402,13 @@
                 </div>
                 <div class="product-tag">Step 2 • Night SOS Balm</div>
                 <div class="product-title">Bioderma Atoderm Baume</div>
-                <p class="product-desc">Lipid-replenishing balm that calms stinging redness around nostrils and mouth overnight.</p>
+                <div class="product-review-row"><span>★ 4.9 / 5 Derm Score</span><span>1 Clinical Review</span></div>
+                <p class="product-desc">Lipid-replenishing balm that calms stinging redness around nostrils and mouth overnight per Dr. Lipy Mehta's clinical check.</p>
+                <ul class="product-notes">
+                  <li class="pro">+ Deep relief for cracked stinging cheeks</li>
+                  <li class="pro">+ Stops overnight nose-fold peeling</li>
+                  <li class="con">- Too rich for oily T-zones during daytime</li>
+                </ul>
               </div>
               <div class="product-meta">
                 <span>Severe flaking</span>
@@ -1370,7 +1423,13 @@
                 </div>
                 <div class="product-tag">Step 3 • Morning SPF</div>
                 <div class="product-title">Episoft AC Moisturiser SPF 30</div>
-                <p class="product-desc">Creamy moisturizer-sunscreen hybrid that glides smoothly with zero grey cast on brown skin.</p>
+                <div class="product-review-row"><span>★ 4.6 / 5 Derm Score</span><span>1 Clinical Review</span></div>
+                <p class="product-desc">Creamy moisturizer-sunscreen hybrid evaluated by Dr. Lipy Mehta for zero grey cast over dry brown skin.</p>
+                <ul class="product-notes">
+                  <li class="pro">+ Glides smoothly without catching flakes</li>
+                  <li class="pro">+ Zero grey cast on Indian skin tones</li>
+                  <li class="con">- SPF 30 suits indoor winter more than peak noon sun</li>
+                </ul>
               </div>
               <div class="product-meta">
                 <span>Winter day SPF</span>
@@ -1595,6 +1654,33 @@
           "highPrice": "699",
           "offerCount": 2,
           "availability": "https://schema.org/InStock"
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.8",
+          "bestRating": "5",
+          "worstRating": "1",
+          "reviewCount": 1
+        },
+        "review": {
+          "@type": "Review",
+          "author": { "@type": "Person", "name": "Dr. Lipy Mehta", "jobTitle": "Consultant Dermatologist, MD" },
+          "datePublished": "2026-11-30",
+          "reviewRating": { "@type": "Rating", "ratingValue": "4.8", "bestRating": "5", "worstRating": "1" },
+          "reviewBody": "Soap-free lotion wash with glycerin, vitamin B3, and B5 that cleanses winter skin with zero tightness.",
+          "positiveNotes": {
+            "@type": "ItemList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Non-foaming pH-gentle daily wash" },
+              { "@type": "ListItem", "position": 2, "name": "Glycerin and B3 shield delicate skin" }
+            ]
+          },
+          "negativeNotes": {
+            "@type": "ItemList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Too mild to remove waterproof eye makeup alone" }
+            ]
+          }
         }
       },
       {
@@ -1610,6 +1696,33 @@
           "highPrice": "599",
           "offerCount": 3,
           "availability": "https://schema.org/InStock"
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.7",
+          "bestRating": "5",
+          "worstRating": "1",
+          "reviewCount": 1
+        },
+        "review": {
+          "@type": "Review",
+          "author": { "@type": "Person", "name": "Dr. Lipy Mehta", "jobTitle": "Consultant Dermatologist, MD" },
+          "datePublished": "2026-11-30",
+          "reviewRating": { "@type": "Rating", "ratingValue": "4.7", "bestRating": "5", "worstRating": "1" },
+          "reviewBody": "Fragrance-free five-ceramide cream with madecassoside suited for flaky yet breakout-prone cheeks.",
+          "positiveNotes": {
+            "@type": "ItemList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "5 ceramides plus calming madecassoside" },
+              { "@type": "ListItem", "position": 2, "name": "Breathable finish suits combo skin" }
+            ]
+          },
+          "negativeNotes": {
+            "@type": "ItemList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Too light alone on freezing northern nights" }
+            ]
+          }
         }
       },
       {
@@ -1625,6 +1738,33 @@
           "highPrice": "1450",
           "offerCount": 2,
           "availability": "https://schema.org/InStock"
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "bestRating": "5",
+          "worstRating": "1",
+          "reviewCount": 1
+        },
+        "review": {
+          "@type": "Review",
+          "author": { "@type": "Person", "name": "Dr. Lipy Mehta", "jobTitle": "Consultant Dermatologist, MD" },
+          "datePublished": "2026-11-30",
+          "reviewRating": { "@type": "Rating", "ratingValue": "4.9", "bestRating": "5", "worstRating": "1" },
+          "reviewBody": "Balanced three-ceramide and hyaluronic acid barrier cream offering non-greasy daytime comfort under SPF.",
+          "positiveNotes": {
+            "@type": "ItemList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Physiological 3-ceramide blend" },
+              { "@type": "ListItem", "position": 2, "name": "Non-greasy matte daytime wear" }
+            ]
+          },
+          "negativeNotes": {
+            "@type": "ItemList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Slightly pricier per gram than basic creams" }
+            ]
+          }
         }
       },
       {
@@ -1640,6 +1780,33 @@
           "highPrice": "620",
           "offerCount": 3,
           "availability": "https://schema.org/InStock"
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.7",
+          "bestRating": "5",
+          "worstRating": "1",
+          "reviewCount": 1
+        },
+        "review": {
+          "@type": "Review",
+          "author": { "@type": "Person", "name": "Dr. Lipy Mehta", "jobTitle": "Consultant Dermatologist, MD" },
+          "datePublished": "2026-11-30",
+          "reviewRating": { "@type": "Rating", "ratingValue": "4.7", "bestRating": "5", "worstRating": "1" },
+          "reviewBody": "Accessible pharmacy cream packed with four plant butters to shield dry cheeks from cold North Indian wind.",
+          "positiveNotes": {
+            "@type": "ItemList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Four plant butters lock water fast" },
+              { "@type": "ListItem", "position": 2, "name": "Value-packed 150g pharmacy pack" }
+            ]
+          },
+          "negativeNotes": {
+            "@type": "ItemList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Can feel dense in warm daytime humidity" }
+            ]
+          }
         }
       },
       {
@@ -1655,6 +1822,33 @@
           "highPrice": "1699",
           "offerCount": 2,
           "availability": "https://schema.org/InStock"
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "bestRating": "5",
+          "worstRating": "1",
+          "reviewCount": 1
+        },
+        "review": {
+          "@type": "Review",
+          "author": { "@type": "Person", "name": "Dr. Lipy Mehta", "jobTitle": "Consultant Dermatologist, MD" },
+          "datePublished": "2026-11-30",
+          "reviewRating": { "@type": "Rating", "ratingValue": "4.9", "bestRating": "5", "worstRating": "1" },
+          "reviewBody": "Rich lipid-replenishing balm that calms stinging winter redness around nostrils and mouth overnight.",
+          "positiveNotes": {
+            "@type": "ItemList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Deep relief for cracked stinging cheeks" },
+              { "@type": "ListItem", "position": 2, "name": "Stops overnight nose-fold peeling" }
+            ]
+          },
+          "negativeNotes": {
+            "@type": "ItemList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Too rich for oily T-zones during daytime" }
+            ]
+          }
         }
       },
       {
@@ -1670,6 +1864,33 @@
           "highPrice": "580",
           "offerCount": 3,
           "availability": "https://schema.org/InStock"
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.6",
+          "bestRating": "5",
+          "worstRating": "1",
+          "reviewCount": 1
+        },
+        "review": {
+          "@type": "Review",
+          "author": { "@type": "Person", "name": "Dr. Lipy Mehta", "jobTitle": "Consultant Dermatologist, MD" },
+          "datePublished": "2026-11-30",
+          "reviewRating": { "@type": "Rating", "ratingValue": "4.6", "bestRating": "5", "worstRating": "1" },
+          "reviewBody": "Creamy moisturizer-sunscreen hybrid that glides over dry patches with zero grey cast on brown skin.",
+          "positiveNotes": {
+            "@type": "ItemList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Glides smoothly without catching flakes" },
+              { "@type": "ListItem", "position": 2, "name": "Zero grey cast on Indian skin tones" }
+            ]
+          },
+          "negativeNotes": {
+            "@type": "ItemList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "SPF 30 suits indoor winter more than peak noon sun" }
+            ]
+          }
         }
       }
     ]
