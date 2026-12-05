@@ -22,10 +22,11 @@
   <meta name="twitter:description" content="Dermatologist guide to the best micellar waters for acne-prone skin in India. Bioderma Sebium, Simple, and Garnier compared for oily pores, breakouts, and double cleansing.">
   <meta name="twitter:image" content="https://mymirror.fit/assets/images/micellar-water-india-twitter.jpg">
 
-  <!-- Google Fonts -->
+  <!-- Google Fonts (Non-blocking & trimmed to active weights) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Kantumruy+Pro:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Kantumruy+Pro:wght@400;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Kantumruy+Pro:wght@400;600;700&display=swap" rel="stylesheet"></noscript>
 
   <!-- Structured Data: MedicalWebPage, BreadcrumbList, VideoObject (x2), FAQPage -->
   <script type="application/ld+json">
@@ -725,13 +726,49 @@
       margin-bottom: 0.85rem;
       background: #000;
     }
-    .video-wrapper iframe {
+    .video-wrapper iframe,
+    .yt-facade {
       position: absolute;
       top: 0;
       left: 0;
       width: 100%;
       height: 100%;
       border: 0;
+    }
+    .yt-facade {
+      padding: 0;
+      background: #000;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .yt-facade img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.9;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+    .yt-facade:hover img {
+      opacity: 1;
+      transform: scale(1.02);
+    }
+    .yt-play-btn {
+      position: absolute;
+      width: 64px;
+      height: 44px;
+      background: rgba(236, 97, 14, 0.95);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    .yt-facade:hover .yt-play-btn {
+      transform: scale(1.06);
+      background: var(--brand-dark);
     }
     .video-title {
       font-size: 0.95rem;
@@ -890,7 +927,7 @@
   <!-- Site Header -->
   <header class="site-header">
     <a href="https://mymirror.fit/">
-      <img src="/assets/logo-v4.png" alt="MyMirror - Dermatology & Skin Intelligence">
+      <img src="/assets/logo-v4.png" alt="MyMirror - Dermatology & Skin Intelligence" width="124" height="34" decoding="async" fetchpriority="high">
     </a>
     <a href="https://mymirror.fit/scan/" class="scan-btn">Free Skin Analysis &rarr;</a>
   </header>
@@ -999,7 +1036,7 @@
         <!-- Figure 1: Scientific Diagram of Micelles & Dissolution -->
         <figure class="media-block">
           <picture>
-            <source srcset="/assets/images/micellar-water-cleansing-mechanism-diagram.webp" type="image/webp">
+            <source srcset="/acne/best-micellar-water-for-acne-prone-skin-india/images/micellar-water-cleansing-mechanism-diagram-800w.webp" type="image/webp">
             <img loading="lazy" decoding="async" src="/assets/images/micellar-water-cleansing-mechanism-diagram.jpg" alt="Scientific diagram showing how micelle molecules dissolve lipophilic sebum and sunscreen" width="800" height="450">
           </picture>
           <figcaption class="media-caption">
@@ -1056,7 +1093,7 @@
         <!-- Figure 2: Cotton Pad Application Technique -->
         <figure class="media-block">
           <picture>
-            <source srcset="/assets/images/toner-cotton-pad-application.webp" type="image/webp">
+            <source srcset="/acne/best-micellar-water-for-acne-prone-skin-india/images/toner-cotton-pad-application-800w.webp" type="image/webp">
             <img loading="lazy" decoding="async" src="/assets/images/toner-cotton-pad-application.jpg" alt="Gentle cotton pad application technique for acne-prone Indian skin" width="800" height="450">
           </picture>
           <figcaption class="media-caption">
@@ -1085,7 +1122,7 @@
         <!-- Figure 3: Clinical Bottles Lineup (Placed here in content, NOT in hero banner) -->
         <figure class="media-block">
           <picture>
-            <source srcset="/assets/images/micellar-water-india-og.webp" type="image/webp">
+            <source srcset="/acne/best-micellar-water-for-acne-prone-skin-india/images/micellar-water-india-og-800w.webp" type="image/webp">
             <img loading="lazy" decoding="async" src="/assets/images/micellar-water-india-og.jpg" alt="Clinical bottles of micellar cleansing water tested for acne-prone Indian skin" width="800" height="450">
           </picture>
           <figcaption class="media-caption">
@@ -1390,7 +1427,7 @@
         <!-- Figure 4: Micellar Ingredients Comparison Guide -->
         <figure class="media-block">
           <picture>
-            <source srcset="/assets/images/micellar-water-ingredients-comparison-guide.webp" type="image/webp">
+            <source srcset="/acne/best-micellar-water-for-acne-prone-skin-india/images/micellar-water-ingredients-comparison-guide-800w.webp" type="image/webp">
             <img loading="lazy" decoding="async" src="/assets/images/micellar-water-ingredients-comparison-guide.jpg" alt="Comparison infographic showing pore-safe aqueous micellar water vs pore-clogging bi-phase oils" width="800" height="450">
           </picture>
           <figcaption class="media-caption">
@@ -1401,7 +1438,7 @@
         <!-- Figure 5: Pore Anatomy Diagram -->
         <figure class="media-block">
           <picture>
-            <source srcset="/assets/images/non-comedogenic-pore-clogging-diagram.webp" type="image/webp">
+            <source srcset="/acne/best-micellar-water-for-acne-prone-skin-india/images/non-comedogenic-pore-clogging-diagram-800w.webp" type="image/webp">
             <img loading="lazy" decoding="async" src="/assets/images/non-comedogenic-pore-clogging-diagram.jpg" alt="Anatomy of a clogged pore vs clean follicular canal" width="800" height="450">
           </picture>
           <figcaption class="media-caption">
@@ -1430,7 +1467,7 @@
         <!-- Figure 6: Double Cleansing Routine Hero Visual -->
         <figure class="media-block">
           <picture>
-            <source srcset="/assets/images/double-cleansing-hero.webp" type="image/webp">
+            <source srcset="/acne/best-micellar-water-for-acne-prone-skin-india/images/double-cleansing-hero-800w.webp" type="image/webp">
             <img loading="lazy" decoding="async" src="/assets/images/double-cleansing-hero.jpg" alt="Double cleansing routine for acne-prone skin in India" width="800" height="450">
           </picture>
           <figcaption class="media-caption">
@@ -1471,7 +1508,7 @@
         <!-- Figure 7: Hard Water Skin Barrier Damage Visual -->
         <figure class="media-block">
           <picture>
-            <source srcset="/assets/images/hard-water-skin-barrier-damage-india.webp" type="image/webp">
+            <source srcset="/acne/best-micellar-water-for-acne-prone-skin-india/images/hard-water-skin-barrier-damage-india-800w.webp" type="image/webp">
             <img loading="lazy" decoding="async" src="/assets/images/hard-water-skin-barrier-damage-india.jpg" alt="Hard tap water damage and soap scum on Indian skin barrier" width="800" height="450">
           </picture>
           <figcaption class="media-caption">
@@ -1492,13 +1529,12 @@
           <!-- Video 1: Dr Dray -->
           <div class="video-card">
             <div class="video-wrapper">
-              <iframe
-                src="https://www.youtube-nocookie.com/embed/hp_i91SsAbU"
-                title="Dr Dray on Micellar Water vs Cleansing Oil"
-                loading="lazy"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowfullscreen>
-              </iframe>
+              <button type="button" class="yt-facade" data-yt-id="hp_i91SsAbU" aria-label="Play video: Dr Dray on Micellar Water vs Cleansing Oil">
+                <img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/hp_i91SsAbU/hqdefault.jpg" alt="Dr Dray on Micellar Water vs Cleansing Oil video thumbnail" width="480" height="360">
+                <span class="yt-play-btn" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="#FFFFFF"><path d="M8 5v14l11-7z"/></svg>
+                </span>
+              </button>
             </div>
             <div class="video-title">Micellar Water vs Cleansing Oil: Why I Don't Use Micellar Water</div>
             <div class="video-desc">Dr. Andrea Suarez (Dr. Dray) explains why surfactants left on the skin cause barrier irritation, the danger of cotton pad friction, and how to use micellar water safely.</div>
@@ -1507,13 +1543,12 @@
           <!-- Video 2: Dr Aanchal Panth -->
           <div class="video-card">
             <div class="video-wrapper">
-              <iframe
-                src="https://www.youtube-nocookie.com/embed/-MkjeHYFj1Q"
-                title="Dr Aanchal Panth MD on Damaged Skin Barrier and Cleansers"
-                loading="lazy"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowfullscreen>
-              </iframe>
+              <button type="button" class="yt-facade" data-yt-id="-MkjeHYFj1Q" aria-label="Play video: Dr Aanchal Panth MD on Damaged Skin Barrier and Cleansers">
+                <img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/-MkjeHYFj1Q/hqdefault.jpg" alt="Dr Aanchal Panth MD on Damaged Skin Barrier and Cleansers video thumbnail" width="480" height="360">
+                <span class="yt-play-btn" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="#FFFFFF"><path d="M8 5v14l11-7z"/></svg>
+                </span>
+              </button>
             </div>
             <div class="video-title">Damaged Skin Barrier: Face Wash, Serums & Protection</div>
             <div class="video-desc">Dermatologist Dr. Aanchal Panth MD breaks down how harsh cleansers and aggressive rubbing damage Indian skin, and how to cleanse without stripping.</div>
@@ -1694,7 +1729,7 @@
     </p>
   </footer>
 
-  <!-- Accordion Toggle Script -->
+  <!-- Accordion Toggle & Click-to-Load Video Script -->
   <script>
     document.querySelectorAll('.faq-question').forEach(button => {
       button.addEventListener('click', () => {
@@ -1704,6 +1739,18 @@
         if (!isActive) {
           item.classList.add('active');
         }
+      });
+    });
+
+    document.querySelectorAll('.yt-facade').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const id = btn.getAttribute('data-yt-id');
+        const iframe = document.createElement('iframe');
+        iframe.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1';
+        iframe.title = btn.getAttribute('aria-label') || 'Dermatologist Video';
+        iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+        iframe.allowFullscreen = true;
+        btn.replaceWith(iframe);
       });
     });
   </script>
