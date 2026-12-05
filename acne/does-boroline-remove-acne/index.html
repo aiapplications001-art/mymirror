@@ -1447,6 +1447,192 @@
         padding-bottom: 60px;
       }
     }
+
+    /* Interactive Tools: Spot Triage & Cabinet Showdown */
+    .interactive-lab {
+      background: var(--surface-subtle);
+      border: 1.5px solid var(--border);
+      border-radius: 18px;
+      padding: 1.75rem;
+      margin: 1.5rem 0;
+      box-shadow: 0 6px 20px rgba(17, 24, 39, 0.04);
+    }
+    .lab-group-label {
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-light);
+      margin-bottom: 0.6rem;
+      display: block;
+    }
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin-bottom: 1.25rem;
+    }
+    .lab-pill {
+      appearance: none;
+      background: #FFFFFF;
+      border: 1.5px solid var(--border);
+      color: var(--text);
+      font-family: var(--font-body);
+      font-size: 0.86rem;
+      font-weight: 600;
+      padding: 0.52rem 0.95rem;
+      border-radius: 9999px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .lab-pill:hover {
+      border-color: var(--brand);
+      background: var(--brand-light);
+    }
+    .lab-pill.active {
+      background: var(--brand);
+      border-color: var(--brand);
+      color: #FFFFFF;
+      box-shadow: 0 4px 10px rgba(236, 97, 14, 0.22);
+    }
+    .triage-verdict {
+      background: #FFFFFF;
+      border: 1.5px solid var(--border);
+      border-left: 6px solid #DC2626;
+      border-radius: 14px;
+      padding: 1.35rem 1.5rem;
+      transition: border-color 0.2s ease;
+    }
+    .triage-verdict.tone-red { border-left-color: #DC2626; }
+    .triage-verdict.tone-amber { border-left-color: #D97706; }
+    .triage-verdict.tone-green { border-left-color: #16A34A; }
+    .verdict-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 0.3rem 0.75rem;
+      border-radius: 9999px;
+      margin-bottom: 0.65rem;
+    }
+    .tone-red .verdict-badge { background: #FEE2E2; color: #991B1B; }
+    .tone-amber .verdict-badge { background: #FEF3C7; color: #92400E; }
+    .tone-green .verdict-badge { background: #DCFCE7; color: #166534; }
+    .verdict-title {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 0.45rem;
+    }
+    .verdict-why {
+      font-size: 0.94rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin-bottom: 1rem;
+    }
+    .verdict-swap {
+      background: var(--surface-alt);
+      border-radius: 10px;
+      padding: 0.9rem 1.1rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-size: 0.88rem;
+    }
+    .verdict-swap a {
+      color: var(--brand-dark);
+      font-weight: 700;
+      text-decoration: underline;
+    }
+    .showdown-selectors {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      gap: 0.85rem;
+      align-items: center;
+      margin-bottom: 1.25rem;
+    }
+    .showdown-select {
+      width: 100%;
+      padding: 0.65rem 0.9rem;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      background: #FFFFFF;
+      font-family: var(--font-body);
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text);
+      cursor: pointer;
+    }
+    .showdown-vs {
+      font-family: var(--font-display);
+      font-weight: 800;
+      color: var(--brand);
+      font-size: 1rem;
+      text-align: center;
+    }
+    .showdown-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+    .showdown-card {
+      background: #FFFFFF;
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 1.25rem;
+    }
+    .showdown-card h3 {
+      font-size: 1.12rem;
+      margin-bottom: 0.25rem;
+      color: var(--text);
+    }
+    .showdown-sub {
+      font-size: 0.8rem;
+      color: var(--text-light);
+      margin-bottom: 0.9rem;
+      font-weight: 600;
+    }
+    .metric-row {
+      margin-bottom: 0.75rem;
+    }
+    .metric-top {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 0.3rem;
+      color: var(--text);
+    }
+    .meter-track {
+      height: 8px;
+      background: #F3F4F6;
+      border-radius: 9999px;
+      overflow: hidden;
+    }
+    .meter-fill {
+      height: 100%;
+      border-radius: 9999px;
+      transition: width 0.25s ease;
+    }
+    .showdown-facts {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+      border-top: 1px solid var(--border);
+      padding-top: 0.75rem;
+      margin-top: 0.75rem;
+    }
+    .showdown-facts div { margin-bottom: 0.35rem; }
+    @media (max-width: 768px) {
+      .interactive-lab { padding: 1.2rem; }
+      .showdown-selectors, .showdown-grid { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
@@ -1462,7 +1648,7 @@
           <li><a href="https://mymirror.fit/skin-analysis/what-is-wrong-with-my-skin/" class="nav-link">Face Map</a></li>
         </ul>
       </nav>
-      <a href="https://mymirror.fit/skin-analysis/" class="header-btn">Scan Skin Free</a>
+      <a href="https://mymirror.fit/scan/" class="header-btn">Scan Skin Free</a>
     </div>
   </header>
 
@@ -1475,6 +1661,8 @@
       <a href="#occlusion-trap" class="toc-link">The Biological Trap</a>
       <a href="#picked-pimple" class="toc-link">The Picked-Pimple Paradox</a>
       <a href="#safe-rules" class="toc-link">Safe vs Unsafe Rules</a>
+      <a href="#boroline-triage" class="toc-link">Spot Triage Tool</a>
+      <a href="#cabinet-showdown" class="toc-link">Cabinet Showdown</a>
       <a href="#expert-video" class="toc-link">Dermatologist Video</a>
       <a href="#recovery-kit" class="toc-link">3-Step Clear Skin Kit</a>
       <a href="#comparison-matrix" class="toc-link">Boroline vs Actives</a>
@@ -1723,6 +1911,78 @@
           </div>
         </section>
 
+        <!-- Section 4B: Interactive Spot & Barrier Triage Tool -->
+        <section id="boroline-triage" class="content-section">
+          <span class="section-num">Interactive Tool · Spot Check</span>
+          <h2 class="section-heading">Should I Put Boroline on This? (60-Second Triage)</h2>
+          <p>Before opening the green tube tonight, tap what is on your skin and your local climate to see whether Boroline will heal the spot or trigger new breakouts.</p>
+
+          <div class="interactive-lab" aria-label="Boroline Spot Triage Tool">
+            <span class="lab-group-label">1. What are you looking at on your face?</span>
+            <div class="pill-row" id="triage-spot-pills">
+              <button type="button" class="lab-pill active" data-spot="red_pimple">Unpopped Red / Blind Pimple</button>
+              <button type="button" class="lab-pill" data-spot="popped_sore">Just Popped / Raw Sore</button>
+              <button type="button" class="lab-pill" data-spot="dry_scab">Dry Healing Scab</button>
+              <button type="button" class="lab-pill" data-spot="brown_mark">Brown Spot (PIH)</button>
+              <button type="button" class="lab-pill" data-spot="retinoid_peel">Tretinoin / Adapalene Peeling</button>
+              <button type="button" class="lab-pill" data-spot="tiny_bumps">Tiny Itchy Forehead Bumps</button>
+            </div>
+
+            <span class="lab-group-label">2. Your skin type &amp; climate</span>
+            <div class="pill-row" id="triage-skin-pills">
+              <button type="button" class="lab-pill active" data-skin="oily">Oily / Humid Weather</button>
+              <button type="button" class="lab-pill" data-skin="combo">Acne-Prone Combination</button>
+              <button type="button" class="lab-pill" data-skin="dry">Dry / North Indian Winter</button>
+            </div>
+
+            <div id="triage-output" class="triage-verdict tone-red" aria-live="polite">
+              <span class="verdict-badge" id="triage-badge">🔴 STOP — Do Not Apply</span>
+              <div class="verdict-title" id="triage-title">Boroline will trap bacteria and worsen this red pimple</div>
+              <p class="verdict-why" id="triage-why">Petrolatum, paraffin wax, and lanolin form an airtight seal over the intact pore. Because Cutibacterium acnes thrives without oxygen, occluding an unpopped bump makes inflammation deeper and delays flattening.</p>
+              <div class="verdict-swap" id="triage-swap">
+                <span><strong>Apply tonight instead:</strong> Use a breathable hydrocolloid patch or 2.5% Benzoyl Peroxide spot treatment.</span>
+                <a href="https://mymirror.fit/acne/best-pimple-patch-india/">See Best Pimple Patches &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 4C: Interactive Indian Bathroom-Cabinet Showdown -->
+        <section id="cabinet-showdown" class="content-section">
+          <span class="section-num">Interactive Comparison · Household Staples</span>
+          <h2 class="section-heading">The Indian Bathroom-Cabinet Showdown</h2>
+          <p>Indian households rarely compare Boroline against Western balms—they reach for <strong>Vaseline, BoroPlus, Lacto Calamine, or a Pimple Patch</strong>. Pick any two below to compare pore safety and fungal acne risk side-by-side.</p>
+
+          <div class="interactive-lab" aria-label="Indian Household Skincare Comparison">
+            <div class="pill-row" id="showdown-presets" style="margin-bottom: 1rem;">
+              <button type="button" class="lab-pill active" data-pair="boroline,vaseline">Boroline vs Vaseline</button>
+              <button type="button" class="lab-pill" data-pair="boroline,boroplus">Boroline vs BoroPlus</button>
+              <button type="button" class="lab-pill" data-pair="boroline,lactocalamine">Boroline vs Lacto Calamine</button>
+              <button type="button" class="lab-pill" data-pair="boroline,patch">Boroline vs Pimple Patch</button>
+            </div>
+
+            <div class="showdown-selectors">
+              <select id="cmp-left" class="showdown-select" aria-label="First household product">
+                <option value="boroline" selected>Boroline Antiseptic Cream</option>
+                <option value="vaseline">Vaseline Petroleum Jelly</option>
+                <option value="boroplus">BoroPlus Antiseptic Cream</option>
+                <option value="lactocalamine">Lacto Calamine Oil Balance</option>
+                <option value="patch">Hydrocolloid Pimple Patch</option>
+              </select>
+              <div class="showdown-vs">VS</div>
+              <select id="cmp-right" class="showdown-select" aria-label="Second household product">
+                <option value="boroline">Boroline Antiseptic Cream</option>
+                <option value="vaseline" selected>Vaseline Petroleum Jelly</option>
+                <option value="boroplus">BoroPlus Antiseptic Cream</option>
+                <option value="lactocalamine">Lacto Calamine Oil Balance</option>
+                <option value="patch">Hydrocolloid Pimple Patch</option>
+              </select>
+            </div>
+
+            <div class="showdown-grid" id="showdown-cards"></div>
+          </div>
+        </section>
+
         <!-- Section 5: Video Breakdown -->
         <section id="expert-video" class="content-section">
           <span class="section-num">Section 05</span>
@@ -1772,7 +2032,7 @@
                 </div>
                 <p class="product-desc">Unlike petrolatum which sits on top of pores, Salicylic Acid is oil-soluble (lipophilic). It cuts straight through surface grease, dissolving trapped keratin and sebum plugs deep inside the pore lining.</p>
                 <div class="product-action-row">
-                  <a href="https://mymirror.fit/skin-analysis/" class="product-cta-btn">Check If Suitable For You</a>
+                  <a href="https://mymirror.fit/scan/" class="product-cta-btn">Check If Suitable For You</a>
                   <span style="font-size: 0.8rem; color: var(--text-light);">Use 1x daily at night</span>
                 </div>
               </div>
@@ -1793,7 +2053,7 @@
                 </div>
                 <p class="product-desc">Azelaic Acid delivers all the anti-inflammatory benefits people seek from Zinc Oxide, but in a non-comedogenic gel vehicle. It suppresses C. acnes bacteria and prevents post-acne dark marks (PIH) on Indian skin.</p>
                 <div class="product-action-row">
-                  <a href="https://mymirror.fit/skin-analysis/" class="product-cta-btn">Check If Suitable For You</a>
+                  <a href="https://mymirror.fit/scan/" class="product-cta-btn">Check If Suitable For You</a>
                   <span style="font-size: 0.8rem; color: var(--text-light);">Apply thin layer on active bumps</span>
                 </div>
               </div>
@@ -1814,7 +2074,7 @@
                 </div>
                 <p class="product-desc">Instead of sealing pores with paraffin, Sebamed Gel hydrates with pure Hyaluronic acid, Allantoin, and Panthenol. Formulated without oils, fragrance, or emulsifiers at biological skin pH 5.5.</p>
                 <div class="product-action-row">
-                  <a href="https://mymirror.fit/skin-analysis/" class="product-cta-btn">Check If Suitable For You</a>
+                  <a href="https://mymirror.fit/scan/" class="product-cta-btn">Check If Suitable For You</a>
                   <span style="font-size: 0.8rem; color: var(--text-light);">Apply morning &amp; night</span>
                 </div>
               </div>
@@ -1963,7 +2223,7 @@
           <div class="scan-card-icon">🔬</div>
           <div class="scan-card-title">Confused by Breakouts?</div>
           <p class="scan-card-desc">Take our free 60-second AI skin analysis to find the right non-comedogenic routine for your exact acne type.</p>
-          <a href="https://mymirror.fit/skin-analysis/" class="scan-card-btn">Analyze My Skin Free</a>
+          <a href="https://mymirror.fit/scan/" class="scan-card-btn">Analyze My Skin Free</a>
         </div>
 
         <!-- Quick Jump TOC Widget -->
@@ -1976,6 +2236,8 @@
             <li class="sidebar-toc-item"><a href="#occlusion-trap">⚠️ The Biological Trap</a></li>
             <li class="sidebar-toc-item"><a href="#picked-pimple">🩹 The Picked-Pimple Paradox</a></li>
             <li class="sidebar-toc-item"><a href="#safe-rules">🛡️ Safe vs Unsafe Rules</a></li>
+            <li class="sidebar-toc-item"><a href="#boroline-triage">🔬 Spot Triage Tool</a></li>
+            <li class="sidebar-toc-item"><a href="#cabinet-showdown">⚖️ Cabinet Showdown</a></li>
             <li class="sidebar-toc-item"><a href="#expert-video">🎥 Dermatologist Video</a></li>
             <li class="sidebar-toc-item"><a href="#recovery-kit">🧴 3-Step Clear Skin Kit</a></li>
             <li class="sidebar-toc-item"><a href="#comparison-matrix">📊 Boroline vs Actives</a></li>
@@ -2005,7 +2267,7 @@
   <div class="mobile-sticky-bar">
     <div class="mobile-sticky-inner">
       <div class="mobile-sticky-text">Tired of pore-clogging home remedies?<br><span style="color: var(--brand); font-weight: 500;">Free 60-Sec Skin Analysis</span></div>
-      <a href="https://mymirror.fit/skin-analysis/" class="mobile-sticky-btn">Scan Skin</a>
+      <a href="https://mymirror.fit/scan/" class="mobile-sticky-btn">Scan Skin</a>
     </div>
   </div>
 
@@ -2036,6 +2298,194 @@
       </div>
     </div>
   </footer>
+
+  <script>
+    (function() {
+      const triageData = {
+        red_pimple: {
+          tone: 'tone-red',
+          badge: '🔴 STOP — Do Not Apply',
+          title: 'Boroline will trap bacteria and worsen this red pimple',
+          why: 'Petrolatum, paraffin wax, and lanolin form an airtight seal over the intact pore. Because Cutibacterium acnes thrives without oxygen, occluding an unpopped bump makes inflammation deeper and delays flattening.',
+          swapText: 'Use a breathable hydrocolloid pimple patch or 2.5% Benzoyl Peroxide spot treatment.',
+          swapUrl: 'https://mymirror.fit/acne/best-pimple-patch-india/',
+          swapLabel: 'See Best Pimple Patches →'
+        },
+        popped_sore: {
+          tone: 'tone-amber',
+          badge: '🟡 Better Swap Available',
+          title: 'Works as wound ointment, but traps leftover pus if applied too thick',
+          why: 'Zinc oxide calms the raw epidermis you just popped, which is why people think it "healed" the bump. However, Boroline\'s heavy lanolin and wax base does not absorb exudate and can clog surrounding pores.',
+          swapText: 'Stick a plain hydrocolloid patch over an open whitehead to drain fluid cleanly overnight.',
+          swapUrl: 'https://mymirror.fit/acne/best-pimple-patch-india/',
+          swapLabel: 'Hydrocolloid Patch Guide →'
+        },
+        dry_scab: {
+          tone: 'tone-green',
+          badge: '🟢 Micro-Dab Approved',
+          title: 'Pinhead-sized dab ONLY on a flat, healing crust',
+          why: 'Once inflammation is gone and only a dry flaky scab remains, a microscopic dab strictly on the scab prevents cracking and stops finger-picking. Never smear it beyond the scab border.',
+          swapText: 'Prefer an oil-free barrier moisturizer if surrounding skin is oily.',
+          swapUrl: 'https://mymirror.fit/acne/acnemoist-cream-vs-acnestar-cream-india/',
+          swapLabel: 'Acnemoist vs Acnestar Guide →'
+        },
+        brown_mark: {
+          tone: 'tone-red',
+          badge: '🔴 Ineffective — Zero Pigment Action',
+          title: 'Boroline cannot fade dark acne marks (PIH)',
+          why: 'Post-inflammatory hyperpigmentation sits in deeper melanin pathways. Boroline contains zero tyrosinase inhibitors (like Azelaic Acid, Niacinamide, or Tranexamic Acid)—smearing it over dark spots only risks new closed comedones.',
+          swapText: 'Use Azelaic Acid 10–15% gel + daily SPF 50 to fade brown spots safely.',
+          swapUrl: 'https://mymirror.fit/acne/pie-vs-pih-indian-skin/',
+          swapLabel: 'Read PIE vs PIH Guide →'
+        },
+        retinoid_peel: {
+          tone: 'tone-amber',
+          badge: '🟡 Lips & Corners Only — Not Full Face',
+          title: 'Safe on lip borders, risky over acne-prone cheeks',
+          why: 'While petrolatum blocks transepidermal water loss on cracking lip corners, Boroline\'s heavy paraffin + lanolin base triggers clogged pores across retinoid-treated cheeks and chin.',
+          swapText: 'Switch to a ceramide or panthenol barrier moisturizer built for retinoid peeling.',
+          swapUrl: 'https://mymirror.fit/acne/tretinoin-peeling-barrier-recovery-protocol-india/',
+          swapLabel: 'Tretinoin Barrier Protocol →'
+        },
+        tiny_bumps: {
+          tone: 'tone-red',
+          badge: '🔴 DANGER — Fungal Acne Trigger',
+          title: 'Lanolin and fatty esters accelerate Malassezia bumps',
+          why: 'Clustered itchy forehead or hairline bumps are often Malassezia folliculitis (fungal acne), not bacterial pimples. Heavy waxy ointments trap sweat and feed yeast overgrowth rapidly.',
+          swapText: 'Stop all occlusives and check a Malassezia-safe ketoconazole protocol.',
+          swapUrl: 'https://mymirror.fit/acne/fungal-acne-malassezia-folliculitis-treatment-india/',
+          swapLabel: 'Fungal Acne Protocol →'
+        }
+      };
+
+      const skinNotes = {
+        oily: ' In hot/humid Indian weather, heavy waxes trap sweat twice as fast.',
+        combo: ' Keep heavy occlusives strictly off your T-zone (forehead, nose, chin).',
+        dry: ' Even in dry winter air, use a non-comedogenic ceramide lotion on acne zones instead of Boroline.'
+      };
+
+      let curSpot = 'red_pimple';
+      let curSkin = 'oily';
+
+      function renderTriage() {
+        const d = triageData[curSpot];
+        const box = document.getElementById('triage-output');
+        if (!box) return;
+        let tone = d.tone;
+        if (curSpot === 'dry_scab' && curSkin === 'oily') tone = 'tone-amber';
+        box.className = 'triage-verdict ' + tone;
+        document.getElementById('triage-badge').textContent =
+          (curSpot === 'dry_scab' && curSkin === 'oily') ? '🟡 Tiny Pinhead Only (Oily Skin)' : d.badge;
+        document.getElementById('triage-title').textContent = d.title;
+        document.getElementById('triage-why').textContent = d.why + skinNotes[curSkin];
+        document.getElementById('triage-swap').innerHTML =
+          '<span><strong>Apply tonight instead:</strong> ' + d.swapText + '</span>' +
+          '<a href="' + d.swapUrl + '">' + d.swapLabel + '</a>';
+      }
+
+      document.querySelectorAll('#triage-spot-pills .lab-pill').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#triage-spot-pills .lab-pill').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          curSpot = btn.dataset.spot;
+          renderTriage();
+        });
+      });
+
+      document.querySelectorAll('#triage-skin-pills .lab-pill').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#triage-skin-pills .lab-pill').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          curSkin = btn.dataset.skin;
+          renderTriage();
+        });
+      });
+
+      const cabinet = {
+        boroline: {
+          name: 'Boroline Antiseptic Cream',
+          sub: 'Zinc Oxide + Boric Acid in Petrolatum/Lanolin',
+          clogPct: 90, clogLabel: 'Very High', clogColor: '#DC2626',
+          faPct: 15, faLabel: 'Unsafe (Lanolin)', faColor: '#DC2626',
+          best: 'Chapped lips, cracked heels, tiny dry healed scabs.',
+          mistake: 'Using as an overnight face cream or over active pimples.'
+        },
+        vaseline: {
+          name: 'Vaseline Petroleum Jelly',
+          sub: '100% Triple-Purified White Petrolatum',
+          clogPct: 65, clogLabel: 'Moderate-High (Occlusive)', clogColor: '#D97706',
+          faPct: 85, faLabel: 'Inert (Traps Sweat)', faColor: '#D97706',
+          best: 'Lip slugging and protecting dry eczema patches (non-acne areas).',
+          mistake: 'Slugging over active acne or salicylic acid serums (drives irritation deeper).'
+        },
+        boroplus: {
+          name: 'BoroPlus Antiseptic Cream',
+          sub: 'Paraffinum Liquidum + Herbal Oils + Zinc Oxide',
+          clogPct: 92, clogLabel: 'Very High', clogColor: '#DC2626',
+          faPct: 15, faLabel: 'Unsafe (Oils & Waxes)', faColor: '#DC2626',
+          best: 'Dry winter hands, elbows, and minor scrapes.',
+          mistake: 'Applying on acne-prone cheeks or comedonal foreheads.'
+        },
+        lactocalamine: {
+          name: 'Lacto Calamine Oil Balance',
+          sub: 'Kaolin Clay + Zinc Oxide + Glycerin (Water Base)',
+          clogPct: 25, clogLabel: 'Low (Can Dry Barrier)', clogColor: '#16A34A',
+          faPct: 70, faLabel: 'Generally Safer (Watch Esters)', faColor: '#D97706',
+          best: 'Short-term daytime oil blotting and calming minor redness.',
+          mistake: 'Over-drying retinoid-peeling skin with daily kaolin clay.'
+        },
+        patch: {
+          name: 'Hydrocolloid Pimple Patch',
+          sub: 'Medical-Grade Absorptive Hydrocolloid Dressing',
+          clogPct: 5, clogLabel: 'Non-Comedogenic', clogColor: '#16A34A',
+          faPct: 95, faLabel: '100% Yeast Safe', faColor: '#16A34A',
+          best: 'Open whiteheads, popped pimples, and preventing finger-picking.',
+          mistake: 'Expecting flat hydrocolloid patches to shrink deep unpopped cysts.'
+        }
+      };
+
+      function renderShowdown() {
+        const l = document.getElementById('cmp-left').value;
+        const r = document.getElementById('cmp-right').value;
+        const container = document.getElementById('showdown-cards');
+        if (!container) return;
+        container.innerHTML = [cabinet[l], cabinet[r]].map(item => `
+          <div class="showdown-card">
+            <h3>${item.name}</h3>
+            <div class="showdown-sub">${item.sub}</div>
+            <div class="metric-row">
+              <div class="metric-top"><span>Pore-Clogging Risk</span><span>${item.clogLabel}</span></div>
+              <div class="meter-track"><div class="meter-fill" style="width:${item.clogPct}%;background:${item.clogColor};"></div></div>
+            </div>
+            <div class="metric-row">
+              <div class="metric-top"><span>Fungal Acne Safety</span><span>${item.faLabel}</span></div>
+              <div class="meter-track"><div class="meter-fill" style="width:${item.faPct}%;background:${item.faColor};"></div></div>
+            </div>
+            <div class="showdown-facts">
+              <div><strong>Best Use:</strong> ${item.best}</div>
+              <div><strong>Biggest Mistake:</strong> ${item.mistake}</div>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      document.getElementById('cmp-left').addEventListener('change', renderShowdown);
+      document.getElementById('cmp-right').addEventListener('change', renderShowdown);
+      document.querySelectorAll('#showdown-presets .lab-pill').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#showdown-presets .lab-pill').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          const [a, b] = btn.dataset.pair.split(',');
+          document.getElementById('cmp-left').value = a;
+          document.getElementById('cmp-right').value = b;
+          renderShowdown();
+        });
+      });
+
+      renderTriage();
+      renderShowdown();
+    })();
+  </script>
 
 </body>
 </html>
