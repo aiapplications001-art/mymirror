@@ -1749,36 +1749,333 @@
       .mobile-sticky-bar { display: block; }
       body { padding-bottom: 72px; }
     }
+
+    /* Trust Top Bar */
+    .top-trust-bar {
+      background: #F4ECE3;
+      border-bottom: 1px solid var(--border);
+      padding: 0.48rem 1rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-align: center;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.4rem 0.9rem;
+    }
+    .top-trust-bar .trust-ok {
+      color: #065F46;
+      font-weight: 700;
+    }
+
+    /* Warm Editorial Hero Band */
+    .hero-band {
+      background: linear-gradient(180deg, #FAF5EE 0%, #FFFFFF 100%);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.75rem;
+    }
+    .hero-split {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.85fr);
+      gap: 2rem;
+      align-items: start;
+      padding: 0.75rem 0 1.5rem;
+    }
+    .hero-stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.75rem;
+      margin: 1.15rem 0;
+    }
+    .hero-stat-tile {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 0.75rem 0.9rem;
+    }
+    .hero-stat-label {
+      font-size: 0.67rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-light);
+      margin-bottom: 0.2rem;
+    }
+    .hero-stat-val {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.3;
+    }
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 1.15rem;
+    }
+    .btn-hero-primary {
+      background: var(--brand);
+      color: #FFFFFF !important;
+      padding: 0.72rem 1.3rem;
+      border-radius: 9999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      box-shadow: 0 4px 12px rgba(236, 97, 14, 0.24);
+      transition: background 0.18s ease, transform 0.18s ease;
+    }
+    .btn-hero-primary:hover {
+      background: var(--brand-hover);
+      text-decoration: none;
+      transform: translateY(-1px);
+    }
+    .btn-hero-secondary {
+      background: #FFFFFF;
+      border: 1.5px solid var(--border);
+      color: var(--text) !important;
+      padding: 0.7rem 1.25rem;
+      border-radius: 9999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      transition: border-color 0.18s ease, background 0.18s ease;
+    }
+    .btn-hero-secondary:hover {
+      border-color: var(--brand);
+      background: var(--brand-light);
+      text-decoration: none;
+    }
+    .hero-glance-card {
+      background: #FFFFFF;
+      border: 1.5px solid #FDBA74;
+      border-radius: 18px;
+      padding: 1.35rem;
+      box-shadow: 0 10px 28px rgba(31, 23, 17, 0.05);
+      position: relative;
+      scroll-margin-top: 120px;
+    }
+    .hero-glance-tag {
+      display: inline-block;
+      background: var(--brand);
+      color: #FFFFFF;
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      padding: 0.25rem 0.75rem;
+      border-radius: 9999px;
+      margin-bottom: 0.9rem;
+    }
+    .hero-glance-top {
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 1rem;
+    }
+    .hero-glance-top img {
+      width: 96px;
+      height: 96px;
+      object-fit: contain;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 0.35rem;
+      flex-shrink: 0;
+    }
+    .hero-glance-top h2 {
+      font-family: var(--font-display);
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 0.25rem;
+    }
+    .hero-glance-top p {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+    .hero-glance-pair {
+      display: flex;
+      flex-direction: column;
+      gap: 0.7rem;
+    }
+    .glance-point {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.75rem 0.9rem;
+      font-size: 0.84rem;
+      line-height: 1.48;
+      color: var(--text-muted);
+    }
+    .glance-point strong.ok { color: #047857; display: block; margin-bottom: 0.2rem; }
+    .glance-point strong.bad { color: #B91C1C; display: block; margin-bottom: 0.2rem; }
+
+    /* Orange Signature Clinical Summary Card */
+    .clinical-summary-card {
+      background: #FFFFFF;
+      border: 1.5px solid #FDBA74;
+      border-left: 5px solid var(--brand);
+      border-radius: 16px;
+      padding: 1.35rem 1.6rem;
+      box-shadow: 0 6px 20px rgba(236, 97, 14, 0.06);
+      scroll-margin-top: 125px;
+    }
+    .clinical-summary-label {
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--brand-dark);
+      margin-bottom: 0.45rem;
+    }
+    .clinical-summary-card p {
+      font-size: 0.98rem;
+      color: #1F2937;
+      line-height: 1.65;
+      margin: 0;
+    }
+    .logo-img {
+      height: 32px;
+      width: auto;
+      display: block;
+    }
+
+    @media (max-width: 960px) {
+      .hero-split { grid-template-columns: 1fr; gap: 1.25rem; }
+    }
+    @media (max-width: 768px) {
+      .top-trust-bar { font-size: 0.72rem; padding: 0.4rem 0.75rem; }
+      .logo-img { height: 26px; }
+      .hero-stats-grid { grid-template-columns: 1fr; gap: 0.55rem; }
+      .hero-cta-row { flex-direction: column; }
+      .btn-hero-primary, .btn-hero-secondary { width: 100%; text-align: center; }
+      .hero-glance-card { padding: 1.05rem; }
+      .clinical-summary-card { padding: 1.1rem 1.15rem; }
+    }
   </style>
 </head>
 <body>
 
+  <!-- Top Trust Bar -->
+  <div class="top-trust-bar">
+    <span>MyMirror Clinical Myth-Buster</span>
+    <span class="trust-ok">✓ Medically Reviewed by Dr. Lipy Mehta, Consultant Dermatologist (MD)</span>
+    <span>Indian Climate &amp; Phototypes III–VI</span>
+  </div>
+
   <!-- Site Header -->
   <header class="site-header">
     <div class="container header-inner">
-      <a href="https://mymirror.fit/" class="logo-link">MyMirror</a>
+      <a href="https://mymirror.fit/" class="logo-link" aria-label="MyMirror Home">
+        <img src="../../assets/logo-v4.png" alt="MyMirror" class="logo-img" width="124" height="34" decoding="async" fetchpriority="high">
+      </a>
       <nav aria-label="Main Navigation">
         <ul class="nav-links">
-          <li><a href="https://mymirror.fit/acne/" class="nav-link">Acne</a></li>
+          <li><a href="https://mymirror.fit/acne/" class="nav-link">Acne Hub</a></li>
           <li><a href="https://mymirror.fit/pigmentation/" class="nav-link">Pigmentation</a></li>
           <li><a href="https://mymirror.fit/skin-analysis/what-is-wrong-with-my-skin/" class="nav-link">Face Map</a></li>
         </ul>
       </nav>
-      <a href="https://mymirror.fit/scan/" class="header-btn">Scan Skin Free</a>
+      <a href="https://mymirror.fit/scan/" class="header-btn">Free AI Skin Scan &rarr;</a>
     </div>
   </header>
+
+  <!-- Warm Editorial Hero Band -->
+  <section class="hero-band">
+    <div class="container">
+      <!-- Breadcrumbs -->
+      <nav class="breadcrumbs" aria-label="Breadcrumbs">
+        <ol>
+          <li><a href="https://mymirror.fit/">Home</a></li>
+          <li><a href="https://mymirror.fit/acne/">Acne Guides</a></li>
+          <li aria-current="page">Does Boroline Remove Acne?</li>
+        </ol>
+      </nav>
+
+      <div class="hero-split">
+        <!-- Hero Left -->
+        <div>
+          <span class="topic-pill" style="background: var(--brand-light); color: var(--brand-dark); border-color: var(--border-accent);">Indian Skincare Myth-Buster · 2026</span>
+          <h1 class="article-title">Does Boroline Remove Acne? (The Dermatologist Truth &amp; The Picked-Pimple Paradox)</h1>
+          <p class="article-lead">Almost every Indian bathroom cabinet holds the iconic green tube of Boroline. For generations, families have used it for cuts, cracked heels, and chapped lips. But if you have oily, acne-prone skin, slathering Boroline over active pimples is one of the quickest ways to trigger a breakout disaster.</p>
+
+          <div class="author-strip">
+            <div class="author-avatar">LM</div>
+            <div class="author-details">
+              Medically Reviewed by <strong>Dr. Lipy Mehta</strong>, MD Dermatology <span class="verified-pill">✓ Verified Expert</span><br>
+              <span style="font-size: 0.78rem; color: var(--text-light);">Published: November 9, 2026 · Updated: December 5, 2026 · Clinical Editorial Board · 8 Min Read</span>
+            </div>
+          </div>
+
+          <div class="hero-stats-grid">
+            <div class="hero-stat-tile">
+              <div class="hero-stat-label">Medical Truth</div>
+              <div class="hero-stat-val">Not an Acne Cure</div>
+            </div>
+            <div class="hero-stat-tile">
+              <div class="hero-stat-label">Clogging Risk</div>
+              <div class="hero-stat-val">4 / 5 (Very High)</div>
+            </div>
+            <div class="hero-stat-tile">
+              <div class="hero-stat-label">Doctor's Rule</div>
+              <div class="hero-stat-val">Dry Crust Only</div>
+            </div>
+          </div>
+
+          <div class="hero-cta-row">
+            <a href="#boroline-triage" class="btn-hero-primary">Check Your Spot Now &darr;</a>
+            <a href="https://mymirror.fit/scan/" class="btn-hero-secondary">Analyze Skin in 60s Scan &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Hero Right: Boroline Packshot & Paradox Snapshot -->
+        <aside id="hero-profile" class="hero-glance-card">
+          <span class="hero-glance-tag">10-Second Product &amp; Verdict Snapshot</span>
+          <div class="hero-glance-top">
+            <picture>
+              <source srcset="images/prod-boroline-antiseptic-cream.webp" type="image/webp">
+              <img src="images/prod-boroline-antiseptic-cream.jpg" alt="Boroline Antiseptic Ayurvedic Cream iconic green tube and tub packshot" width="96" height="96" loading="eager">
+            </picture>
+            <div>
+              <h2>Boroline Antiseptic Cream</h2>
+              <p><strong>Actives:</strong> Zinc Oxide 1%, Boric Acid 1%<br>
+              <strong>Occlusive Base:</strong> White Petrolatum, Paraffin Wax, Lanolin</p>
+            </div>
+          </div>
+          <div class="hero-glance-pair">
+            <div class="glance-point">
+              <strong class="ok">✓ Why People Think It Works</strong>
+              Boroline contains <strong>Zinc Oxide</strong>, which soothes raw skin and dries out open scabs when you pick or pop a pimple. People mistake this wound healing for an acne cure.
+            </div>
+            <div class="glance-point">
+              <strong class="bad">✕ Why It Ruins Acne-Prone Skin</strong>
+              Applying it all over oily facial zones traps anaerobic <em>Cutibacterium acnes</em> bacteria, leading to clogged pores, whitehead clusters, and cystic flares within 48 to 72 hours.
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Signature Orange Quick Clinical Summary -->
+      <section id="quick-verdict" class="clinical-summary-card">
+        <div class="clinical-summary-label">⚡ Quick Clinical Summary · The 10-Second Dermatologist Verdict</div>
+        <p>
+          <strong>No, Boroline does not cure or remove acne vulgaris.</strong> Boroline is formulated in a thick, heavy base of <strong>white petroleum jelly, paraffin wax, and lanolin</strong>. When spread over facial skin, it creates an airtight occlusive seal that suffocates pores, trapping sebum and dead skin cells. This creates an ideal breeding ground for anaerobic acne bacteria, triggering severe closed comedones (tiny white bumps) and fungal folliculitis. Only use a pinhead micro-dab on dry post-pimple crusts—never on active pimples or oily facial pores.
+        </p>
+      </section>
+    </div>
+  </section>
 
   <!-- Sticky Sub-Header TOC -->
   <nav class="sticky-toc" aria-label="Table of Contents Quick Jump">
     <div class="container toc-scroll">
-      <a href="#quick-verdict" class="toc-link">Quick Verdict</a>
-      <a href="#hero-profile" class="toc-link">Overview &amp; Product</a>
-      <a href="#anatomy" class="toc-link">What's in Boroline?</a>
-      <a href="#occlusion-trap" class="toc-link">The Biological Trap</a>
-      <a href="#picked-pimple" class="toc-link">The Picked-Pimple Paradox</a>
-      <a href="#safe-rules" class="toc-link">Safe vs Unsafe Rules</a>
       <a href="#boroline-triage" class="toc-link">Spot Triage Tool</a>
       <a href="#cabinet-showdown" class="toc-link">Cabinet Showdown</a>
+      <a href="#anatomy" class="toc-link">What's in Boroline?</a>
+      <a href="#occlusion-trap" class="toc-link">The Biological Trap</a>
+      <a href="#picked-pimple" class="toc-link">Picked-Pimple Paradox</a>
+      <a href="#safe-rules" class="toc-link">Safe vs Unsafe Rules</a>
       <a href="#expert-video" class="toc-link">Dermatologist Video</a>
       <a href="#recovery-kit" class="toc-link">3-Step Clear Skin Kit</a>
       <a href="#comparison-matrix" class="toc-link">Boroline vs Actives</a>
@@ -1788,85 +2085,7 @@
   </nav>
 
   <!-- Main Container -->
-  <div class="container">
-    
-    <!-- Breadcrumbs -->
-    <nav class="breadcrumbs" aria-label="Breadcrumbs">
-      <ol>
-        <li><a href="https://mymirror.fit/">Home</a></li>
-        <li><a href="https://mymirror.fit/acne/">Acne Guides</a></li>
-        <li aria-current="page">Does Boroline Remove Acne?</li>
-      </ol>
-    </nav>
-
-    <!-- Article Header -->
-    <header class="article-header">
-      <span class="topic-pill">🌿 Indian Skincare Myth-Buster · 2026</span>
-      <h1 class="article-title">Does Boroline Remove Acne? (The Dermatologist Truth &amp; The Picked-Pimple Paradox)</h1>
-      <p class="article-lead">Almost every Indian bathroom cabinet holds the iconic green tube of Boroline. For generations, families have used it for cuts, cracked heels, and chapped lips. But if you have oily, acne-prone skin, slathering Boroline over active pimples is one of the quickest ways to trigger a breakout disaster.</p>
-      
-      <!-- Reviewer Strip -->
-      <div class="author-strip">
-        <div class="author-avatar">LM</div>
-        <div class="author-details">
-          Medically Reviewed by <strong>Dr. Lipy Mehta</strong>, MD Dermatology <span class="verified-pill">✓ Verified Expert</span><br>
-          <span style="font-size: 0.8rem; color: var(--text-light);">Published: November 9, 2026 · Updated: November 10, 2026 · Clinical Editorial Board · 8 Min Read</span>
-        </div>
-      </div>
-    </header>
-
-    <!-- Quick Verdict Card (GEO Optimized Direct Answer) -->
-    <section id="quick-verdict" class="quick-verdict-card">
-      <div class="quick-verdict-header">
-        <span>⚡</span> The 10-Second Dermatologist Verdict
-      </div>
-      <p style="font-size: 1rem; color: #1F2937; margin-bottom: 0.75rem;">
-        <strong>No, Boroline does not cure or remove acne vulgaris.</strong> Boroline is formulated in a thick, heavy base of <strong>white petroleum jelly, paraffin wax, and lanolin</strong>. When spread over facial skin, it creates an airtight occlusive seal that suffocates pores, trapping sebum and dead skin cells. This creates an ideal breeding ground for anaerobic acne bacteria, triggering severe closed comedones (tiny white bumps) and fungal folliculitis.
-      </p>
-      <div class="quick-verdict-grid">
-        <div class="verdict-col">
-          <div class="verdict-col-title green">✓ Why People Think It Works</div>
-          <p>Boroline contains <strong>Zinc Oxide</strong>, which soothes raw skin and dries out open scabs when you pick or pop a pimple. People mistake this wound healing for an acne cure.</p>
-        </div>
-        <div class="verdict-col">
-          <div class="verdict-col-title red">❌ Why It Ruins Acne-Prone Skin</div>
-          <p>Applying it all over oily facial zones traps anaerobic <em>Cutibacterium acnes</em> bacteria, leading to clogged pores, whitehead clusters, and cystic flares within 48 to 72 hours.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Native Hero Overview Card (NON-IMAGE COMPONENT WITH REAL BOROLINE PACKSHOT) -->
-    <section id="hero-profile" class="hero-profile-card">
-      <div class="boroline-packshot-box">
-        <picture>
-          <source srcset="images/prod-boroline-antiseptic-cream.webp" type="image/webp">
-          <img src="images/prod-boroline-antiseptic-cream.jpg" alt="Boroline Antiseptic Ayurvedic Cream iconic green tube and tub packshot" width="160" height="160" loading="eager">
-        </picture>
-        <span class="boroline-badge">Ayurvedic Antiseptic</span>
-      </div>
-      <div class="hero-card-right">
-        <h2>Boroline Antiseptic Cream at a Glance</h2>
-        <p><strong>Primary Ingredients:</strong> Zinc Oxide (1%), Boric Acid (1%), White Petroleum Jelly, Paraffin Wax, Lanolin.<br>
-        <strong>Comedogenic Rating:</strong> 4 / 5 (Extremely high risk of pore clogging on facial skin).</p>
-        <div class="hero-pillars-grid">
-          <div class="pillar-box">
-            <div class="pillar-box-label">Medical Truth</div>
-            <div class="pillar-box-title">Not an Acne Cure</div>
-            <div class="pillar-box-desc">Zero pore-clearing or sebum-reducing actives.</div>
-          </div>
-          <div class="pillar-box">
-            <div class="pillar-box-label">The Paradox</div>
-            <div class="pillar-box-title">Heals Picked Scabs</div>
-            <div class="pillar-box-desc">Zinc Oxide soothes broken skin trauma.</div>
-          </div>
-          <div class="pillar-box">
-            <div class="pillar-box-label">Doctor's Rule</div>
-            <div class="pillar-box-title">Micro-Dab Only</div>
-            <div class="pillar-box-desc">Use on dry post-pimple crusts, never open pores.</div>
-          </div>
-        </div>
-      </div>
-    </section>
+  <div class="container" style="padding-top: 2rem;">
 
     <!-- 2-Column Article Layout -->
     <div class="article-layout">
