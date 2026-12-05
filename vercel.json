@@ -91,16 +91,6 @@
       "permanent": true
     },
     {
-      "source": "/acne/face-map.html",
-      "destination": "/skin-analysis/what-is-wrong-with-my-skin/",
-      "permanent": true
-    },
-    {
-      "source": "/acne/face-map.html/",
-      "destination": "/skin-analysis/what-is-wrong-with-my-skin/",
-      "permanent": true
-    },
-    {
       "source": "/acne/purging-vs-breakouts-how-to-tell-the-difference",
       "destination": "/acne/skin-purging-vs-breakout-retinoid-india/",
       "permanent": true
@@ -4027,16 +4017,6 @@
     },
     {
       "source": "/skin-analysis/online-skin-analysis/",
-      "destination": "/skin-analysis/what-is-wrong-with-my-skin/",
-      "permanent": true
-    },
-    {
-      "source": "/acne/face-map",
-      "destination": "/skin-analysis/what-is-wrong-with-my-skin/",
-      "permanent": true
-    },
-    {
-      "source": "/acne/face-map/",
       "destination": "/skin-analysis/what-is-wrong-with-my-skin/",
       "permanent": true
     },

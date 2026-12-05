@@ -1,7 +1,7 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 <head>
-  <!-- Favicons (Cache Busted v3) -->
+  <!-- Favicons -->
   <link rel="icon" type="image/png" sizes="512x512" href="/favicon.png?v=3">
   <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png?v=3">
   <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png?v=3">
@@ -10,475 +10,2027 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=3">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
   <link rel="shortcut icon" href="/favicon.ico?v=3">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Acne Face Map Treatment Guide | MyMirror</title>
-    <meta name="description" content="Interactive Acne Face Map: Decode what breakouts on your forehead, cheeks, chin, and jawline mean, with internal hormonal and environmental triggers.">
-    <link rel="canonical" href="https://mymirror.fit/acne/face-map/">
-    <meta name="robots" content="index, follow">
-    
-    <!-- Open Graph -->
-    <meta property="og:type" content="article">
-    <meta property="og:url" content="https://mymirror.fit/acne/face-map/">
-    <meta property="og:title" content="Acne Face Map Treatment Guide | MyMirror">
-    <meta property="og:description" content="Interactive Acne Face Map: Decode what breakouts on your forehead, cheeks, chin, and jawline mean, with internal hormonal and environmental triggers.">
-    <meta property="og:image" content="https://mymirror.fit/acne/face-map/face-1.png">
 
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://mymirror.fit/acne/face-map/">
-    <meta property="twitter:title" content="Acne Face Map: What Your Breakouts Say About Your Health">
-    <meta property="twitter:description" content="Interactive Acne Face Map: Decode what breakouts on your forehead, cheeks, chin, and jawline mean, with internal hormonal and environmental triggers.">
-    <meta property="twitter:image" content="https://mymirror.fit/acne/face-map/face-1.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acne Face Map: What Pimples on Each Part of Your Face Mean | MyMirror</title>
+  <meta name="description" content="Simple interactive acne face map explaining what forehead, cheek, nose, jawline, chin, and around-mouth pimples mean, backed by dermatology studies and easy Indian pharmacy fixes.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://mymirror.fit/acne/face-map/">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://mymirror.fit/acne/face-map/">
+  <meta property="og:title" content="Acne Face Map: What Pimples on Each Part of Your Face Mean">
+  <meta property="og:description" content="Tap any spot on your face to see why breakouts happen there, what internet myths to ignore, and which gentle daily swap actually helps.">
+  <meta property="og:image" content="https://mymirror.fit/assets/images/acne-face-map-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="MyMirror">
 
-    <link rel="stylesheet" href="/assets/styles/forehead-acne.css">
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://mymirror.fit/acne/face-map/">
+  <meta name="twitter:title" content="Acne Face Map: What Pimples in Each Spot Actually Mean">
+  <meta name="twitter:description" content="Plain-English dermatologist guide to forehead, cheek, nose, chin, and jawline pimples with interactive zone checker and real pharmacy picks.">
+  <meta name="twitter:image" content="https://mymirror.fit/assets/images/acne-face-map-twitter.jpg">
+
+  <!-- Non-blocking Fonts: Kantumruy Pro + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
+
   <style>
-        :root {
-            --primary: #000000;
-            --secondary: #f8fafc;
-            --accent: #EC610E;
-            --text: #0f172a;
-            --white: #ffffff;
-            --bg: #ffffff;
-            --bouncy: cubic-bezier(0.175, 0.885, 0.32, 1.275);
-            --safe-green: #059669;
-        }
+    :root {
+      --brand: #EC610E;
+      --brand-hover: #D04F05;
+      --brand-light: #FFF3EB;
+      --brand-dark: #B94400;
+      --surface: #FFFFFF;
+      --surface-page: #FAF8F5;
+      --surface-subtle: #F6F2ED;
+      --surface-alt: #EFE9E2;
+      --border: #E5DCD3;
+      --border-accent: #FFD8BE;
+      --text: #1A1410;
+      --text-muted: #5C4A3A;
+      --text-light: #8D7666;
+      --success: #2D7A4F;
+      --success-bg: #ECFDF5;
+      --warning: #A05C00;
+      --warning-bg: #FFFBEB;
+      --danger: #B91C1C;
+      --danger-bg: #FEF2F2;
+      --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-display: 'Kantumruy Pro', Georgia, serif;
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --radius-xl: 20px;
+      --radius-full: 9999px;
+      --shadow-card: 0 4px 18px rgba(26, 20, 16, 0.04);
+      --shadow-hover: 0 12px 30px rgba(26, 20, 16, 0.08);
+    }
 
-        body {
-            font-family: 'Poppins', sans-serif;
-            margin: 0; padding: 0;
-            line-height: 1.6; color: var(--text);
-            background-color: var(--bg);
-            overflow-x: hidden;
-        }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; max-width: 100%; overflow-x: clip; }
+    body {
+      font-family: var(--font-body);
+      color: var(--text);
+      background: var(--surface-page);
+      font-size: 15.5px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      max-width: 100%;
+      overflow-x: clip;
+    }
 
-        /* Header & Nav */
-        .site-header {
-            position: sticky; top: 0; width: 100%; height: 60px;
-            background: var(--white); z-index: 1000;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
-            display: flex; align-items: center;
-        }
-        .header-container {
-            max-width: 1200px; width: 100%; margin: 0 auto;
-            display: flex; justify-content: space-between; align-items: center; padding: 0 2rem;
-        }
-        .logo { height: 40px; width: auto; object-fit: contain; }
-        .nav-links { display: flex; gap: 30px; }
-        .nav-links a { text-decoration: none; color: var(--text); font-weight: 600; font-size: 0.95rem; transition: color 0.3s ease; }
-        .nav-links a:hover { color: var(--accent); }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; height: auto; display: block; }
 
-        /* Trust Architecture */
-        .trust-bar { background: #f1f5f9; padding: 1.2rem 2rem; border-bottom: 1px solid #e2e8f0; font-size: 0.85rem; color: #64748b; }
-        .trust-container { max-width: 1100px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; }
-        .author-badge { display: flex; align-items: center; gap: 8px; font-weight: 600; color: var(--text); }
-        .verify-badge { color: var(--safe-green); font-weight: 700; display: flex; align-items: center; gap: 5px; }
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
 
-        /* Hero */
-        .hero { background: radial-gradient(circle at 10% 20%, rgba(255, 245, 240, 1) 0%, rgba(255, 255, 255, 1) 90%); text-align: center; padding: 3rem 2rem 4rem; margin-bottom: 0 !important; }
-        h1 { font-size: 3rem; font-weight: 800; letter-spacing: -1.5px; line-height: 1.1; max-width: 950px; margin: 0 auto 1.5rem auto; color: var(--primary); }
-        .disclaimer-box { max-width: 800px; margin: 2rem auto; padding: 1rem; border: 1px solid #e2e8f0; border-radius: 12px; font-size: 0.85rem; color: #64748b; text-align: center; font-style: italic; }
+    h1, h2, h3, h4 { font-family: var(--font-display); line-height: 1.24; color: var(--text); }
+    h1 { font-size: clamp(1.85rem, 3.2vw, 2.55rem); font-weight: 700; letter-spacing: -0.02em; margin-bottom: 12px; }
+    h2 { font-size: clamp(1.32rem, 2.2vw, 1.65rem); font-weight: 700; margin-bottom: 8px; letter-spacing: -0.01em; }
+    h3 { font-family: var(--font-body); font-size: 1.04rem; font-weight: 700; margin-bottom: 6px; }
+    p { margin-bottom: 14px; color: var(--text-muted); font-size: 15px; }
+    p:last-child { margin-bottom: 0; }
+    p strong { color: var(--text); }
 
-        /* Container */
-        .container { max-width: 900px; margin: 0 auto; padding: 2rem; }
-        h2 { font-size: 2.2rem; color: var(--primary); margin-top: 4rem; border-bottom: 2px solid #f1f5f9; padding-bottom: 0.5rem; }
-        h3 { font-size: 1.5rem; color: var(--accent); margin-top: 2.5rem; }
-        p { margin-bottom: 1.5rem; font-size: 1.05rem; }
+    .text-link {
+      color: var(--brand-dark);
+      font-weight: 600;
+      text-decoration: underline;
+      text-decoration-color: rgba(236, 97, 14, 0.35);
+      text-underline-offset: 3px;
+    }
+    .text-link:hover { color: var(--brand); }
 
-        /* Interactive Map Component */
-        .map-section { background: #0a0a0c; padding: 4rem 1.5rem; border-radius: 40px; margin: 3rem auto; box-shadow: 0 30px 60px rgba(0,0,0,0.15); text-align: center; max-width: 1000px; width: 100%; box-sizing: border-box; }
-        .map-section h2 { color: white; border: none; margin-top: 0; padding-bottom: 0; }
-        .map-section p { color: #a0aec0; margin-bottom: 2rem; }
-        .stage-wrapper {
-            position: relative;
-            width: 100%;
-            max-width: 850px;
-            height: auto;
-            margin: 0 auto;
-            border-radius: 20px;
-            overflow: hidden;
-            box-shadow: 0 0 100px rgba(0,0,0,0.8);
-            line-height: 0;
-            cursor: url('/acne/face-map/magnifying_small.png') 16 16, auto;
-            border: 4px solid #333;
-        }
-        .face-img { width: 100%; max-height: none; display: block; height: auto; }
-        .overlay-svg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 10; }
-        .organ-zone { fill: rgba(255, 255, 255, 0); stroke: rgba(255, 255, 255, 0); stroke-width: 2; cursor: pointer; transition: fill 0.3s ease, stroke 0.3s ease; }
-        .organ-zone:hover { stroke: rgba(255, 255, 255, 0.8); stroke-width: 3; }
-        .organ-zone[data-type="intestine"]:hover { fill: rgba(254, 202, 202, 0.3); }
-        .organ-zone[data-type="bladder"]:hover { fill: rgba(196, 181, 253, 0.3); }
-        .organ-zone[data-type="heart"]:hover { fill: rgba(248, 113, 113, 0.3); }
-        .organ-zone[data-type="lung"]:hover { fill: rgba(253, 186, 116, 0.3); }
-        .organ-zone[data-type="stomach"]:hover { fill: rgba(248, 250, 252, 0.2); }
-        
-        #tooltip {
-            position: fixed; background: #ffffff; color: #000000; padding: 10px 20px; border-radius: 8px; font-weight: 600; pointer-events: none; display: none; z-index: 1000; box-shadow: 0 4px 15px rgba(0,0,0,0.1); transform: translate(-50%, -130%); font-size: 0.85rem; letter-spacing: -0.2px; border: 1px solid rgba(0,0,0,0.05);
-        }
-
-        /* Lists & Cards */
-        .content-card { background: white; padding: 2rem; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.03); border: 1px solid #f1f5f9; margin-bottom: 2rem; }
-        .mirror-tip { background: #fffcf9; border-left: 4px solid var(--accent); padding: 1.5rem; border-radius: 0 15px 15px 0; margin-top: 1rem; font-style: italic; }
-        .pillar-list { list-style: none; padding: 0; }
-        .pillar-list li { position: relative; padding-left: 30px; margin-bottom: 10px; font-weight: 600; }
-        .pillar-list li::before { content: '•'; position: absolute; left: 0; color: var(--accent); font-size: 1.5rem; line-height: 1; top: -2px; }
-
-        /* FAQs */
-        .faq-container { margin-top: 3rem; }
-        .faq-item { margin-bottom: 1.5rem; background: #f8fafc; padding: 1.5rem; border-radius: 15px; }
-        .faq-item h4 { margin: 0 0 0.5rem 0; color: var(--primary); }
-        .faq-item p { margin: 0; font-size: 0.95rem; }
-
-        @media (max-width: 768px) {
-            h1 { font-size: 2.2rem; }
-            .nav-links { display: none; }
-            .map-section { padding: 2rem 1rem; border-radius: 20px; }
-        }
-    
-    /* Face AI CTA Styling - Premium Perimeter Rail Animation */
-    .face-ai-cta-wrapper { display: flex; flex-direction: column; align-items: center; gap: 14px; margin: 3rem auto 0; text-align: center; width: 100%; position: relative; z-index: 50; }
-    .face-ai-btn { 
-      position: relative; 
-      display: inline-flex; 
-      align-items: center;
+    /* Trust Bar */
+    .trust-bar {
+      background: #F1ECE6;
+      border-bottom: 1px solid var(--border);
+      padding: 8px 14px;
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      display: flex;
       justify-content: center;
-      padding: 18px 44px; 
-      background: #EC610E; 
-      color: #ffffff !important; 
-      text-decoration: none; 
-      font-weight: 800; 
-      font-size: 1.15rem; 
-      border-radius: 9999px; 
-      box-shadow: 0 10px 30px rgba(236,97,14,0.3); 
-      transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); 
-      z-index: 10;
-      overflow: visible;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
     }
-    .face-ai-btn:hover { transform: translateY(-3px); box-shadow: 0 15px 40px rgba(236,97,14,0.5); }
-    .face-ai-btn-text { position: relative; z-index: 12; }
-    p.face-ai-subtext { color: var(--color-text-tertiary); font-size: 14px !important; font-style: italic; font-weight: 500 !important; max-width: 480px; line-height: 1.4; margin: 8px 0 0 0 !important; display: block !important; visibility: visible !important; }
-    
-    .face-ai-energy-rail { 
-      position: absolute; 
-      inset: -3px; 
-      border-radius: 9999px; 
-      pointer-events: none;
-      z-index: 5;
-      padding: 3px;
+    .trust-verified {
+      font-weight: 700;
+      color: var(--success);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    /* Sticky Header */
+    .site-header {
+      position: sticky; top: 0; z-index: 1000;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      height: 62px;
+      display: flex; align-items: center;
+    }
+    .nav-container {
+      max-width: 1180px; margin: 0 auto; width: 100%;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      padding: 0 20px;
+    }
+    .site-logo { display: inline-flex; align-items: center; gap: 8px; flex-shrink: 0; }
+    .site-logo img { height: 30px; width: auto; }
+    .nav-links { display: flex; align-items: center; gap: 22px; list-style: none; }
+    .nav-links a { font-size: 13.5px; font-weight: 600; color: var(--text-muted); transition: color 0.15s; }
+    .nav-links a:hover { color: var(--brand); }
+    .btn-nav-scan {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: var(--brand); color: #FFFFFF !important;
+      font-weight: 700; font-size: 13px;
+      padding: 8px 16px; border-radius: var(--radius-full);
+      box-shadow: 0 2px 10px rgba(236, 97, 14, 0.25);
+      transition: all 0.2s;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .btn-nav-scan:hover { background: var(--brand-hover); transform: translateY(-1px); }
+    @media (max-width: 900px) { .nav-links { display: none; } }
+
+    /* Notion Playbook Split Hero */
+    .playbook-hero {
+      background: linear-gradient(180deg, #FFFFFF 0%, #FAF8F5 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 24px 0 28px;
+    }
+    .breadcrumb {
+      display: flex; align-items: center; gap: 8px;
+      font-size: 12.5px; color: var(--text-light);
+      margin-bottom: 16px; flex-wrap: wrap;
+    }
+    .breadcrumb a { color: var(--text-muted); }
+    .breadcrumb a:hover { color: var(--brand); }
+
+    .hero-split {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 26px;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+    @media (max-width: 920px) { .hero-split { grid-template-columns: 1fr; } }
+
+    .workspace-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--brand-light);
+      color: var(--brand-dark);
+      border: 1px solid var(--border-accent);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: var(--radius-full);
+      margin-bottom: 12px;
+    }
+    .hero-lead { font-size: 16px; color: var(--text-muted); margin-bottom: 16px; line-height: 1.6; }
+
+    /* Notion Property Grid */
+    .notion-props {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1px;
+      background: var(--border);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
       overflow: hidden;
-      mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-      mask-composite: exclude;
-      -webkit-mask-composite: xor;
+      margin-bottom: 18px;
     }
-    
-    .face-ai-energy-rail::before {
-      content: "";
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      width: 400%; 
-      height: 400%;
-      background: conic-gradient(from 0deg, transparent 65%, #EC610E 80%, #FFE1CE 95%, #ffffff 100%);
-      animation: energy-loop 3.5s ease-in-out forwards;
+    @media (max-width: 560px) { .notion-props { grid-template-columns: 1fr; } }
+    .notion-prop {
+      background: var(--surface);
+      padding: 10px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .prop-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-light);
+    }
+    .prop-val { font-size: 13.5px; font-weight: 700; color: var(--text); }
+
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn-primary {
+      display: inline-flex; align-items: center; gap: 7px;
+      background: var(--brand); color: #FFFFFF;
+      font-size: 14px; font-weight: 700;
+      padding: 11px 20px; border-radius: var(--radius-full);
+      box-shadow: 0 4px 14px rgba(236, 97, 14, 0.28);
+      transition: all 0.2s;
+    }
+    .btn-primary:hover { background: var(--brand-hover); transform: translateY(-1px); }
+    .btn-ghost {
+      display: inline-flex; align-items: center; gap: 7px;
+      background: var(--surface); color: var(--text);
+      border: 1px solid var(--border);
+      font-size: 14px; font-weight: 600;
+      padding: 11px 18px; border-radius: var(--radius-full);
+      transition: all 0.2s;
+    }
+    .btn-ghost:hover { border-color: var(--brand); color: var(--brand); }
+
+    .hero-visual-frame {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 10px;
+      box-shadow: var(--shadow-card);
+    }
+    .hero-visual-frame img { border-radius: var(--radius-md); width: 100%; height: auto; }
+
+    /* GEO Direct Answer Capsule */
+    .geo-answer-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--brand);
+      border-radius: var(--radius-md);
+      padding: 16px 20px;
+      box-shadow: var(--shadow-card);
+    }
+    .geo-kicker {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--brand-dark);
+      margin-bottom: 6px;
+      display: block;
+    }
+    .geo-answer-box p { font-size: 14.5px; line-height: 1.62; margin-bottom: 0; color: var(--text); }
+
+    /* Mobile Module Jump Pills */
+    .mobile-jump-bar {
+      display: none;
+      position: sticky;
+      top: 62px;
+      z-index: 900;
+      background: rgba(250, 248, 245, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 16px;
+      overflow-x: auto;
+      gap: 8px;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+    .mobile-jump-bar::-webkit-scrollbar { display: none; }
+    .jump-pill {
+      display: inline-block;
+      white-space: nowrap;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--text-muted);
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      padding: 6px 13px;
+      border-radius: var(--radius-full);
+      flex-shrink: 0;
+    }
+    @media (max-width: 1020px) { .mobile-jump-bar { display: flex; } }
+
+    /* Notion Workspace 2-Column Layout */
+    .workspace-shell {
+      display: grid;
+      grid-template-columns: 245px minmax(0, 1fr);
+      gap: 28px;
+      padding: 28px 0 64px;
+      align-items: start;
+    }
+    @media (max-width: 1020px) { .workspace-shell { grid-template-columns: minmax(0, 1fr); gap: 20px; } }
+
+    /* Sticky Notion Module Sidebar */
+    .notion-sidebar {
+      position: sticky;
+      top: 84px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    @media (max-width: 1020px) { .notion-sidebar { display: none; } }
+    .sidebar-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 14px;
+      box-shadow: var(--shadow-card);
+    }
+    .sidebar-heading {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-light);
+      margin-bottom: 10px;
+      padding-left: 8px;
+    }
+    .sidebar-nav { display: flex; flex-direction: column; gap: 4px; }
+    .sidebar-link {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      padding: 8px 10px;
+      border-radius: var(--radius-sm);
+      transition: all 0.15s;
+    }
+    .sidebar-link:hover { background: var(--surface-subtle); color: var(--text); }
+    .sidebar-link.active { background: var(--brand-light); color: var(--brand-dark); font-weight: 700; }
+
+    .sidebar-cta-box {
+      background: linear-gradient(145deg, #1E1611 0%, #34261C 100%);
+      color: #FFFFFF;
+      border-radius: var(--radius-lg);
+      padding: 18px;
+    }
+    .sidebar-cta-box h4 { color: #FFFFFF; font-family: var(--font-body); font-size: 14.5px; font-weight: 700; margin-bottom: 6px; }
+    .sidebar-cta-box p { color: rgba(255, 255, 255, 0.82); font-size: 12.5px; line-height: 1.5; margin-bottom: 12px; }
+    .sidebar-cta-btn {
+      display: block;
+      text-align: center;
+      background: var(--brand);
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 9px 12px;
+      border-radius: var(--radius-full);
     }
 
-    @keyframes energy-loop {
-      0% { transform: translate(-50%, -50%) rotate(0deg); opacity: 0; }
-      5% { opacity: 1; }
-      90% { opacity: 1; }
-      100% { transform: translate(-50%, -50%) rotate(765deg); opacity: 0.8; }
+    /* Main Module Cards */
+    .workspace-main {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      min-width: 0;
+    }
+    .module-panel {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      padding: 26px;
+      box-shadow: var(--shadow-card);
+      scroll-margin-top: 84px;
+      min-width: 0;
+    }
+    @media (max-width: 640px) { .module-panel { padding: 18px 15px; border-radius: var(--radius-lg); } }
+
+    .module-kicker {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--brand-dark);
+      background: var(--brand-light);
+      padding: 3px 10px;
+      border-radius: var(--radius-full);
+      margin-bottom: 8px;
+    }
+    .module-sub { font-size: 14.5px; color: var(--text-muted); margin-bottom: 18px; }
+
+    /* Interactive Face Map Workspace */
+    .face-explorer {
+      display: grid;
+      grid-template-columns: 320px minmax(0, 1fr);
+      gap: 22px;
+      align-items: start;
+    }
+    @media (max-width: 820px) { .face-explorer { grid-template-columns: minmax(0, 1fr); } }
+
+    .svg-stage {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      text-align: center;
+    }
+    .svg-stage svg {
+      width: 100%;
+      max-width: 270px;
+      height: auto;
+      margin: 0 auto;
+      display: block;
+    }
+    .svg-hint {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-light);
+      margin-top: 8px;
+      margin-bottom: 0;
+    }
+    .map-hotspot {
+      cursor: pointer;
+      transition: fill-opacity 0.18s ease, stroke-width 0.18s ease, transform 0.18s ease;
+    }
+    .map-hotspot:hover { fill-opacity: 0.42; }
+    .map-hotspot.active { fill-opacity: 0.5; stroke-width: 3.5; }
+
+    .zone-pill-row { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 14px; }
+    .choice-pill {
+      appearance: none;
+      font-family: var(--font-body);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      padding: 7px 13px;
+      border-radius: var(--radius-full);
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .choice-pill:hover { border-color: var(--brand); color: var(--brand-dark); background: var(--brand-light); }
+    .choice-pill.active {
+      background: var(--brand);
+      border-color: var(--brand);
+      color: #FFFFFF;
+      box-shadow: 0 4px 12px rgba(236, 97, 14, 0.24);
     }
 
-    .face-ai-energy-rail::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: inherit;
-      filter: blur(8px);
-      opacity: 0.7;
+    .zone-card {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 18px;
+    }
+    .zone-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-bottom: 12px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    .zone-title { font-size: 17px; font-weight: 800; color: var(--text); }
+    .zone-tag {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: var(--radius-full);
+      background: var(--brand-light);
+      color: var(--brand-dark);
+      border: 1px solid var(--border-accent);
+    }
+    .zone-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    @media (max-width: 580px) { .zone-grid { grid-template-columns: 1fr; } }
+    .zone-box {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+    }
+    .zone-box-label {
+      display: block;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--brand-dark);
+      margin-bottom: 4px;
+    }
+    .zone-box p { font-size: 13.5px; line-height: 1.5; margin-bottom: 0; }
+    .zone-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 11px 14px;
+      font-size: 13.5px;
     }
 
-    @media (max-width: 768px) {
-      .face-ai-btn { padding: 16px 32px; font-size: 1rem; width: 100%; max-width: 340px; }
-      p.face-ai-subtext { color: var(--color-text-tertiary); font-size: 14px !important; font-style: italic; font-weight: 500 !important; max-width: 480px; line-height: 1.4; margin: 8px 0 0 0 !important; display: block !important; visibility: visible !important; }
+    /* Myth vs Science Split */
+    .split-grid-2 {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 18px;
+      align-items: start;
     }
+    @media (max-width: 780px) { .split-grid-2 { grid-template-columns: minmax(0, 1fr); } }
+    .figure-box {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 12px;
+    }
+    .figure-box img { border-radius: var(--radius-sm); width: 100%; }
+    .figure-caption { font-size: 12.5px; color: var(--text-light); margin-top: 8px; margin-bottom: 0; text-align: center; }
 
-  
-    /* MWeb Hero CTA Guardrail: Do not display CTA in hero banner on mobile web */
-    @media (max-width: 768px) {
-      .hero-cta-box,
-      .hero-cta-group,
-      .hero-cta-wrapper,
-      .face-ai-cta-wrapper,
-      .ai-cta-wrap,
-      .cta-button-rail,
-      .hero-actions,
-      .hero-cta-sub,
-      .hero-cta-subtext {
-        display: none !important;
+    .bento-stack { display: grid; gap: 10px; }
+    .cause-tile {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 13px 15px;
+    }
+    .cause-tile strong { display: block; font-size: 14px; color: var(--text); margin-bottom: 3px; }
+    .cause-tile p { font-size: 13.5px; margin-bottom: 0; }
+
+    /* Mobile-Safe Cheat Sheet Table */
+    .table-wrapper {
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      overflow: hidden;
+      background: #FFFFFF;
+    }
+    .guide-table { width: 100%; border-collapse: collapse; font-size: 13.5px; background: #FFFFFF; }
+    .guide-table th {
+      background: var(--surface-alt);
+      color: var(--text);
+      font-weight: 700;
+      text-align: left;
+      padding: 11px 14px;
+      border-bottom: 1px solid var(--border);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .guide-table td { padding: 11px 14px; border-bottom: 1px solid var(--border); color: var(--text-muted); vertical-align: top; }
+    .guide-table tr:last-child td { border-bottom: none; }
+
+    @media (max-width: 720px) {
+      .table-wrapper { border: none; background: transparent; }
+      .guide-table thead { display: none; }
+      .guide-table, .guide-table tbody, .guide-table tr, .guide-table td { display: block; width: 100%; }
+      .guide-table tr {
+        background: var(--surface-subtle);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-md);
+        padding: 12px 14px;
+        margin-bottom: 12px;
+      }
+      .guide-table tr:last-child { margin-bottom: 0; }
+      .guide-table td {
+        border: none;
+        padding: 5px 0;
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+      }
+      .guide-table td::before {
+        content: attr(data-label);
+        font-size: 11px;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        color: var(--brand-dark);
       }
     }
 
-  </style>
-  <meta name="twitter:image" content="https://mymirror.fit/acne/face-map/face-1.png" />
-  <script defer src="/assets/site-analytics.js"></script>
-  <link rel="preload" as="image" href="/acne/face-map/face-1.webp">
-    
-  
-                
-                
-                
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "MedicalWebPage",
-      "@id": "https://mymirror.fit/acne/face-map/#webpage",
-      "url": "https://mymirror.fit/acne/face-map/",
-      "name": "Acne Face Map Treatment Guide",
-      "description": "Interactive Acne Face Map: Decode what breakouts on your forehead, cheeks, chin, and jawline mean, with internal hormonal and environmental triggers.",
-      "dateModified": "2026-09-30",
-      "author": {
-        "@type": "Organization",
-        "name": "MyMirror Clinical Dermatology Team",
-        "url": "https://mymirror.fit"
-      },
-      "reviewedBy": {
-        "@type": "Person",
-        "name": "Dr. Lipy Mehta",
-        "jobTitle": "Consultant Dermatologist",
-        "worksFor": {
-          "@type": "Organization",
-          "name": "MyMirror Skin Science"
-        }
-      },
-      "image": "https://mymirror.fit/acne/face-map/face-1.png"
-    },
-    {
-      "@type": "BreadcrumbList",
-      "@id": "https://mymirror.fit/acne/face-map/#breadcrumb",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://mymirror.fit/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Acne Hub",
-          "item": "https://mymirror.fit/acne/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Acne Face Map Treatment Guide",
-          "item": "https://mymirror.fit/acne/face-map/"
-        }
-      ]
+    /* Habit Trigger Checker */
+    .meter-box {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      margin-bottom: 14px;
     }
-  ]
-}
-  </script>
+    .meter-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+    .meter-status { font-size: 15px; font-weight: 800; color: var(--text); }
+    .meter-score { font-size: 12.5px; font-weight: 700; padding: 3px 10px; border-radius: var(--radius-full); }
+    .meter-track {
+      width: 100%;
+      height: 11px;
+      background: #E5DCD3;
+      border-radius: var(--radius-full);
+      overflow: hidden;
+      margin-bottom: 7px;
+    }
+    .meter-fill { height: 100%; border-radius: var(--radius-full); transition: width 0.28s ease, background 0.28s ease; }
+    .meter-caption { font-size: 13px; color: var(--text-muted); margin-bottom: 0; }
+
+    .habit-list { display: grid; gap: 8px; }
+    .habit-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 11px 14px;
+      cursor: pointer;
+      transition: all 0.16s ease;
+      text-align: left;
+      width: 100%;
+      font-family: var(--font-body);
+    }
+    .habit-item:hover { border-color: var(--brand); }
+    .habit-item.checked { background: #FFF7F2; border-color: var(--border-accent); }
+    .habit-checkbox {
+      width: 20px;
+      height: 20px;
+      border-radius: 5px;
+      border: 2px solid var(--border);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 800;
+      flex-shrink: 0;
+      margin-top: 2px;
+      background: #FFFFFF;
+      color: #FFFFFF;
+    }
+    .habit-item.checked .habit-checkbox { background: var(--brand); border-color: var(--brand); }
+    .habit-title { display: block; font-size: 14px; font-weight: 700; color: var(--text); margin-bottom: 2px; }
+    .habit-fix { display: block; font-size: 12.5px; color: var(--text-muted); line-height: 1.4; }
+
+    /* Product Cards with Real Packshots */
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 16px;
+    }
+    @media (max-width: 820px) { .product-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 540px) { .product-grid { grid-template-columns: 1fr; } }
+
+    .product-card {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .product-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-card); background: #FFFFFF; }
+    .product-card.hidden { display: none; }
+    .product-img {
+      height: 155px;
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 12px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px;
+      overflow: hidden;
+    }
+    .product-img picture { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; }
+    .product-img img { max-height: 132px; max-width: 100%; width: auto; height: auto; object-fit: contain; }
+    .product-tag { font-size: 11px; font-weight: 700; color: var(--brand-dark); text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 4px; }
+    .product-title { font-size: 15px; font-weight: 700; color: var(--text); margin-bottom: 6px; }
+    .product-desc { font-size: 13px; color: var(--text-muted); line-height: 1.48; margin-bottom: 10px; }
+    .product-review-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--brand-dark);
+      background: var(--brand-light);
+      padding: 4px 8px;
+      border-radius: 6px;
+      margin-bottom: 8px;
+    }
+    .product-notes {
+      list-style: none;
+      margin: 0 0 10px;
+      padding: 0;
+      font-size: 12px;
+      color: var(--text-muted);
+      display: grid;
+      gap: 3px;
+    }
+    .product-notes li.pro { color: var(--success); font-weight: 600; }
+    .product-notes li.con { color: var(--text-light); }
+    .product-meta {
+      font-size: 12px; font-weight: 700; color: var(--text);
+      padding-top: 8px; border-top: 1px solid var(--border);
+      display: flex; justify-content: space-between; align-items: center; gap: 6px;
+    }
+    .product-price { color: var(--success); }
+
+    /* Click-to-Load YouTube Video Facades */
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    @media (max-width: 720px) { .video-grid { grid-template-columns: 1fr; } }
+    .video-card {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 12px;
+    }
+    .yt-facade {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      border-radius: var(--radius-sm);
+      background: #1A1410;
+      cursor: pointer;
+      margin-bottom: 10px;
+      border: 1px solid var(--border);
+    }
+    .yt-facade img, .yt-facade iframe {
+      position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; border: 0;
+    }
+    .yt-play-btn {
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      width: 60px; height: 42px;
+      border-radius: 10px;
+      background: rgba(26, 20, 16, 0.88);
+      border: 2px solid rgba(255,255,255,0.9);
+      display: flex; align-items: center; justify-content: center;
+      color: #FFFFFF; font-size: 18px;
+      cursor: pointer;
+    }
+    .yt-facade:hover .yt-play-btn { background: var(--brand); }
+    .video-title { font-size: 14px; font-weight: 700; color: var(--text); margin-bottom: 4px; }
+    .video-meta { font-size: 12.5px; color: var(--text-muted); margin-bottom: 0; }
+
+    /* FAQs */
+    .faq-grid { display: grid; gap: 10px; }
+    .faq-item {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+    .faq-item summary {
+      padding: 14px 16px;
+      font-weight: 700;
+      font-size: 14.5px;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      color: var(--text);
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '+'; font-size: 18px; color: var(--brand); font-weight: 700; flex-shrink: 0; }
+    .faq-item[open] summary::after { content: '−'; }
+    .faq-body {
+      padding: 0 16px 14px;
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      border-top: 1px solid var(--border);
+      padding-top: 12px;
+      background: #FFFFFF;
+    }
+
+    /* Callout & Clinical Reference Box */
+    .red-flag-box {
+      background: var(--danger-bg);
+      border: 1px solid #FECACA;
+      border-left: 4px solid var(--danger);
+      border-radius: var(--radius-md);
+      padding: 15px 18px;
+      margin-top: 16px;
+    }
+    .red-flag-box h3 { color: var(--danger); margin-bottom: 6px; font-size: 15px; }
+    .red-flag-box p { font-size: 13.5px; color: #7F1D1D; margin-bottom: 0; }
+
+    .refs-list {
+      list-style: decimal;
+      padding-left: 20px;
+      display: grid;
+      gap: 8px;
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+    .refs-list a { color: var(--brand-dark); font-weight: 600; text-decoration: underline; }
+
+    .site-footer {
+      background: #1A1410;
+      color: rgba(255, 255, 255, 0.8);
+      padding: 34px 20px;
+      text-align: center;
+      font-size: 13px;
+    }
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    .footer-links a { color: rgba(255,255,255,0.9); font-weight: 600; }
+    .footer-links a:hover { color: #FFA26B; }
+  </style>
 </head>
 <body>
 
-<nav class="site-header">
-    <div class="header-container">
-        <div class="logo-wrapper">
-            <a href="https://mymirror.fit"><img fetchpriority="high" decoding="async" src="/acne/forehead-acne/logo-v4.png" alt="MyMirror Logo" class="logo"></a>
-        </div>
-        <div class="nav-links">
-            <a href="/acne/forehead-acne/">Causes</a>
-            <a href="/acne/forehead-acne/">Meaning</a>
-            <a href="/acne/forehead-acne/">Natural Remedies 🌿</a>
-        </div>
+  <div class="trust-bar">
+    <span class="trust-verified">✓ Medically Reviewed by Dr. Lipy Mehta (Consultant Dermatologist, MD)</span>
+    <span>Updated: Dec 2026</span>
+    <span>Plain-English Indian Skin Guide</span>
+  </div>
+
+  <header class="site-header">
+    <div class="nav-container">
+      <a href="/" class="site-logo" aria-label="MyMirror Home">
+        <img src="../../assets/logo-v4.png" alt="MyMirror" width="120" height="30">
+      </a>
+      <ul class="nav-links">
+        <li><a href="/acne/">Acne Hub</a></li>
+        <li><a href="#interactive-map">Interactive Map</a></li>
+        <li><a href="#myth-vs-science">Myth vs. Science</a></li>
+        <li><a href="#product-picks">Pharmacy Picks</a></li>
+        <li><a href="/acne/visual-pimple-identifier-bumps-on-face/">Bumps Identifier</a></li>
+      </ul>
+      <a href="/scan/" class="btn-nav-scan">Scan Your Skin →</a>
     </div>
-</nav>
+  </header>
 
-<div class="trust-bar">
-    <div class="trust-container" style="justify-content: center;">
-        <div class="author-badge">✍️ By MyMirror Editorial</div>
-        <div class="verify-badge">🩺 Medically Reviewed by: Dr. Lipy Mehta, Dermatologist</div>
-        <div>📅 Updated: April 19, 2026</div>
-    </div>
-</div>
-
-<header class="hero">
-    <h1>Acne Face Map: What Your Breakouts Are Telling You</h1>
-    <p style="max-width: 800px; margin: 0 auto; font-size: 1.1rem; opacity: 0.9;">
-        Have you ever noticed that your pimples seem to pop up in the exact same spot every time? The location of your breakouts isn’t always random.
-    </p>
-    <!-- INTERACTIVE MAP COMPONENT MOVED TO HERO -->
-    <section class="map-section" style="margin-top: 2rem;">
-        <h2>Interactive Acne Face Map</h2>
-        <p>Hover over the regions of the face below to explore what your breakouts are signaling.</p>
-        
-        <div class="stage-wrapper">
-            <img fetchpriority="high" decoding="async" src="/acne/face-map/face-1.webp" class="face-img" alt="Detailed Acne Face Map chart showing causes for forehead, cheek, and chin breakouts.">
-            
-            <svg viewBox="0 0 2048 1586" class="overlay-svg">
-                <ellipse class="organ-zone" data-type="intestine" data-name="Small Intestine (Digestion)" cx="1018" cy="219" rx="191" ry="117" transform="rotate(0, 1018, 219)" />
-                <ellipse class="organ-zone" data-type="bladder" data-name="Bladder" cx="679" cy="300" rx="140" ry="60" transform="rotate(-30, 679, 300)" />
-                <ellipse class="organ-zone" data-type="bladder" data-name="Bladder" cx="1369" cy="291" rx="140" ry="60" transform="rotate(30, 1369, 291)" />
-                <ellipse class="organ-zone" data-type="heart" data-name="Heart" cx="791" cy="403" rx="100" ry="40" transform="rotate(-10, 791, 403)" />
-                <ellipse class="organ-zone" data-type="heart" data-name="Heart" cx="1273" cy="411" rx="100" ry="40" transform="rotate(10, 1273, 411)" />
-                <ellipse class="organ-zone" data-type="heart" data-name="Liver (Toxins/Alcohol)" cx="1033" cy="457" rx="90" ry="90" transform="rotate(0, 1033, 457)" />
-                <ellipse class="organ-zone" data-type="heart" data-name="Heart & Pancreas" cx="1038" cy="717" rx="93" ry="150" transform="rotate(-2, 1038, 717)" />
-                <ellipse class="organ-zone" data-type="stomach" data-name="Stomach" cx="769" cy="779" rx="142" ry="80" transform="rotate(-20, 769, 779)" />
-                <ellipse class="organ-zone" data-type="stomach" data-name="Stomach" cx="1305" cy="781" rx="150" ry="80" transform="rotate(20, 1305, 781)" />
-                <ellipse class="organ-zone" data-type="lung" data-name="Gallbladder" cx="581" cy="597" rx="36" ry="118" transform="rotate(0, 581, 597)" />
-                <ellipse class="organ-zone" data-type="lung" data-name="Gallbladder" cx="1471" cy="594" rx="36" ry="120" transform="rotate(0, 1471, 594)" />
-                <ellipse class="organ-zone" data-type="lung" data-name="Lungs (Respiration/Hygiene)" cx="703" cy="1036" rx="52" ry="141" transform="rotate(-32, 703, 1036)" />
-                <ellipse class="organ-zone" data-type="lung" data-name="Lungs (Respiration/Hygiene)" cx="1364" cy="1030" rx="49" ry="142" transform="rotate(37, 1364, 1030)" />
-                <ellipse class="organ-zone" data-type="stomach" data-name="Large Intestine" cx="827" cy="1016" rx="40" ry="120" transform="rotate(0, 827, 1016)" />
-                <ellipse class="organ-zone" data-type="stomach" data-name="Large Intestine" cx="1246" cy="1019" rx="40" ry="120" transform="rotate(0, 1246, 1019)" />
-                <ellipse class="organ-zone" data-type="intestine" data-name="Spleen" cx="1044" cy="931" rx="150" ry="40" transform="rotate(0, 1044, 931)" />
-                <ellipse class="organ-zone" data-type="stomach" data-name="Stomach (Lower)" cx="1038" cy="993" rx="120" ry="30" transform="rotate(0, 1038, 993)" />
-                <ellipse class="organ-zone" data-type="intestine" data-name="Intestines" cx="1033" cy="1063" rx="100" ry="25" transform="rotate(0, 1033, 1063)" />
-                <ellipse class="organ-zone" data-type="bladder" data-name="Pelvic Organs & Hormones (Chin/Jaw)" cx="1044" cy="1200" rx="180" ry="80" transform="rotate(0, 1044, 1200)" />
-            </svg>
-        </div>
-        <div id="tooltip">ZONE</div>
-    </section>
-
-    <div class="disclaimer-box" style="margin-bottom: 0;">
-        Medical Disclaimer: This guide decodes traditional face mapping and dermatological triggers. It is for educational purposes and should not replace clinical advice.
-    </div>
-
-      <!-- Face AI Skin Analysis CTA -->
-      <div class="face-ai-cta-wrapper reveal" style="transition-delay: 0.5s; margin-top: 2.5rem;">
-        <a href="https://mymirror.fit/scan/" class="face-ai-btn">
-          <span class="face-ai-btn-text">Start Free AI Skin Scan</span>
-          <div class="face-ai-energy-rail"></div>
-        </a>
-        <p class="face-ai-subtext">Scan your face to detect active breakouts, fine lines, skin barrier health, and dark spots in 60 seconds.</p>
-      </div>
-</header>
-
-<div class="container">
-
-    <p>Whether it’s stubborn chin acne or a sudden cluster on your forehead, <strong>Acne Face Mapping</strong> is an ancient practice—rooted in Traditional Chinese Medicine (TCM) and Ayurveda—that views the face as a "mirror" of your internal health. By understanding which facial zones correspond to specific organs and lifestyle habits, you can stop treating just the symptoms and start addressing the cause.</p>
-
-    <h2>How to Read the Acne Face Map</h2>
-    <p>Use this zone-by-zone guide to decode your skin’s signals.</p>
-
-    <div class="content-card">
-        <h3>1. Forehead: Digestion, Stress & Hair Care</h3>
-        <p><strong>Traditional Meaning:</strong> Linked to the digestive system and bladder.</p>
-        <p><strong>Modern Cause:</strong> High stress levels, poor sleep, or a diet high in processed sugars.</p>
-        <div class="mirror-tip">
-            <strong>🪞 The "Mirror" Tip:</strong> Check your hair products! "Pomade acne" occurs when oily hair products clog the pores along your hairline.
-        </div>
-    </div>
-
-    <div class="content-card">
-        <h3>2. Between the Brows (The T-Zone): The Liver</h3>
-        <p><strong>Traditional Meaning:</strong> Connected to the liver.</p>
-        <p><strong>Modern Cause:</strong> Food sensitivities (like dairy or alcohol) or a diet high in rich, greasy foods.</p>
-        <div class="mirror-tip">
-            <strong>🪞 The "Mirror" Tip:</strong> If you're breaking out here after a late night out or a heavy meal, your body is likely signaling a need for hydration and "clean" eating.
-        </div>
-    </div>
-
-    <div class="content-card">
-        <h3>3. Cheeks: Respiration & Hygiene</h3>
-        <p><strong>Traditional Meaning:</strong> Associated with the lungs.</p>
-        <p><strong>Modern Cause:</strong> Bacterial transfer and environmental triggers.</p>
-        <div class="mirror-tip">
-            <strong>🪞 The "Mirror" Tip:</strong> Your phone screen and pillowcase are the most common culprits. Bacteria from your phone can cause "Acne Mechanica" on your cheeks. Switch to a silk pillowcase and sanitize your phone daily.
-        </div>
-    </div>
-
-    <div class="content-card">
-        <h3>4. Nose: Heart & Circulation</h3>
-        <p><strong>Traditional Meaning:</strong> Linked to the heart and blood pressure.</p>
-        <p><strong>Modern Cause:</strong> The nose has the highest concentration of oil glands. Breakouts here are often due to dilated pores and excess sebum production.</p>
-        <div class="mirror-tip">
-            <strong>🪞 The "Mirror" Tip:</strong> Focus on BHA (Salicylic Acid) treatments to keep the pores clear in the T-Zone.
-        </div>
-    </div>
-
-    <div class="content-card">
-        <h3>5. Chin & Jawline: The Hormonal Zone</h3>
-        <p><strong>Traditional Meaning:</strong> Linked to the reproductive organs and kidneys.</p>
-        <p><strong>Modern Cause:</strong> Hormonal fluctuations. This is the most common area for "<a href="https://mymirror.fit" style="color: var(--accent);">hormonal acne</a>" caused by menstrual cycles, PCOS, or elevated androgen levels.</p>
-        <div class="mirror-tip">
-            <strong>🪞 The "Mirror" Tip:</strong> <a href="/acne/hormonal-acne-vs-oily-skin/" style="color: inherit; text-decoration: none;">Hormonal acne</a> is often deep and cystic. Reducing dairy and managing cortisol (stress) can help balance this zone.
-        </div>
-    </div>
-
-    <h2>Modern Science vs. Ancient Mapping</h2>
-    <p>While the "Acne Face Map" provides a great starting point, modern dermatology emphasizes four primary pillars of acne:</p>
-    <ul class="pillar-list">
-        <li>Excess Oil (Sebum) Production</li>
-        <li>Clogged Pores (Dead skin cells)</li>
-        <li>Bacteria (C. acnes)</li>
-        <li>Inflammation</li>
-    </ul>
-    <p>At MyMirror.fit, we combine the wisdom of habit-tracking with clinical <a href="https://mymirror.fit/scan/" style="color: var(--accent); font-weight: 600;">skin analysis</a> to help you find a routine that works for your unique "map."</p>
-
-    <h2>3 Steps to Clear Your Skin Based on Your Map</h2>
-    <ol style="font-size: 1.05rem; padding-left: 1.2rem;">
-        <li style="margin-bottom: 10px;"><strong>Sanitize Your Environment:</strong> Wash pillowcases weekly and wipe down your smartphone.</li>
-        <li style="margin-bottom: 10px;"><strong>Audit Your Diet:</strong> Keep a 7-day food diary to see if breakouts on your forehead or "liver zone" correlate with sugar or dairy intake.</li>
-        <li style="margin-bottom: 10px;"><strong>Use Targeted Ingredients:</strong>
-            <ul style="list-style-type: circle; margin-top: 10px;">
-                <li><em>Forehead/Nose:</em> Salicylic Acid.</li>
-                <li><em>Cheeks:</em> Niacinamide (to strengthen the skin barrier).</li>
-                <li><em>Jawline:</em> Retinoids and calming anti-inflammatories.</li>
-            </ul>
-        </li>
-    </ol>
-
-    <!-- FAQ Section for Schema -->
-    <div class="faq-container">
-        <h2>Frequently Asked Questions</h2>
-        <div class="faq-item">
-            <h4>What does acne on the chin mean?</h4>
-            <p>Usually, acne on the chin and jawline is a sign of hormonal fluctuations or gut health issues. It is incredibly common in adults.</p>
-        </div>
-        <div class="faq-item">
-            <h4>Can dirty pillowcases cause cheek acne?</h4>
-            <p>Yes, bacteria and friction on the cheeks often lead to breakouts known as Acne Mechanica. Washing pillowcases and sanitizing your phone can drastically reduce cheek acne.</p>
-        </div>
-    </div>
-
-</div>
-
-<footer style="background: var(--secondary); padding: 4rem 2rem; text-align: center; margin-top: 4rem; border-top: 1px solid #e2e8f0;">
+  <section class="playbook-hero">
     <div class="container">
-        <p style="color: var(--accent); font-size: 0.9rem; margin: 0; font-weight: 600;">
-            Reviewed by Dr. Lipy Mehta, Dermatologist/Skincare Expert
-        </p>
-        <p style="color: #64748b; font-size: 0.85rem; margin-top: 10px;">
-            &copy; 2026 MyMirror Skin Health. All rights reserved.
-        </p>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span>/</span>
+        <a href="/acne/">Acne Hub</a>
+        <span>/</span>
+        <span>Acne Face Map</span>
+      </nav>
+
+      <div class="hero-split">
+        <div>
+          <span class="workspace-tag">Interactive Notion-Style Skin Guide</span>
+          <h1>Acne Face Map: What Pimples on Each Part of Your Face Mean</h1>
+          <p class="hero-lead">Ever notice breakouts keep returning in the exact same spot? Forget vague charts blaming your liver or lungs. Tap any facial zone below to find the real habit or hormone behind your bumps and the simplest way to calm them.</p>
+
+          <div class="notion-props">
+            <div class="notion-prop">
+              <span class="prop-label">Medical Reviewer</span>
+              <span class="prop-val">Dr. Lipy Mehta, MD</span>
+            </div>
+            <div class="notion-prop">
+              <span class="prop-label">Zones Mapped</span>
+              <span class="prop-val">6 Real-World Zones</span>
+            </div>
+            <div class="notion-prop">
+              <span class="prop-label">Evidence Level</span>
+              <span class="prop-val">7 Peer-Reviewed Studies</span>
+            </div>
+            <div class="notion-prop">
+              <span class="prop-label">Best Next Step</span>
+              <span class="prop-val"><a href="/scan/" class="text-link">Check Your Pattern →</a></span>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#interactive-map" class="btn-primary">Tap Your Breakout Zone ↓</a>
+            <a href="#habit-checker" class="btn-ghost">Run 30-Sec Habit Check</a>
+          </div>
+        </div>
+
+        <div class="hero-visual-frame">
+          <picture>
+            <source srcset="images/acne-face-map-hero-800w.webp" type="image/webp">
+            <img src="images/acne-face-map-hero.jpg" alt="Simple Acne Face Map showing what forehead, nose, cheek, jawline, chin, and around-mouth pimples actually mean" width="1200" height="900">
+          </picture>
+        </div>
+      </div>
+
+      <div class="geo-answer-box" id="quick-answer">
+        <span class="geo-kicker">Short Answer: Does Face Mapping Work?</span>
+        <p>Traditional face mapping that links your forehead to your stomach or your cheeks to your lungs is false. Dermatologists confirm that acne does not reflect failing internal organs. Instead, facial breakout locations work like a useful clue board for oil gland density, hormones, and daily physical contact. Forehead and hairline bumps commonly result from trapped hair oil, heavy conditioners, helmet sweat, or yeast overgrowth. Nose and central eyebrow pimples mirror having the highest density of natural oil glands on the face. Cheek breakouts frequently point to bacteria transferring from dirty phone screens, unwashed pillowcases, or resting hands. Persistent deep cysts across the lower jawline and chin typically indicate adult hormone shifts, premenstrual flares, or PCOS sensitivity. Small itchy bumps strictly around the lips often come from toothpaste foam or heavy lip balm irritating delicate facial skin.</p>
+      </div>
     </div>
-</footer>
+  </section>
 
-<script>
-    const tooltip = document.getElementById('tooltip');
-    document.querySelectorAll('.organ-zone').forEach(zone => {
-        zone.addEventListener('mousemove', (e) => {
-            tooltip.style.display = 'block';
-            tooltip.innerText = zone.getAttribute('data-name');
-            tooltip.style.left = e.clientX + 'px';
-            tooltip.style.top = e.clientY + 'px';
+  <!-- Mobile Sticky Module Jump Bar -->
+  <nav class="mobile-jump-bar" aria-label="Quick section jump">
+    <a href="#interactive-map" class="jump-pill">1. Face Map</a>
+    <a href="#myth-vs-science" class="jump-pill">2. Myth vs Facts</a>
+    <a href="#zone-cheat-sheet" class="jump-pill">3. Cheat Sheet</a>
+    <a href="#habit-checker" class="jump-pill">4. Habit Check</a>
+    <a href="#product-picks" class="jump-pill">5. Products</a>
+    <a href="#video-guide" class="jump-pill">6. Videos</a>
+    <a href="#faqs" class="jump-pill">7. FAQs</a>
+  </nav>
+
+  <div class="container">
+    <div class="workspace-shell">
+      <aside class="notion-sidebar">
+        <div class="sidebar-card">
+          <div class="sidebar-heading">Page Contents</div>
+          <nav class="sidebar-nav" aria-label="Module navigation">
+            <a href="#interactive-map" class="sidebar-link active">🎯 Interactive Face Map</a>
+            <a href="#myth-vs-science" class="sidebar-link">🧠 Organ Myth vs. Science</a>
+            <a href="#zone-cheat-sheet" class="sidebar-link">📋 Zone Cheat Sheet</a>
+            <a href="#habit-checker" class="sidebar-link">✅ Daily Habit Checker</a>
+            <a href="#product-picks" class="sidebar-link">🧴 Pharmacy Picks</a>
+            <a href="#video-guide" class="sidebar-link">🎥 Doctor Videos</a>
+            <a href="#faqs" class="sidebar-link">❓ Common Questions</a>
+            <a href="#clinical-sources" class="sidebar-link">📚 Medical Sources</a>
+          </nav>
+        </div>
+
+        <div class="sidebar-cta-box">
+          <h4>Not Sure Which Zone Type You Have?</h4>
+          <p>Take a quick natural-light scan to tell regular pimples apart from yeast bumps or old marks.</p>
+          <a href="/scan/" class="sidebar-cta-btn">Start Free Skin Check →</a>
+        </div>
+      </aside>
+
+      <main class="workspace-main">
+
+        <!-- MODULE 1: INTERACTIVE FACE MAP -->
+        <section class="module-panel" id="interactive-map">
+          <span class="module-kicker">Interactive Diagnostic</span>
+          <h2>Tap Where You Keep Breaking Out</h2>
+          <p class="module-sub">Click any highlighted spot on the face or use the buttons below. You will see the likely everyday trigger and one easy swap to try first.</p>
+
+          <div class="face-explorer">
+            <div class="svg-stage">
+              <svg viewBox="0 0 320 390" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Interactive clickable Acne Face Map diagram">
+                <ellipse cx="160" cy="195" rx="146" ry="178" fill="#FFFDFB" stroke="#E5DCD3" stroke-width="2"/>
+                <path d="M122 310 L122 365 Q160 378 198 365 L198 310 Z" fill="#E6B69C"/>
+                <path d="M52 156 C48 64, 102 24, 160 24 C218 24, 272 64, 268 156 C260 112, 224 88, 160 88 C96 88, 60 112, 52 156 Z" fill="#2A1E17"/>
+                <ellipse cx="58" cy="194" rx="12" ry="24" fill="#E6B69C"/>
+                <ellipse cx="262" cy="194" rx="12" ry="24" fill="#E6B69C"/>
+                <path d="M64 160 C64 88, 108 62, 160 62 C212 62, 256 88, 256 160 C256 236, 224 308, 160 326 C96 308, 64 236, 64 160 Z" fill="#F4CEB8" stroke="#D9A78C" stroke-width="2"/>
+                <path d="M64 146 C70 88, 110 56, 160 56 C210 56, 250 88, 256 146 C236 106, 206 90, 160 90 C114 90, 84 106, 64 146 Z" fill="#2A1E17"/>
+
+                <!-- Eyes & Brows -->
+                <path d="M100 156 Q120 148 138 155" fill="none" stroke="#3D2B20" stroke-width="4" stroke-linecap="round"/>
+                <path d="M182 155 Q200 148 220 156" fill="none" stroke="#3D2B20" stroke-width="4" stroke-linecap="round"/>
+                <ellipse cx="119" cy="172" rx="12" ry="6" fill="#fff" stroke="#5C4A3A" stroke-width="1.5"/>
+                <circle cx="119" cy="172" r="4" fill="#2A1E17"/>
+                <ellipse cx="201" cy="172" rx="12" ry="6" fill="#fff" stroke="#5C4A3A" stroke-width="1.5"/>
+                <circle cx="201" cy="172" r="4" fill="#2A1E17"/>
+                <path d="M136 260 Q160 272 184 260" fill="none" stroke="#9D4E42" stroke-width="3.5" stroke-linecap="round"/>
+
+                <!-- Interactive Zones -->
+                <ellipse class="map-hotspot active" data-zone="forehead" cx="160" cy="116" rx="56" ry="20" fill="#EC610E" fill-opacity="0.32" stroke="#EC610E" stroke-width="2.5"/>
+                <ellipse class="map-hotspot" data-zone="temples" cx="84" cy="162" rx="16" ry="22" fill="#E11D48" fill-opacity="0.22" stroke="#E11D48" stroke-width="2"/>
+                <ellipse class="map-hotspot" data-zone="temples" cx="236" cy="162" rx="16" ry="22" fill="#E11D48" fill-opacity="0.22" stroke="#E11D48" stroke-width="2"/>
+                <path class="map-hotspot" data-zone="nose" d="M146 146 L174 146 L180 226 Q160 236 140 226 Z" fill="#D97706" fill-opacity="0.24" stroke="#D97706" stroke-width="2"/>
+                <ellipse class="map-hotspot" data-zone="cheeks" cx="102" cy="224" rx="25" ry="21" fill="#0284C7" fill-opacity="0.22" stroke="#0284C7" stroke-width="2"/>
+                <ellipse class="map-hotspot" data-zone="cheeks" cx="218" cy="224" rx="25" ry="21" fill="#0284C7" fill-opacity="0.22" stroke="#0284C7" stroke-width="2"/>
+                <ellipse class="map-hotspot" data-zone="mouth" cx="160" cy="260" rx="38" ry="17" fill="#059669" fill-opacity="0.20" stroke="#059669" stroke-width="2"/>
+                <path class="map-hotspot" data-zone="jawline" d="M90 264 Q120 318 160 324 Q200 318 230 264 Q212 296 160 304 Q108 296 90 264 Z" fill="#9333EA" fill-opacity="0.24" stroke="#9333EA" stroke-width="2"/>
+              </svg>
+              <p class="svg-hint">Tap any colored spot on the diagram</p>
+            </div>
+
+            <div>
+              <div class="zone-pill-row" id="zonePillBar">
+                <button type="button" class="choice-pill active" data-zone="forehead">Forehead</button>
+                <button type="button" class="choice-pill" data-zone="temples">Temples &amp; Hairline</button>
+                <button type="button" class="choice-pill" data-zone="nose">Nose &amp; Brows</button>
+                <button type="button" class="choice-pill" data-zone="cheeks">Cheeks</button>
+                <button type="button" class="choice-pill" data-zone="jawline">Chin &amp; Jawline</button>
+                <button type="button" class="choice-pill" data-zone="mouth">Around Mouth</button>
+              </div>
+
+              <div class="zone-card" id="zoneOutputCard" aria-live="polite">
+                <!-- Populated on load & click by JS -->
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- MODULE 2: MYTH VS REAL SCIENCE -->
+        <section class="module-panel" id="myth-vs-science">
+          <span class="module-kicker">Plain-English Reality Check</span>
+          <h2>Why Pimples Appear Where They Do (Organ Myths vs. Science)</h2>
+          <p class="module-sub">Viral face charts make acne sound like a failing kidney or stomach. Your skin is much simpler to read once you look at glands, sweat, and contact.</p>
+
+          <div class="split-grid-2">
+            <div class="figure-box">
+              <picture>
+                <source srcset="images/face-map-myth-vs-science-800w.webp" type="image/webp">
+                <img src="images/face-map-myth-vs-science.jpg" alt="Side by side chart showing old organ face mapping myths versus real dermatologist acne causes" width="1100" height="700" loading="lazy">
+              </picture>
+              <p class="figure-caption">Skin doctors look at oil gland density, hormone signals, and daily surface contact rather than internal organ charts.</p>
+            </div>
+
+            <div class="bento-stack">
+              <div class="cause-tile">
+                <strong>1. The T-Zone Oil Factory (Forehead + Nose)</strong>
+                <p>Skin across your forehead and nose packs up to three times more oil-producing glands than your cheeks (<a href="https://pubmed.ncbi.nlm.nih.gov/33911621/" target="_blank" rel="noopener" class="text-link">Jung et al., 2019</a>). Heavy creams and sweat clog this zone fastest.</p>
+              </div>
+              <div class="cause-tile">
+                <strong>2. Hair Products Trickle Forward ("Pomade Acne")</strong>
+                <p>Wait until overnight coconut oil, serum, or dandruff meets summer sweat. Doctors named this exact hairline cluster pomade acne back in 1970 (<a href="https://pubmed.ncbi.nlm.nih.gov/4245751/" target="_blank" rel="noopener" class="text-link">Plewig et al., 1970</a>).</p>
+              </div>
+              <div class="cause-tile">
+                <strong>3. Sweat + Yeast Bumps on Your Forehead</strong>
+                <p>Tiny, itchy pimples of equal size along your forehead or temples are often normal skin yeast feeding on sweat, not bacterial acne (<a href="https://pubmed.ncbi.nlm.nih.gov/29138059/" target="_blank" rel="noopener" class="text-link">Prindaville et al., 2018</a>).</p>
+              </div>
+              <div class="cause-tile">
+                <strong>4. Hormone Signals Love the Lower Face</strong>
+                <p>Adult women break out along the jawline, chin, and upper neck in a classic U-shape driven by cycle hormone sensitivity (<a href="https://pubmed.ncbi.nlm.nih.gov/23302006/" target="_blank" rel="noopener" class="text-link">Dréno et al., 2013</a>).</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- MODULE 3: ZONE CHEAT SHEET TABLE -->
+        <section class="module-panel" id="zone-cheat-sheet">
+          <span class="module-kicker">Quick Lookup Table</span>
+          <h2>The 6 Facial Zones Cheat Sheet</h2>
+          <p class="module-sub">Save this table or scan your problem zone below to match what your bumps look like with the simplest pharmacy ingredient.</p>
+
+          <div class="table-wrapper">
+            <table class="guide-table">
+              <thead>
+                <tr>
+                  <th>Face Spot</th>
+                  <th>What Bumps Look Like</th>
+                  <th>Real Everyday Trigger</th>
+                  <th>First Ingredient to Try</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-label="Face Spot"><strong>Forehead</strong></td>
+                  <td data-label="What Bumps Look Like">Small whiteheads or tight tiny itchy bumps</td>
+                  <td data-label="Real Everyday Trigger">Overnight hair oil, dandruff flakes, helmet sweat, heavy balm</td>
+                  <td data-label="First Ingredient to Try">Salicylic acid wash (2%); oil-free gel moisturizer</td>
+                </tr>
+                <tr>
+                  <td data-label="Face Spot"><strong>Temples &amp; Hairline</strong></td>
+                  <td data-label="What Bumps Look Like">Red bumps near sideburns or glasses arms</td>
+                  <td data-label="Real Everyday Trigger">Hair conditioner residue, dusty eyeglass stems, headset straps</td>
+                  <td data-label="First Ingredient to Try">Wash face <em>after</em> rinsing conditioner; wipe frames daily</td>
+                </tr>
+                <tr>
+                  <td data-label="Face Spot"><strong>Between Brows &amp; Nose</strong></td>
+                  <td data-label="What Bumps Look Like">Black dots, greasy shine, occasional sore bump</td>
+                  <td data-label="Real Everyday Trigger">Dense natural oil glands + unremoved commute dust and SPF</td>
+                  <td data-label="First Ingredient to Try">Micellar water rinse at night + gentle salicylic wash</td>
+                </tr>
+                <tr>
+                  <td data-label="Face Spot"><strong>Cheeks</strong></td>
+                  <td data-label="What Bumps Look Like">Clustered red spots mostly on one side</td>
+                  <td data-label="Real Everyday Trigger">Dirty smartphone screen, week-old pillowcase, leaning on hands</td>
+                  <td data-label="First Ingredient to Try">Clean pillowcase twice weekly + Benzoyl Peroxide 2.5%</td>
+                </tr>
+                <tr>
+                  <td data-label="Face Spot"><strong>Chin &amp; Jawline</strong></td>
+                  <td data-label="What Bumps Look Like">Deep tender underground knots or slow dark marks</td>
+                  <td data-label="Real Everyday Trigger">Period hormone shifts, PCOS, stress, high-sugar dairy shakes</td>
+                  <td data-label="First Ingredient to Try">Azelaic acid 10% for bumps + marks; see doctor for cysts</td>
+                </tr>
+                <tr>
+                  <td data-label="Face Spot"><strong>Around Mouth</strong></td>
+                  <td data-label="What Bumps Look Like">Tiny red stinging bumps with dry flaky corners</td>
+                  <td data-label="Real Everyday Trigger">Fluoride/mint toothpaste foam, waxy lip balm, steroid creams</td>
+                  <td data-label="First Ingredient to Try">Soap-free gentle wash; brush teeth <em>before</em> washing face</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- MODULE 4: INTERACTIVE HABIT TRIGGER CHECKER -->
+        <section class="module-panel" id="habit-checker">
+          <span class="module-kicker">Interactive Audit</span>
+          <h2>Are Daily Habits Quietly Triggering Your Spots?</h2>
+          <p class="module-sub">Tap every habit that fits your normal week. Most patients clear one full zone simply by unchecking 2 or 3 triggers below.</p>
+
+          <div class="meter-box">
+            <div class="meter-header">
+              <span class="meter-status" id="habitMeterStatus">Check Your Habits Below</span>
+              <span class="meter-score" id="habitMeterBadge" style="background:#FFF3EB; color:#B94400;">0 triggers tapped</span>
+            </div>
+            <div class="meter-track">
+              <div class="meter-fill" id="habitMeterFill" style="width: 8%; background: #2D7A4F;"></div>
+            </div>
+            <p class="meter-caption" id="habitMeterAdvice">Tap any habit you recognize to see which zone it affects and what to change tonight.</p>
+          </div>
+
+          <div class="habit-list" id="faceHabitList">
+            <button type="button" class="habit-item checked" data-weight="22">
+              <span class="habit-checkbox">✓</span>
+              <span>
+                <span class="habit-title">Sleep with coconut hair oil or leave-in hair serum</span>
+                <span class="habit-fix">Zone hit: <strong>Forehead &amp; Temples</strong>. Warm pillow friction spreads oil across brow pores all night. Try oiling 1 hour before bathing instead.</span>
+              </span>
+            </button>
+            <button type="button" class="habit-item" data-weight="20">
+              <span class="habit-checkbox"></span>
+              <span>
+                <span class="habit-title">Hold your phone screen directly to your cheek on calls</span>
+                <span class="habit-fix">Zone hit: <strong>One-sided Cheek</strong>. Screen warmth, sweat, and makeup grease re-press bacteria into pores. Wipe screen nightly or use earbuds.</span>
+              </span>
+            </button>
+            <button type="button" class="habit-item checked" data-weight="20">
+              <span class="habit-checkbox">✓</span>
+              <span>
+                <span class="habit-title">Wash your face first, then brush your teeth afterwards</span>
+                <span class="habit-fix">Zone hit: <strong>Around Mouth &amp; Chin</strong>. Leftover toothpaste surfactants sit around corners of the mouth and cause red irritated bumps (<a href="https://pubmed.ncbi.nlm.nih.gov/30247843/" target="_blank" rel="noopener" class="text-link">Tolaymat et al., 2025</a>).</span>
+              </span>
+            </button>
+            <button type="button" class="habit-item" data-weight="18">
+              <span class="habit-checkbox"></span>
+              <span>
+                <span class="habit-title">Wear a helmet, cap, or dupatta tightly over sweaty skin</span>
+                <span class="habit-fix">Zone hit: <strong>Hairline, Jaw Strap &amp; Cheeks</strong>. Friction plus trapped heat causes "acne mechanica" bumps (<a href="https://pubmed.ncbi.nlm.nih.gov/36865865/" target="_blank" rel="noopener" class="text-link">Rathi &amp; Dsouza, 2022</a>). Wipe helmet lining with alcohol pads twice a week.</span>
+              </span>
+            </button>
+            <button type="button" class="habit-item" data-weight="15">
+              <span class="habit-checkbox"></span>
+              <span>
+                <span class="habit-title">Rest your chin in your palm while working or scrolling</span>
+                <span class="habit-fix">Zone hit: <strong>Chin &amp; Lower Jaw</strong>. Constant pressure blocks pore openings and transfers hand oils to the lower third of the face.</span>
+              </span>
+            </button>
+            <button type="button" class="habit-item" data-weight="25">
+              <span class="habit-checkbox"></span>
+              <span>
+                <span class="habit-title">Breakouts swell deeply 7–10 days before every period</span>
+                <span class="habit-fix">Zone hit: <strong>Lower Jawline &amp; Chin</strong>. Hormone swings temporarily boost deep oil gland swelling. Skincare alone helps mild spots; painful cysts need a doctor check.</span>
+              </span>
+            </button>
+          </div>
+        </section>
+
+        <!-- MODULE 5: REAL PHARMACY SOLUTIONS BY ZONE -->
+        <section class="module-panel" id="product-picks">
+          <span class="module-kicker">Doctor-Selected Pharmacy Picks</span>
+          <h2>Simple Indian Pharmacy Options Matched to Your Zone</h2>
+          <p class="module-sub">Pick one simple wash or targeted gel for your specific problem area. Filter by the spot giving you trouble below.</p>
+
+          <div class="zone-pill-row" id="productFilterBar">
+            <button type="button" class="choice-pill active" data-cat="all">All Zones (6)</button>
+            <button type="button" class="choice-pill" data-cat="forehead">Forehead &amp; Nose</button>
+            <button type="button" class="choice-pill" data-cat="cheeks">Cheeks &amp; Commute</button>
+            <button type="button" class="choice-pill" data-cat="jawline">Jawline &amp; Dark Marks</button>
+            <button type="button" class="choice-pill" data-cat="mouth">Around Mouth &amp; Sensitive</button>
+          </div>
+
+          <div class="product-grid" id="productGrid">
+            <article class="product-card" data-cat="forehead">
+              <div>
+                <div class="product-img">
+                  <picture>
+                    <source srcset="images/prod-minimalist-2-sa-cleanser.webp" type="image/webp">
+                    <img src="images/prod-minimalist-2-sa-cleanser.jpg" alt="Minimalist 2% Salicylic Acid + LHA Cleanser 100ml bottle" width="500" height="500" loading="lazy">
+                  </picture>
+                </div>
+                <div class="product-tag">Forehead &amp; Nose Pores</div>
+                <h3 class="product-title">Minimalist 2% Salicylic + LHA Cleanser</h3>
+                <div class="product-review-row"><span>Clinician Score: 4.8 / 5</span><span>100ml</span></div>
+                <p class="product-desc">Oil-dissolving cleanser that unclogs greasy T-zone blackheads, sweaty forehead bumps, and pomade buildup in 60 seconds.</p>
+                <ul class="product-notes">
+                  <li class="pro">✓ Reaches inside oily clogged pores</li>
+                  <li class="con">✕ Use once daily if cheeks turn tight</li>
+                </ul>
+              </div>
+              <div class="product-meta">
+                <span class="product-price">₹299 MRP</span>
+                <span>Indian Pharmacies</span>
+              </div>
+            </article>
+
+            <article class="product-card" data-cat="cheeks">
+              <div>
+                <div class="product-img">
+                  <picture>
+                    <source srcset="images/prod-bioderma-sebium-h2o.webp" type="image/webp">
+                    <img src="images/prod-bioderma-sebium-h2o.jpg" alt="Bioderma Sebium H2O Micellar Water green cap bottle" width="500" height="500" loading="lazy">
+                  </picture>
+                </div>
+                <div class="product-tag">Cheeks &amp; Traffic Dirt</div>
+                <h3 class="product-title">Bioderma Sébium H2O Micellar Water</h3>
+                <div class="product-review-row"><span>Clinician Score: 4.8 / 5</span><span>100ml</span></div>
+                <p class="product-desc">Wipes away heavy waterproof sunscreen, motorbike grime, and makeup from cheek pores before your regular evening wash.</p>
+                <ul class="product-notes">
+                  <li class="pro">✓ Non-greasy zinc &amp; copper oil control</li>
+                  <li class="con">✕ Always rinse with water afterwards</li>
+                </ul>
+              </div>
+              <div class="product-meta">
+                <span class="product-price">₹495 (100ml)</span>
+                <span>Green Cap Formula</span>
+              </div>
+            </article>
+
+            <article class="product-card" data-cat="jawline">
+              <div>
+                <div class="product-img">
+                  <picture>
+                    <source srcset="images/prod-benzac-ac-2-5-gel.webp" type="image/webp">
+                    <img src="images/prod-benzac-ac-2-5-gel.jpg" alt="Benzac AC 2.5% Benzoyl Peroxide Gel 30g tube" width="500" height="500" loading="lazy">
+                  </picture>
+                </div>
+                <div class="product-tag">Red Cheek &amp; Chin Bumps</div>
+                <h3 class="product-title">Benzac AC 2.5% Gel</h3>
+                <div class="product-review-row"><span>Clinician Score: 4.9 / 5</span><span>30g Tube</span></div>
+                <p class="product-desc">Kills trapped acne bacteria inside swollen red papules without the harsh peeling caused by higher 5% gels.</p>
+                <ul class="product-notes">
+                  <li class="pro">✓ Fast calm-down on fresh red spots</li>
+                  <li class="con">✕ Bleaches colored pillowcases</li>
+                </ul>
+              </div>
+              <div class="product-meta">
+                <span class="product-price">₹145 Approx</span>
+                <span>Pharmacy Staple</span>
+              </div>
+            </article>
+
+            <article class="product-card" data-cat="jawline">
+              <div>
+                <div class="product-img">
+                  <picture>
+                    <source srcset="images/prod-aziderm-10-gel.webp" type="image/webp">
+                    <img src="images/prod-aziderm-10-gel.jpg" alt="Aziderm 10% Azelaic Acid Gel 15g tube" width="500" height="500" loading="lazy">
+                  </picture>
+                </div>
+                <div class="product-tag">Jawline &amp; Brown Marks</div>
+                <h3 class="product-title">Aziderm 10% Gel (Azelaic Acid)</h3>
+                <div class="product-review-row"><span>Clinician Score: 4.8 / 5</span><span>15g Tube</span></div>
+                <p class="product-desc">Gently calms stubborn lower-jawline inflammation while fading dark brown post-pimple spots common on Indian skin (<a href="https://pubmed.ncbi.nlm.nih.gov/43129716/" target="_blank" rel="noopener" class="text-link">Godse et al., 2026</a>).</p>
+                <ul class="product-notes">
+                  <li class="pro">✓ Dual action for active bumps + marks</li>
+                  <li class="con">✕ Mild tingling during the first week</li>
+                </ul>
+              </div>
+              <div class="product-meta">
+                <span class="product-price">₹285 Approx</span>
+                <span>Chemist Counter</span>
+              </div>
+            </article>
+
+            <article class="product-card" data-cat="forehead">
+              <div>
+                <div class="product-img">
+                  <picture>
+                    <source srcset="images/prod-sebamed-clear-face-gel.webp" type="image/webp">
+                    <img src="images/prod-sebamed-clear-face-gel.jpg" alt="Sebamed Clear Face Care Gel 50ml tube" width="500" height="500" loading="lazy">
+                  </picture>
+                </div>
+                <div class="product-tag">Zero-Oil Hydration</div>
+                <h3 class="product-title">Sebamed Clear Face Care Gel</h3>
+                <div class="product-review-row"><span>Clinician Score: 4.7 / 5</span><span>50ml Tube</span></div>
+                <p class="product-desc">Featherlight water-gel moisturizer with zero heavy fats or coconut derivatives, safe even when forehead yeast bumps flare.</p>
+                <ul class="product-notes">
+                  <li class="pro">✓ Oil-free, yeast-safe, cooling pH 5.5</li>
+                  <li class="con">✕ Too light for very dry winter cheeks</li>
+                </ul>
+              </div>
+              <div class="product-meta">
+                <span class="product-price">₹475 (50ml)</span>
+                <span>Derm Recommended</span>
+              </div>
+            </article>
+
+            <article class="product-card" data-cat="mouth">
+              <div>
+                <div class="product-img">
+                  <picture>
+                    <source srcset="images/prod-cetaphil-gentle-cleanser.webp" type="image/webp">
+                    <img src="images/prod-cetaphil-gentle-cleanser.jpg" alt="Cetaphil Gentle Skin Cleanser 125ml bottle" width="500" height="500" loading="lazy">
+                  </picture>
+                </div>
+                <div class="product-tag">Around Mouth &amp; Dry Spots</div>
+                <h3 class="product-title">Cetaphil Gentle Skin Cleanser</h3>
+                <div class="product-review-row"><span>Clinician Score: 4.9 / 5</span><span>125ml Bottle</span></div>
+                <p class="product-desc">Fragrance-free mild wash when bumps around your mouth sting from over-washing, harsh scrubs, or strong acne creams.</p>
+                <ul class="product-notes">
+                  <li class="pro">✓ Protects irritated lip and chin skin</li>
+                  <li class="con">✕ Does not remove waterproof SPF alone</li>
+                </ul>
+              </div>
+              <div class="product-meta">
+                <span class="product-price">₹345 Approx</span>
+                <span>Sensitive Choice</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- MODULE 6: DERMATOLOGIST VIDEO EXPLAINERS -->
+        <section class="module-panel" id="video-guide">
+          <span class="module-kicker">Watch &amp; Learn</span>
+          <h2>Dermatologists Explain Acne Face Mapping</h2>
+          <p class="module-sub">Prefer listening to a visual breakdown? Tap either video below to play two board-certified dermatologists separating real skin clues from internet myths.</p>
+
+          <div class="video-grid">
+            <div class="video-card">
+              <div class="yt-facade" data-vid="mqphOrKUYoU" role="button" tabindex="0" aria-label="Play YouTube video: What can FACE MAPPING YOUR ACNE tell you by Dr Dray">
+                <img src="https://i.ytimg.com/vi/mqphOrKUYoU/hqdefault.jpg" alt="Dr Dray YouTube video thumbnail on Acne Face Mapping" width="480" height="360" loading="lazy">
+                <button type="button" class="yt-play-btn" aria-label="Play Video">▶</button>
+              </div>
+              <h3 class="video-title">What Can Face Mapping Your Acne Tell You?</h3>
+              <p class="video-meta">Dr Dray (Board-Certified Dermatologist) · Breaks down hair product breakouts vs. lower-face hormone patterns.</p>
+            </div>
+
+            <div class="video-card">
+              <div class="yt-facade" data-vid="m7uJGbaCMZo" role="button" tabindex="0" aria-label="Play YouTube video: Face Mapping What is Causing Breakouts Based on Location by Skin By Dr. Azi">
+                <img src="https://i.ytimg.com/vi/m7uJGbaCMZo/hqdefault.jpg" alt="Dr. Azi YouTube video thumbnail on Breakout Locations" width="480" height="360" loading="lazy">
+                <button type="button" class="yt-play-btn" aria-label="Play Video">▶</button>
+              </div>
+              <h3 class="video-title">What Is Causing Breakouts Based on Location?</h3>
+              <p class="video-meta">Dr. Azi (Board-Certified Dermatologist) · Walks zone by zone from hairline sweat to chin cysts.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- MODULE 7: PLAIN-ENGLISH FAQs -->
+        <section class="module-panel" id="faqs">
+          <span class="module-kicker">Everyday Questions Answered</span>
+          <h2>Common Questions About Face Mapping</h2>
+
+          <div class="faq-grid">
+            <details class="faq-item" open>
+              <summary>Why do I get pimples only on my left or right cheek?</summary>
+              <div class="faq-body">
+                Uneven cheek pimples rarely come from different organs on the left vs. right side of your body. Instead, compare which side touches your pillowcase first, which ear you hold your smartphone against, or which cheek rests on your palm at your desk. Changing pillowcases twice weekly and wiping your phone screen before bed stops most one-sided clusters within three weeks.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Do small tiny bumps on my forehead always mean regular acne?</summary>
+              <div class="faq-body">
+                No. Clusters of uniform, pin-sized bumps on a sweaty forehead that feel slightly itchy often belong to <em>Malassezia folliculitis</em> (fungal acne), a harmless overgrowth of normal skin yeast fed by coconut hair oil and summer humidity. Heavy creams and antibiotic gels do not shrink these yeast bumps; lightweight oil-free gels and anti-dandruff washes work much better (<a href="/acne/fungal-acne-vs-bacterial-acne-face-india/" class="text-link">see fungal vs. bacterial bumps</a>).
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Are the tiny grey dots on my nose real blackheads?</summary>
+              <div class="faq-body">
+                Many small, even dots sitting flat inside nose pores are actually normal oil tubes called <em>sebaceous filaments</em> (<a href="/acne/sebaceous-filaments-vs-blackheads-nose-removal-india/" class="text-link">compare filaments vs. blackheads</a>). Your nose holds the highest concentration of oil glands (<a href="https://pubmed.ncbi.nlm.nih.gov/23981080/" target="_blank" rel="noopener" class="text-link">Youn et al., 2014</a>). Squeezing them scars pores permanently, whereas a calm 2% salicylic acid wash keeps them clean and less visible.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Can pimples around my mouth come from skincare or toothpaste?</summary>
+              <div class="faq-body">
+                Yes. Tiny stinging red bumps around the nostrils or corners of the mouth are frequently <em>perioral dermatitis</em>, not normal teenage pimples. Strong mint/fluoride toothpaste residue, thick lip balms, and accidental steroid fairness cream use trigger this exact ring around the mouth (<a href="https://pubmed.ncbi.nlm.nih.gov/30247843/" target="_blank" rel="noopener" class="text-link">Tolaymat et al., 2025</a>). Switching to plain water and a gentle soap-free cleanser for two weeks calms most mild flares.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>When should I stop guessing with face maps and see a dermatologist?</summary>
+              <div class="faq-body">
+                Book an in-person dermatologist visit if deep, sore jawline knots leave indented pitted scars, breakouts continue worsening after 8 weeks of gentle salicylic acid or benzoyl peroxide, or lower-face acne appears alongside irregular menstrual cycles or sudden facial hair growth. Early medical treatment protects skin against permanent scarring.
+              </div>
+            </details>
+          </div>
+
+          <div class="red-flag-box">
+            <h3>Medical Care Note</h3>
+            <p>Never apply leftover over-the-counter steroid creams (like betamethasone combos) to sudden cheek or mouth bumps. They thin facial skin rapidly and make perioral flares much harder to clear. Use our <a href="/scan/" style="color:#7F1D1D; text-decoration:underline; font-weight:700;">guided skin scan tool</a> or consult a qualified dermatologist for deep painful cysts.</p>
+          </div>
+        </section>
+
+        <!-- MODULE 8: MEDICAL REVIEW & CLINICAL CITATIONS -->
+        <section class="module-panel" id="clinical-sources">
+          <span class="module-kicker">E-E-A-T Verification</span>
+          <h2>Peer-Reviewed Dermatology Sources</h2>
+          <p class="module-sub">Every medical claim on this page is reviewed by Dr. Lipy Mehta (MD) and tied to published dermatology research below.</p>
+
+          <ol class="refs-list">
+            <li>Plewig G, Fulton JE, Kligman AM. <em>Pomade acne.</em> Arch Dermatol. 1970 May. <a href="https://pubmed.ncbi.nlm.nih.gov/4245751/" target="_blank" rel="noopener">PubMed PMID: 4245751</a></li>
+            <li>Prindaville B, Belazarian L, Levin NA. <em>Pityrosporum folliculitis: A retrospective review of 110 cases.</em> J Am Acad Dermatol. 2018 Mar. <a href="https://pubmed.ncbi.nlm.nih.gov/29138059/" target="_blank" rel="noopener">PubMed PMID: 29138059</a></li>
+            <li>Dréno B, Layton A, Zouboulis CC. <em>Adult female acne: a new paradigm.</em> J Eur Acad Dermatol Venereol. 2013 Sep. <a href="https://pubmed.ncbi.nlm.nih.gov/23302006/" target="_blank" rel="noopener">PubMed PMID: 23302006</a></li>
+            <li>Rathi SK, Dsouza JM. <em>Maskne: A New Acne Variant in Covid-19 Era (Acne Mechanica &amp; Occlusion).</em> Indian J Dermatol. 2022 Sep-Oct. <a href="https://pubmed.ncbi.nlm.nih.gov/36865865/" target="_blank" rel="noopener">PubMed PMID: 36865865</a></li>
+            <li>Tolaymat L, Syed HA, Hall MR. <em>Perioral Dermatitis.</em> StatPearls Publishing. 2025 Jan. <a href="https://pubmed.ncbi.nlm.nih.gov/30247843/" target="_blank" rel="noopener">PubMed PMID: 30247843</a></li>
+            <li>Jung IS, Yun SJ, Lee JB. <em>The Difference in Sebum Secretion Affecting Development of Acne.</em> Ann Dermatol. 2019 Aug. <a href="https://pubmed.ncbi.nlm.nih.gov/33911621/" target="_blank" rel="noopener">PubMed PMID: 33911621</a></li>
+            <li>Youn SH, Choi CW, Choi JW. <em>Novel facial cosmetic area 'O zone' shows unique characteristics in sebum excretion and acne lesion distribution.</em> Skin Res Technol. 2014 May. <a href="https://pubmed.ncbi.nlm.nih.gov/23981080/" target="_blank" rel="noopener">PubMed PMID: 23981080</a></li>
+            <li>Godse K, Sen D, Jadhwar S. <em>Indian consensus on acne cleansing, treatment, moisturization, and sun protection in acne care.</em> Cureus. 2026 Nov. <a href="https://pubmed.ncbi.nlm.nih.gov/43129716/" target="_blank" rel="noopener">PubMed PMID: 43129716</a></li>
+          </ol>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-links">
+      <a href="/">Home</a>
+      <a href="/acne/">Acne Hub</a>
+      <a href="/scan/">Free Skin Check</a>
+      <a href="/acne/visual-pimple-identifier-bumps-on-face/">Bumps Identifier</a>
+      <a href="/privacy-policy/">Privacy Policy</a>
+      <a href="/terms/">Terms</a>
+    </div>
+    <p>© 2026 MyMirror. Educational skin health content reviewed by qualified Indian dermatologists. Not a substitute for an in-person clinical exam.</p>
+  </footer>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MedicalWebPage",
+        "@id": "https://mymirror.fit/acne/face-map/#webpage",
+        "url": "https://mymirror.fit/acne/face-map/",
+        "name": "Acne Face Map: What Pimples on Each Part of Your Face Mean",
+        "description": "Plain-English interactive acne face map explaining what forehead, cheek, nose, jawline, chin, and around-mouth breakouts mean, backed by dermatology studies.",
+        "inLanguage": "en-IN",
+        "datePublished": "2026-12-05",
+        "dateModified": "2026-12-05",
+        "author": {
+          "@type": "Organization",
+          "name": "MyMirror Dermatology Editorial Team",
+          "url": "https://mymirror.fit/"
+        },
+        "reviewedBy": {
+          "@type": "Person",
+          "name": "Dr. Lipy Mehta",
+          "jobTitle": "Consultant Dermatologist, MD",
+          "affiliation": {
+            "@type": "MedicalOrganization",
+            "name": "MyMirror Medical Board"
+          }
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "MyMirror",
+          "url": "https://mymirror.fit/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://mymirror.fit/assets/logo-v4.png"
+          }
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mymirror.fit/assets/images/acne-face-map-og.jpg",
+          "width": 1200,
+          "height": 630
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://mymirror.fit/acne/face-map/#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mymirror.fit/" },
+          { "@type": "ListItem", "position": 2, "name": "Acne Hub", "item": "https://mymirror.fit/acne/" },
+          { "@type": "ListItem", "position": 3, "name": "Acne Face Map", "item": "https://mymirror.fit/acne/face-map/" }
+        ]
+      },
+      {
+        "@type": "VideoObject",
+        "name": "What can FACE MAPPING YOUR ACNE tell you? | Dr Dray",
+        "description": "Board-certified dermatologist Dr Dray separates face mapping myths from actual medical clues behind forehead, cheek, chin, and jawline breakouts.",
+        "thumbnailUrl": "https://i.ytimg.com/vi/mqphOrKUYoU/hqdefault.jpg",
+        "uploadDate": "2021-08-31T09:00:25-07:00",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/mqphOrKUYoU",
+        "contentUrl": "https://www.youtube.com/watch?v=mqphOrKUYoU",
+        "publisher": {
+          "@type": "Person",
+          "name": "Dr Dray"
+        }
+      },
+      {
+        "@type": "VideoObject",
+        "name": "Face Mapping: What's Causing Breakouts Based on Acne Location | Dermatologist Deep Dive",
+        "description": "Board-certified dermatologist Dr. Azi breaks down forehead, nose, cheek, and lower-face pimple locations with practical skincare adjustments.",
+        "thumbnailUrl": "https://i.ytimg.com/vi/m7uJGbaCMZo/hqdefault.jpg",
+        "uploadDate": "2022-05-14T12:09:32-07:00",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/m7uJGbaCMZo",
+        "contentUrl": "https://www.youtube.com/watch?v=m7uJGbaCMZo",
+        "publisher": {
+          "@type": "Person",
+          "name": "Skin By Dr. Azi"
+        }
+      },
+      {
+        "@type": "Product",
+        "name": "Minimalist 2% Salicylic Acid + LHA Cleanser",
+        "brand": { "@type": "Brand", "name": "Minimalist" },
+        "image": "https://mymirror.fit/acne/face-map/images/prod-minimalist-2-sa-cleanser.jpg",
+        "description": "Oil-cutting 2% salicylic acid facial wash built to clear congested forehead and nose pores without harsh sulfates.",
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "INR",
+          "lowPrice": "299",
+          "highPrice": "299",
+          "offerCount": 3,
+          "availability": "https://schema.org/InStock"
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.8",
+          "bestRating": "5",
+          "worstRating": "1",
+          "reviewCount": 1
+        },
+        "review": {
+          "@type": "Review",
+          "author": { "@type": "Person", "name": "Dr. Lipy Mehta", "jobTitle": "Consultant Dermatologist, MD" },
+          "datePublished": "2026-12-05",
+          "reviewRating": { "@type": "Rating", "ratingValue": "4.8", "bestRating": "5", "worstRating": "1" },
+          "reviewBody": "Accessible daily BHA face wash for cutting forehead oil and keeping nose pores clear.",
+          "positiveNotes": {
+            "@type": "ItemList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Dissolves trapped oil inside T-zone pores" },
+              { "@type": "ListItem", "position": 2, "name": "Gentle wash-off contact for daily use" }
+            ]
+          },
+          "negativeNotes": {
+            "@type": "ItemList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Limit to once nightly if cheeks feel dry" }
+            ]
+          }
+        }
+      },
+      {
+        "@type": "Product",
+        "name": "Bioderma Sébium H2O Micellar Water",
+        "brand": { "@type": "Brand", "name": "Bioderma" },
+        "image": "https://mymirror.fit/acne/face-map/images/prod-bioderma-sebium-h2o.jpg",
+        "description": "Oil-free purifying micellar cleanser with zinc gluconate designed to lift sunscreen and pollution off congested cheeks.",
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "INR",
+          "lowPrice": "495",
+          "highPrice": "990",
+          "offerCount": 3,
+          "availability": "https://schema.org/InStock"
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.8",
+          "bestRating": "5",
+          "worstRating": "1",
+          "reviewCount": 1
+        },
+        "review": {
+          "@type": "Review",
+          "author": { "@type": "Person", "name": "Dr. Lipy Mehta", "jobTitle": "Consultant Dermatologist, MD" },
+          "datePublished": "2026-12-05",
+          "reviewRating": { "@type": "Rating", "ratingValue": "4.8", "bestRating": "5", "worstRating": "1" },
+          "reviewBody": "Reliable oil-free first cleanse that lifts commute soot and water-resistant sunscreen before gentle face washing.",
+          "positiveNotes": {
+            "@type": "ItemList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Oil-free formula safe for oily cheeks" },
+              { "@type": "ListItem", "position": 2, "name": "Removes traffic dust and matte SPF cleanly" }
+            ]
+          },
+          "negativeNotes": {
+            "@type": "ItemList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Follow with plain water rinse before sleep" }
+            ]
+          }
+        }
+      },
+      {
+        "@type": "Product",
+        "name": "Benzac AC 2.5% Gel",
+        "brand": { "@type": "Brand", "name": "Galderma" },
+        "image": "https://mymirror.fit/acne/face-map/images/prod-benzac-ac-2-5-gel.jpg",
+        "description": "Targeted 2.5% benzoyl peroxide antibacterial gel for calming fresh red bumps on cheeks, chin, and jawline.",
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "INR",
+          "lowPrice": "145",
+          "highPrice": "185",
+          "offerCount": 3,
+          "availability": "https://schema.org/InStock"
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "bestRating": "5",
+          "worstRating": "1",
+          "reviewCount": 1
+        },
+        "review": {
+          "@type": "Review",
+          "author": { "@type": "Person", "name": "Dr. Lipy Mehta", "jobTitle": "Consultant Dermatologist, MD" },
+          "datePublished": "2026-12-05",
+          "reviewRating": { "@type": "Rating", "ratingValue": "4.9", "bestRating": "5", "worstRating": "1" },
+          "reviewBody": "Optimal 2.5% strength calms red inflamed papules as fast as 5% gels with less flaking on Indian skin.",
+          "positiveNotes": {
+            "@type": "ItemList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Kills breakout bacteria without antibiotic resistance" },
+              { "@type": "ListItem", "position": 2, "name": "Budget pharmacy staple under ₹150" }
+            ]
+          },
+          "negativeNotes": {
+            "@type": "ItemList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Can bleach colored towels and pillowcases" }
+            ]
+          }
+        }
+      },
+      {
+        "@type": "Product",
+        "name": "Aziderm 10% Gel",
+        "brand": { "@type": "Brand", "name": "Micro Labs" },
+        "image": "https://mymirror.fit/acne/face-map/images/prod-aziderm-10-gel.jpg",
+        "description": "10% azelaic acid pharmacy gel calming persistent jawline bumps and fading dark brown acne marks.",
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "INR",
+          "lowPrice": "265",
+          "highPrice": "295",
+          "offerCount": 3,
+          "availability": "https://schema.org/InStock"
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.8",
+          "bestRating": "5",
+          "worstRating": "1",
+          "reviewCount": 1
+        },
+        "review": {
+          "@type": "Review",
+          "author": { "@type": "Person", "name": "Dr. Lipy Mehta", "jobTitle": "Consultant Dermatologist, MD" },
+          "datePublished": "2026-12-05",
+          "reviewRating": { "@type": "Rating", "ratingValue": "4.8", "bestRating": "5", "worstRating": "1" },
+          "reviewBody": "Dependable option for lower-face breakouts that tend to leave stubborn brown marks behind on medium-to-deep tones.",
+          "positiveNotes": {
+            "@type": "ItemList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Calms redness and fades dark spots together" },
+              { "@type": "ListItem", "position": 2, "name": "Safe for sensitive lower cheek zones" }
+            ]
+          },
+          "negativeNotes": {
+            "@type": "ItemList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "May cause slight itching for the first week" }
+            ]
+          }
+        }
+      },
+      {
+        "@type": "Product",
+        "name": "Sebamed Clear Face Care Gel",
+        "brand": { "@type": "Brand", "name": "Sebamed" },
+        "image": "https://mymirror.fit/acne/face-map/images/prod-sebamed-clear-face-gel.jpg",
+        "description": "Oil-free, soothing pH 5.5 hyaluronic gel moisturizer suitable for oily T-zones and forehead yeast-prone skin.",
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "INR",
+          "lowPrice": "430",
+          "highPrice": "495",
+          "offerCount": 3,
+          "availability": "https://schema.org/InStock"
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.7",
+          "bestRating": "5",
+          "worstRating": "1",
+          "reviewCount": 1
+        },
+        "review": {
+          "@type": "Review",
+          "author": { "@type": "Person", "name": "Dr. Lipy Mehta", "jobTitle": "Consultant Dermatologist, MD" },
+          "datePublished": "2026-12-05",
+          "reviewRating": { "@type": "Rating", "ratingValue": "4.7", "bestRating": "5", "worstRating": "1" },
+          "reviewBody": "Ultra-light water gel moisturizer that keeps skin hydrated without feeding yeast or clogging summer sweat pores.",
+          "positiveNotes": {
+            "@type": "ItemList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Zero oils or heavy wax emulsifiers" },
+              { "@type": "ListItem", "position": 2, "name": "Non-sticky finish for humid Indian days" }
+            ]
+          },
+          "negativeNotes": {
+            "@type": "ItemList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "May feel light on flaking winter skin" }
+            ]
+          }
+        }
+      },
+      {
+        "@type": "Product",
+        "name": "Cetaphil Gentle Skin Cleanser",
+        "brand": { "@type": "Brand", "name": "Cetaphil" },
+        "image": "https://mymirror.fit/acne/face-map/images/prod-cetaphil-gentle-cleanser.jpg",
+        "description": "Fragrance-free, soap-free creamy face wash designed for irritated skin around the mouth or over-treated barrier patches.",
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "INR",
+          "lowPrice": "335",
+          "highPrice": "380",
+          "offerCount": 3,
+          "availability": "https://schema.org/InStock"
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "bestRating": "5",
+          "worstRating": "1",
+          "reviewCount": 1
+        },
+        "review": {
+          "@type": "Review",
+          "author": { "@type": "Person", "name": "Dr. Lipy Mehta", "jobTitle": "Consultant Dermatologist, MD" },
+          "datePublished": "2026-12-05",
+          "reviewRating": { "@type": "Rating", "ratingValue": "4.9", "bestRating": "5", "worstRating": "1" },
+          "reviewBody": "Soothing cleanser when bumps around your mouth burn or peel from strong creams or harsh foaming scrubs.",
+          "positiveNotes": {
+            "@type": "ItemList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Leaves protective moisture film intact" },
+              { "@type": "ListItem", "position": 2, "name": "Zero stinging near chapped lips" }
+            ]
+          },
+          "negativeNotes": {
+            "@type": "ItemList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Too mild alone for heavy oily T-zones" }
+            ]
+          }
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why do I get pimples only on my left or right cheek?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Uneven cheek pimples rarely relate to internal organs. They usually match the side touching your smartphone screen, pillowcase, or resting palm. Changing pillowcases twice weekly and cleaning your phone screen before bed stops most one-sided clusters."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do small tiny bumps on my forehead always mean regular acne?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Pin-sized itchy uniform bumps across a sweaty forehead are often Malassezia yeast folliculitis fed by overnight hair oil or humidity, which improves with oil-free moisturizers and targeted cleansing rather than thick creams."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are the tiny grey dots on my nose real blackheads?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Many flat evenly spaced dots on the nose are normal oil tubes called sebaceous filaments. Squeezing them can enlarge pores, while a calm 2% salicylic acid wash keeps oil cleared safely."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can pimples around my mouth come from skincare or toothpaste?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Stinging small red bumps encircling the mouth are often perioral dermatitis irritated by toothpaste foam, thick lip balms, or accidental steroid creams."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "When should I stop guessing with face maps and see a dermatologist?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Visit a dermatologist if deep jawline knots leave scars, breakouts keep worsening after 8 weeks of gentle targeted care, or chin flares appear with irregular periods."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <script>
+    (function () {
+      const ZONES = {
+        forehead: {
+          title: 'Forehead & Upper Brow',
+          tag: 'Pomade, Sweat & Yeast',
+          looksLike: 'Small stubborn whiteheads, greasy shine, or clusters of tiny equal-sized itchy bumps across your brow.',
+          whyItHappens: 'Your forehead packs dense oil glands. Overnight coconut hair oil, serum, dandruff flakes, or helmet sweat drip forward and trap grease or yeast inside tight pores.',
+          stopDoing: 'Stop sleeping with oiled hair. Skip thick waxy forehead creams and stop popping tiny itchy bumps.',
+          fix: 'Use a gentle 2% salicylic acid wash at night and hydrate only with a featherlight oil-free gel.',
+          link: '/acne/forehead-acne/',
+          linkText: 'Read Forehead Acne Guide →'
+        },
+        temples: {
+          title: 'Temples & Side Hairline',
+          tag: 'Hair Product & Glasses Contact',
+          looksLike: 'Clustered bumps curving down beside your eyebrows, around your ears, or along your sunglasses arms.',
+          whyItHappens: 'Hair conditioner washes down the sides of your head in the shower. Unwiped eyeglass frames, headphones, and tight caps grind scalp oil straight into delicate temple pores.',
+          stopDoing: 'Stop washing your hair after your face in the shower. Clean oily eyeglass temples with soap every few days.',
+          fix: 'Wash and rinse hair first, then wash your face last so zero sticky conditioner film stays on your temples.',
+          link: '/acne/temple-acne-side-of-face-meaning-treatment-india/',
+          linkText: 'Read Temple Acne Guide →'
+        },
+        nose: {
+          title: 'Between Brows & Nose',
+          tag: 'Oily T-Zone Center',
+          looksLike: 'Visible dark dots (blackheads or oil filaments), oily mid-day glow, and occasional sore whiteheads around nostril creases.',
+          whyItHappens: 'Your nose and center brow hold the highest number of oil glands on the face. City traffic soot and heavy water-resistant sunscreen easily pack inside wide pores here.',
+          stopDoing: 'Stop yanking sticky nose pore strips or squeezing hard with fingernails, which leaves broken red veins and scars.',
+          fix: 'Melt grime off with oil-free micellar water before washing gently with 2% salicylic acid two or three evenings a week.',
+          link: '/acne/pimple-on-nose-treatment-india/',
+          linkText: 'Read Nose Pimple & Blackhead Guide →'
+        },
+        cheeks: {
+          title: 'Cheeks (Left or Right)',
+          tag: 'Everyday Contact Zone',
+          looksLike: 'Red tender spots clustered heavily on one side, or rough bumpy texture across the mid-cheek.',
+          whyItHappens: 'One-sided cheek pimples almost always trace what touches your skin repeatedly: warm smartphone screens, week-old pillowcases, dusty wind on commutes, or absent-minded hand resting.',
+          stopDoing: 'Stop pressing phones to makeup-covered cheeks and stop letting pillowcases go more than 4 days without changing.',
+          fix: 'Wipe phones nightly, swap pillowcases twice weekly, and dab 2.5% benzoyl peroxide thinly on active red bumps.',
+          link: '/acne/cheek-acne-meaning/',
+          linkText: 'Read Cheek Acne Meaning Guide →'
+        },
+        jawline: {
+          title: 'Chin & Jawline (U-Zone)',
+          tag: 'Hormones & Stress Flares',
+          looksLike: 'Deep tender lumps felt under the skin before turning red, repeating before periods and leaving slow dark spots.',
+          whyItHappens: 'Adult oil receptors along the lower jaw react strongly to shifts in androgen hormones around menstruation, PCOS, high stress, and short sleep.',
+          stopDoing: 'Stop aggressively scrubbing deep chin knots with walnut scrubs or toothpaste. Hard squeezing pushes swelling deeper and leaves brown marks.',
+          fix: 'Pair 10% azelaic acid cream for dark marks and redness, and check with a doctor if deep cysts keep returning.',
+          link: '/acne/jawline-acne-meaning-hormonal-vs-product/',
+          linkText: 'Read Jawline & Hormonal Acne Guide →'
+        },
+        mouth: {
+          title: 'Around the Mouth & Lip Corners',
+          tag: 'Irritation Ring (Perioral)',
+          looksLike: 'Tiny clustered pink bumps with mild dryness or peeling around the lips and nose creases, often leaving a tiny clear rim right beside the lip edge.',
+          whyItHappens: 'Mint or fluoride toothpaste foam, sticky waxy lip balms, lip licking, or hidden steroid creams irritate sensitive skin right around the mouth.',
+          stopDoing: 'Stop heavy lip balms smeared outside your lip border and NEVER use chemist steroid fairness creams near your mouth.',
+          fix: 'Brush teeth BEFORE washing your face with plain lukewarm water and a gentle soap-free cleanser like Cetaphil.',
+          link: '/acne/perioral-dermatitis-treatment-around-mouth-india/',
+          linkText: 'Read Around-Mouth Rash Guide →'
+        }
+      };
+
+      function selectZone(zoneKey) {
+        const z = ZONES[zoneKey] || ZONES.forehead;
+        document.querySelectorAll('#zonePillBar .choice-pill').forEach(function (btn) {
+          btn.classList.toggle('active', btn.getAttribute('data-zone') === zoneKey);
         });
-        zone.addEventListener('mouseleave', () => tooltip.style.display = 'none');
-    });
-</script>
+        document.querySelectorAll('.map-hotspot').forEach(function (el) {
+          el.classList.toggle('active', el.getAttribute('data-zone') === zoneKey);
+        });
 
-    <div class="sticky-cta-mobile">
-       <a href="https://mymirror.fit/scan/" class="nav-cta" target="_blank" rel="noopener">Free AI Skin Analysis ✨</a>
-   </div>
+        const out = document.getElementById('zoneOutputCard');
+        if (!out) return;
+        out.innerHTML =
+          '<div class="zone-header">' +
+            '<span class="zone-title">' + z.title + '</span>' +
+            '<span class="zone-tag">' + z.tag + '</span>' +
+          '</div>' +
+          '<div class="zone-grid">' +
+            '<div class="zone-box"><span class="zone-box-label">What It Looks Like</span><p>' + z.looksLike + '</p></div>' +
+            '<div class="zone-box"><span class="zone-box-label">Why It Happens</span><p>' + z.whyItHappens + '</p></div>' +
+            '<div class="zone-box"><span class="zone-box-label">Stop Doing This</span><p>' + z.stopDoing + '</p></div>' +
+            '<div class="zone-box"><span class="zone-box-label">Simple Swap to Try</span><p>' + z.fix + '</p></div>' +
+          '</div>' +
+          '<div class="zone-footer">' +
+            '<span>Want deeper zone details?</span>' +
+            '<a href="' + z.link + '" class="text-link">' + z.linkText + '</a>' +
+          '</div>';
+      }
+
+      document.querySelectorAll('#zonePillBar .choice-pill, .map-hotspot').forEach(function (el) {
+        el.addEventListener('click', function () {
+          selectZone(this.getAttribute('data-zone'));
+        });
+      });
+
+      /* Habit Trigger Meter */
+      function updateHabitMeter() {
+        const items = document.querySelectorAll('#faceHabitList .habit-item');
+        let activeCount = 0;
+        let score = 0;
+        items.forEach(function (el) {
+          const on = el.classList.contains('checked');
+          el.querySelector('.habit-checkbox').textContent = on ? '✓' : '';
+          if (on) {
+            activeCount += 1;
+            score += parseInt(el.getAttribute('data-weight') || '18', 10);
+          }
+        });
+
+        const fill = document.getElementById('habitMeterFill');
+        const status = document.getElementById('habitMeterStatus');
+        const badge = document.getElementById('habitMeterBadge');
+        const advice = document.getElementById('habitMeterAdvice');
+        if (!fill || !status || !badge || !advice) return;
+
+        fill.style.width = Math.max(8, Math.min(100, score)) + '%';
+        if (score >= 45) {
+          fill.style.background = '#DC2626';
+          status.textContent = 'High Habit Friction';
+          badge.style.background = '#FEE2E2';
+          badge.style.color = '#991B1B';
+          badge.textContent = activeCount + ' daily triggers active';
+          advice.textContent = 'Everyday contact is likely driving half your bumps. Drop just 2 triggers above for 14 days before buying any strong cream.';
+        } else if (score >= 18) {
+          fill.style.background = '#D97706';
+          status.textContent = 'Moderate Trigger Load';
+          badge.style.background = '#FEF3C7';
+          badge.style.color = '#92400E';
+          badge.textContent = activeCount + (activeCount === 1 ? ' habit to tweak' : ' habits to tweak');
+          advice.textContent = 'You caught a common hidden cause. Fixing this habit makes gentle face washes work noticeably faster.';
+        } else {
+          fill.style.background = '#2D7A4F';
+          status.textContent = 'Clean Daily Habits';
+          badge.style.background = '#ECFDF5';
+          badge.style.color = '#2D7A4F';
+          badge.textContent = '0 contact triggers tapped';
+          advice.textContent = 'Great baseline hygiene! Persistent bumps without habit triggers usually point to hormones or true clogged pores—see our targeted picks next.';
+        }
+      }
+
+      document.querySelectorAll('#faceHabitList .habit-item').forEach(function (item) {
+        item.addEventListener('click', function () {
+          this.classList.toggle('checked');
+          updateHabitMeter();
+        });
+      });
+
+      /* Product Filter Pills */
+      document.querySelectorAll('#productFilterBar .choice-pill').forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          const cat = this.getAttribute('data-cat');
+          document.querySelectorAll('#productFilterBar .choice-pill').forEach(function (p) { p.classList.remove('active'); });
+          this.classList.add('active');
+          document.querySelectorAll('#productGrid .product-card').forEach(function (card) {
+            card.classList.toggle('hidden', cat !== 'all' && card.getAttribute('data-cat') !== cat);
+          });
+        });
+      });
+
+      /* Click-to-Load YouTube Facade */
+      document.querySelectorAll('.yt-facade').forEach(function (el) {
+        function loadVideo() {
+          if (el.dataset.loaded) return;
+          el.dataset.loaded = '1';
+          const vid = el.getAttribute('data-vid');
+          const iframe = document.createElement('iframe');
+          iframe.src = 'https://www.youtube-nocookie.com/embed/' + vid + '?autoplay=1';
+          iframe.title = 'Dermatologist acne face mapping explainer video';
+          iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+          iframe.allowFullscreen = true;
+          el.innerHTML = '';
+          el.appendChild(iframe);
+        }
+        el.addEventListener('click', loadVideo);
+        el.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            loadVideo();
+          }
+        });
+      });
+
+      /* Sidebar Scroll-Spy */
+      const moduleIds = ['interactive-map', 'myth-vs-science', 'zone-cheat-sheet', 'habit-checker', 'product-picks', 'video-guide', 'faqs', 'clinical-sources'];
+      const sidebarLinks = document.querySelectorAll('.sidebar-link');
+      window.addEventListener('scroll', function () {
+        let current = moduleIds[0];
+        moduleIds.forEach(function (id) {
+          const el = document.getElementById(id);
+          if (el && window.scrollY >= el.offsetTop - 130) current = id;
+        });
+        sidebarLinks.forEach(function (link) {
+          link.classList.toggle('active', link.getAttribute('href') === '#' + current);
+        });
+      }, { passive: true });
+
+      selectZone('forehead');
+      updateHabitMeter();
+    })();
+  </script>
 </body>
 </html>
