@@ -421,29 +421,47 @@
       background: var(--surface-subtle);
       border: 1px solid var(--border);
       border-radius: var(--radius-lg);
-      padding: 16px;
+      padding: 14px;
       text-align: center;
     }
-    .svg-stage svg {
+    .photo-map-frame {
+      position: relative;
       width: 100%;
-      max-width: 270px;
-      height: auto;
+      max-width: 295px;
       margin: 0 auto;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: 0 8px 20px rgba(26, 20, 16, 0.08);
+      aspect-ratio: 3 / 4;
+    }
+    .photo-map-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .photo-map-frame svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
       display: block;
     }
     .svg-hint {
       font-size: 12px;
       font-weight: 600;
       color: var(--text-light);
-      margin-top: 8px;
+      margin-top: 10px;
       margin-bottom: 0;
     }
     .map-hotspot {
       cursor: pointer;
-      transition: fill-opacity 0.18s ease, stroke-width 0.18s ease, transform 0.18s ease;
+      transition: fill-opacity 0.18s ease, stroke-width 0.18s ease;
     }
-    .map-hotspot:hover { fill-opacity: 0.42; }
-    .map-hotspot.active { fill-opacity: 0.5; stroke-width: 3.5; }
+    .map-hotspot:hover .zone-shape { fill-opacity: 0.42; }
+    .map-hotspot.active .zone-shape { fill-opacity: 0.48; stroke-width: 3.5; }
+    .map-hotspot.active .zone-pin { r: 17; stroke-width: 3; }
 
     .zone-pill-row { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 14px; }
     .choice-pill {
@@ -980,35 +998,45 @@
 
           <div class="face-explorer">
             <div class="svg-stage">
-              <svg viewBox="0 0 320 390" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Interactive clickable Acne Face Map diagram">
-                <ellipse cx="160" cy="195" rx="146" ry="178" fill="#FFFDFB" stroke="#E5DCD3" stroke-width="2"/>
-                <path d="M122 310 L122 365 Q160 378 198 365 L198 310 Z" fill="#E6B69C"/>
-                <path d="M52 156 C48 64, 102 24, 160 24 C218 24, 272 64, 268 156 C260 112, 224 88, 160 88 C96 88, 60 112, 52 156 Z" fill="#2A1E17"/>
-                <ellipse cx="58" cy="194" rx="12" ry="24" fill="#E6B69C"/>
-                <ellipse cx="262" cy="194" rx="12" ry="24" fill="#E6B69C"/>
-                <path d="M64 160 C64 88, 108 62, 160 62 C212 62, 256 88, 256 160 C256 236, 224 308, 160 326 C96 308, 64 236, 64 160 Z" fill="#F4CEB8" stroke="#D9A78C" stroke-width="2"/>
-                <path d="M64 146 C70 88, 110 56, 160 56 C210 56, 250 88, 256 146 C236 106, 206 90, 160 90 C114 90, 84 106, 64 146 Z" fill="#2A1E17"/>
-
-                <!-- Eyes & Brows -->
-                <path d="M100 156 Q120 148 138 155" fill="none" stroke="#3D2B20" stroke-width="4" stroke-linecap="round"/>
-                <path d="M182 155 Q200 148 220 156" fill="none" stroke="#3D2B20" stroke-width="4" stroke-linecap="round"/>
-                <ellipse cx="119" cy="172" rx="12" ry="6" fill="#fff" stroke="#5C4A3A" stroke-width="1.5"/>
-                <circle cx="119" cy="172" r="4" fill="#2A1E17"/>
-                <ellipse cx="201" cy="172" rx="12" ry="6" fill="#fff" stroke="#5C4A3A" stroke-width="1.5"/>
-                <circle cx="201" cy="172" r="4" fill="#2A1E17"/>
-                <path d="M136 260 Q160 272 184 260" fill="none" stroke="#9D4E42" stroke-width="3.5" stroke-linecap="round"/>
-
-                <!-- Interactive Zones -->
-                <ellipse class="map-hotspot active" data-zone="forehead" cx="160" cy="116" rx="56" ry="20" fill="#EC610E" fill-opacity="0.32" stroke="#EC610E" stroke-width="2.5"/>
-                <ellipse class="map-hotspot" data-zone="temples" cx="84" cy="162" rx="16" ry="22" fill="#E11D48" fill-opacity="0.22" stroke="#E11D48" stroke-width="2"/>
-                <ellipse class="map-hotspot" data-zone="temples" cx="236" cy="162" rx="16" ry="22" fill="#E11D48" fill-opacity="0.22" stroke="#E11D48" stroke-width="2"/>
-                <path class="map-hotspot" data-zone="nose" d="M146 146 L174 146 L180 226 Q160 236 140 226 Z" fill="#D97706" fill-opacity="0.24" stroke="#D97706" stroke-width="2"/>
-                <ellipse class="map-hotspot" data-zone="cheeks" cx="102" cy="224" rx="25" ry="21" fill="#0284C7" fill-opacity="0.22" stroke="#0284C7" stroke-width="2"/>
-                <ellipse class="map-hotspot" data-zone="cheeks" cx="218" cy="224" rx="25" ry="21" fill="#0284C7" fill-opacity="0.22" stroke="#0284C7" stroke-width="2"/>
-                <ellipse class="map-hotspot" data-zone="mouth" cx="160" cy="260" rx="38" ry="17" fill="#059669" fill-opacity="0.20" stroke="#059669" stroke-width="2"/>
-                <path class="map-hotspot" data-zone="jawline" d="M90 264 Q120 318 160 324 Q200 318 230 264 Q212 296 160 304 Q108 296 90 264 Z" fill="#9333EA" fill-opacity="0.24" stroke="#9333EA" stroke-width="2"/>
-              </svg>
-              <p class="svg-hint">Tap any colored spot on the diagram</p>
+              <div class="photo-map-frame">
+                <picture>
+                  <source srcset="images/face-map-portrait.webp" type="image/webp">
+                  <img src="images/face-map-portrait.jpg" alt="Close up skin photo mapped with clickable breakout zones" width="918" height="1224">
+                </picture>
+                <svg viewBox="0 0 459 612" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Interactive Acne Face Map overlay on skin portrait">
+                  <g class="map-hotspot active" data-zone="forehead">
+                    <ellipse class="zone-shape" cx="110" cy="54" rx="88" ry="34" fill="#EC610E" fill-opacity="0.24" stroke="#EC610E" stroke-width="2.5" stroke-dasharray="6 4"/>
+                    <circle class="zone-pin" cx="110" cy="54" r="15" fill="#EC610E" stroke="#FFFFFF" stroke-width="2"/>
+                    <text x="110" y="59" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="800" font-family="sans-serif">1</text>
+                  </g>
+                  <g class="map-hotspot" data-zone="temples">
+                    <ellipse class="zone-shape" cx="292" cy="144" rx="46" ry="52" fill="#E11D48" fill-opacity="0.20" stroke="#E11D48" stroke-width="2.5" stroke-dasharray="6 4"/>
+                    <circle class="zone-pin" cx="292" cy="144" r="15" fill="#E11D48" stroke="#FFFFFF" stroke-width="2"/>
+                    <text x="292" y="149" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="800" font-family="sans-serif">2</text>
+                  </g>
+                  <g class="map-hotspot" data-zone="nose">
+                    <path class="zone-shape" d="M12 246 Q52 242 86 270 L122 365 Q80 412 18 398 Z" fill="#D97706" fill-opacity="0.20" stroke="#D97706" stroke-width="2.5" stroke-dasharray="6 4"/>
+                    <circle class="zone-pin" cx="64" cy="336" r="15" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
+                    <text x="64" y="341" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="800" font-family="sans-serif">3</text>
+                  </g>
+                  <g class="map-hotspot" data-zone="cheeks">
+                    <ellipse class="zone-shape" cx="250" cy="336" rx="74" ry="72" fill="#0284C7" fill-opacity="0.20" stroke="#0284C7" stroke-width="2.5" stroke-dasharray="6 4"/>
+                    <circle class="zone-pin" cx="250" cy="336" r="15" fill="#0284C7" stroke="#FFFFFF" stroke-width="2"/>
+                    <text x="250" y="341" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="800" font-family="sans-serif">4</text>
+                  </g>
+                  <g class="map-hotspot" data-zone="mouth">
+                    <path class="zone-shape" d="M22 442 Q145 418 222 454 Q238 504 178 538 Q95 554 22 528 L22 504 Q102 524 166 508 Q206 492 198 468 Q138 442 22 464 Z" fill="#059669" fill-opacity="0.22" stroke="#059669" stroke-width="2.5" stroke-dasharray="6 4"/>
+                    <circle class="zone-pin" cx="204" cy="480" r="15" fill="#059669" stroke="#FFFFFF" stroke-width="2"/>
+                    <text x="204" y="485" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="800" font-family="sans-serif">5</text>
+                  </g>
+                  <g class="map-hotspot" data-zone="jawline">
+                    <path class="zone-shape" d="M48 566 Q165 566 266 502 Q346 446 372 344 L388 372 Q368 478 282 542 Q186 604 52 598 Z" fill="#9333EA" fill-opacity="0.24" stroke="#9333EA" stroke-width="2.5"/>
+                    <circle class="zone-pin" cx="268" cy="524" r="15" fill="#9333EA" stroke="#FFFFFF" stroke-width="2"/>
+                    <text x="268" y="529" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="800" font-family="sans-serif">6</text>
+                  </g>
+                </svg>
+              </div>
+              <p class="svg-hint">Tap any numbered skin spot directly on the photo</p>
             </div>
 
             <div>
