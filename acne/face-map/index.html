@@ -567,7 +567,8 @@
     .figure-box img { border-radius: var(--radius-sm); width: 100%; }
     .figure-caption { font-size: 12.5px; color: var(--text-light); margin-top: 8px; margin-bottom: 0; text-align: center; }
 
-    .bento-stack { display: grid; gap: 10px; }
+    .bento-stack { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    @media (max-width: 640px) { .bento-stack { grid-template-columns: 1fr; } }
     .cause-tile {
       background: var(--surface-subtle);
       border: 1px solid var(--border);
@@ -1065,32 +1066,30 @@
           <h2>Why Pimples Appear Where They Do (Organ Myths vs. Science)</h2>
           <p class="module-sub">Viral face charts make acne sound like a failing kidney or stomach. Your skin is much simpler to read once you look at glands, sweat, and contact.</p>
 
-          <div class="split-grid-2">
-            <div class="figure-box">
-              <picture>
-                <source srcset="images/face-map-myth-vs-science-800w.webp" type="image/webp">
-                <img src="images/face-map-myth-vs-science.jpg" alt="Side by side chart showing old organ face mapping myths versus real dermatologist acne causes" width="1100" height="700" loading="lazy">
-              </picture>
-              <p class="figure-caption">Skin doctors look at oil gland density, hormone signals, and daily surface contact rather than internal organ charts.</p>
-            </div>
+          <div class="figure-box" style="margin-bottom:18px;">
+            <picture>
+              <source srcset="images/face-map-myth-vs-science-800w.webp" type="image/webp">
+              <img src="images/face-map-myth-vs-science.jpg" alt="Visual comparison contrasting old organ face mapping myths with real dermatologist triggers" width="1120" height="760" loading="lazy">
+            </picture>
+            <p class="figure-caption">Skin doctors look at oil gland density, hormone signals, and daily surface contact rather than internal organ charts.</p>
+          </div>
 
-            <div class="bento-stack">
-              <div class="cause-tile">
-                <strong>1. The T-Zone Oil Factory (Forehead + Nose)</strong>
-                <p>Skin across your forehead and nose packs up to three times more oil-producing glands than your cheeks (<a href="https://pubmed.ncbi.nlm.nih.gov/33911621/" target="_blank" rel="noopener" class="text-link">Jung et al., 2019</a>). Heavy creams and sweat clog this zone fastest.</p>
-              </div>
-              <div class="cause-tile">
-                <strong>2. Hair Products Trickle Forward ("Pomade Acne")</strong>
-                <p>Wait until overnight coconut oil, serum, or dandruff meets summer sweat. Doctors named this exact hairline cluster pomade acne back in 1970 (<a href="https://pubmed.ncbi.nlm.nih.gov/4245751/" target="_blank" rel="noopener" class="text-link">Plewig et al., 1970</a>).</p>
-              </div>
-              <div class="cause-tile">
-                <strong>3. Sweat + Yeast Bumps on Your Forehead</strong>
-                <p>Tiny, itchy pimples of equal size along your forehead or temples are often normal skin yeast feeding on sweat, not bacterial acne (<a href="https://pubmed.ncbi.nlm.nih.gov/29138059/" target="_blank" rel="noopener" class="text-link">Prindaville et al., 2018</a>).</p>
-              </div>
-              <div class="cause-tile">
-                <strong>4. Hormone Signals Love the Lower Face</strong>
-                <p>Adult women break out along the jawline, chin, and upper neck in a classic U-shape driven by cycle hormone sensitivity (<a href="https://pubmed.ncbi.nlm.nih.gov/23302006/" target="_blank" rel="noopener" class="text-link">Dréno et al., 2013</a>).</p>
-              </div>
+          <div class="bento-stack">
+            <div class="cause-tile">
+              <strong>1. The T-Zone Oil Factory (Forehead + Nose)</strong>
+              <p>Skin across your forehead and nose packs up to three times more oil-producing glands than your cheeks (<a href="https://pubmed.ncbi.nlm.nih.gov/33911621/" target="_blank" rel="noopener" class="text-link">Jung et al., 2019</a>). Heavy creams and sweat clog this zone fastest.</p>
+            </div>
+            <div class="cause-tile">
+              <strong>2. Hair Products Trickle Forward ("Pomade Acne")</strong>
+              <p>Wait until overnight coconut oil, serum, or dandruff meets summer sweat. Doctors named this exact hairline cluster pomade acne back in 1970 (<a href="https://pubmed.ncbi.nlm.nih.gov/4245751/" target="_blank" rel="noopener" class="text-link">Plewig et al., 1970</a>).</p>
+            </div>
+            <div class="cause-tile">
+              <strong>3. Sweat + Yeast Bumps on Your Forehead</strong>
+              <p>Tiny, itchy pimples of equal size along your forehead or temples are often normal skin yeast feeding on sweat, not bacterial acne (<a href="https://pubmed.ncbi.nlm.nih.gov/29138059/" target="_blank" rel="noopener" class="text-link">Prindaville et al., 2018</a>).</p>
+            </div>
+            <div class="cause-tile">
+              <strong>4. Hormone Signals Love the Lower Face</strong>
+              <p>Adult women break out along the jawline, chin, and upper neck in a classic U-shape driven by cycle hormone sensitivity (<a href="https://pubmed.ncbi.nlm.nih.gov/23302006/" target="_blank" rel="noopener" class="text-link">Dréno et al., 2013</a>).</p>
             </div>
           </div>
         </section>
