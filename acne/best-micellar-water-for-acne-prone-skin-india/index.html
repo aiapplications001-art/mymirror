@@ -572,6 +572,39 @@
       border-color: var(--brand);
       transform: translateY(-2px);
     }
+    .prod-card-inner {
+      display: grid;
+      grid-template-columns: 140px 1fr;
+      gap: 1.5rem;
+      align-items: start;
+    }
+    .prod-img-wrap {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 0.65rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      aspect-ratio: 1 / 1;
+      overflow: hidden;
+    }
+    .prod-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+    @media (max-width: 640px) {
+      .prod-card-inner {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+      }
+      .prod-img-wrap {
+        width: 150px;
+        margin: 0 auto;
+      }
+    }
     .prod-header {
       display: flex;
       justify-content: space-between;
@@ -1139,127 +1172,197 @@
 
           <!-- 1. Bioderma Sebium -->
           <div class="product-card">
-            <div class="prod-header">
-              <div class="prod-name">1. Bioderma Sébium H2O (Green Cap)</div>
-              <div class="prod-price">₹495 for 100ml | ₹990 for 250ml</div>
-            </div>
-            <span class="prod-badge">Gold Standard for Oily & Cystic Acne</span>
-            <p>
-              The benchmark micellar water for oily, acneic skin across global dermatology clinics. It features pharmaceutical-grade PEG-6 caprylic glycerides combined with zinc gluconate and copper sulfate, giving the liquid its signature pale blue tint. Zinc reduces excess sebum production, while copper inhibits bacterial colonization on the skin's surface without causing dryness.
-            </p>
-            <div class="prod-details">
-              <div><strong>Texture:</strong> Ultra-lightweight clear water</div>
-              <div><strong>Key Ingredients:</strong> Zinc Gluconate, Copper Sulfate, Ginkgo Biloba</div>
-              <div><strong>Safety Rating:</strong> 🟢 Non-comedogenic, 100% Malassezia Safe</div>
-              <div><strong>Where to Buy:</strong> PharmEasy, Apollo, Nykaa, Amazon</div>
+            <div class="prod-card-inner">
+              <div class="prod-img-wrap">
+                <picture>
+                  <source srcset="/acne/best-micellar-water-for-acne-prone-skin-india/images/prod-bioderma-sebium-h2o.webp" type="image/webp">
+                  <img loading="lazy" decoding="async" src="/acne/best-micellar-water-for-acne-prone-skin-india/images/prod-bioderma-sebium-h2o.jpg" alt="Bioderma Sébium H2O Micellar Water 250ml green cap bottle" width="140" height="140">
+                </picture>
+              </div>
+              <div>
+                <div class="prod-header">
+                  <div class="prod-name">1. Bioderma Sébium H2O (Green Cap)</div>
+                  <div class="prod-price">₹495 for 100ml | ₹990 for 250ml</div>
+                </div>
+                <span class="prod-badge">Gold Standard for Oily & Cystic Acne</span>
+                <p>
+                  The benchmark micellar water for oily, acneic skin across global dermatology clinics. It features pharmaceutical-grade PEG-6 caprylic glycerides combined with zinc gluconate and copper sulfate, giving the liquid its signature pale blue tint. Zinc reduces excess sebum production, while copper inhibits bacterial colonization on the skin's surface without causing dryness.
+                </p>
+                <div class="prod-details">
+                  <div><strong>Texture:</strong> Ultra-lightweight clear water</div>
+                  <div><strong>Key Ingredients:</strong> Zinc Gluconate, Copper Sulfate, Ginkgo Biloba</div>
+                  <div><strong>Safety Rating:</strong> 🟢 Non-comedogenic, 100% Malassezia Safe</div>
+                  <div><strong>Where to Buy:</strong> PharmEasy, Apollo, Nykaa, Amazon</div>
+                </div>
+              </div>
             </div>
           </div>
 
           <!-- 2. Bioderma Sensibio -->
           <div class="product-card">
-            <div class="prod-header">
-              <div class="prod-name">2. Bioderma Sensibio H2O (Pink Cap)</div>
-              <div class="prod-price">₹495 for 100ml | ₹990 for 250ml</div>
-            </div>
-            <span class="prod-badge">Best for Peeling Skin on Retinoids & Adapalene</span>
-            <p>
-              If your acne treatment includes adapalene, tretinoin, or benzoyl peroxide, your skin barrier is likely fragile, peeling, and quick to sting. Bioderma Sensibio contains zero fragrance, zero alcohol, and uses soothing cucumber fruit extract to calm irritation. It is gentle enough for eczema and rosacea-prone skin while effectively lifting water-resistant sunscreen.
-            </p>
-            <div class="prod-details">
-              <div><strong>Texture:</strong> Feather-light pure water feel</div>
-              <div><strong>Key Ingredients:</strong> PEG-6 Caprylate, Cucumber Extract, Rhamnose</div>
-              <div><strong>Safety Rating:</strong> 🟢 Hypoallergenic, Zero Fragrance</div>
-              <div><strong>Where to Buy:</strong> PharmEasy, Tata 1mg, Nykaa</div>
+            <div class="prod-card-inner">
+              <div class="prod-img-wrap">
+                <picture>
+                  <source srcset="/acne/best-micellar-water-for-acne-prone-skin-india/images/prod-bioderma-sensibio-h2o.webp" type="image/webp">
+                  <img loading="lazy" decoding="async" src="/acne/best-micellar-water-for-acne-prone-skin-india/images/prod-bioderma-sensibio-h2o.jpg" alt="Bioderma Sensibio H2O Micellar Water 250ml pink cap bottle" width="140" height="140">
+                </picture>
+              </div>
+              <div>
+                <div class="prod-header">
+                  <div class="prod-name">2. Bioderma Sensibio H2O (Pink Cap)</div>
+                  <div class="prod-price">₹495 for 100ml | ₹990 for 250ml</div>
+                </div>
+                <span class="prod-badge">Best for Peeling Skin on Retinoids & Adapalene</span>
+                <p>
+                  If your acne treatment includes adapalene, tretinoin, or benzoyl peroxide, your skin barrier is likely fragile, peeling, and quick to sting. Bioderma Sensibio contains zero fragrance, zero alcohol, and uses soothing cucumber fruit extract to calm irritation. It is gentle enough for eczema and rosacea-prone skin while effectively lifting water-resistant sunscreen.
+                </p>
+                <div class="prod-details">
+                  <div><strong>Texture:</strong> Feather-light pure water feel</div>
+                  <div><strong>Key Ingredients:</strong> PEG-6 Caprylate, Cucumber Extract, Rhamnose</div>
+                  <div><strong>Safety Rating:</strong> 🟢 Hypoallergenic, Zero Fragrance</div>
+                  <div><strong>Where to Buy:</strong> PharmEasy, Tata 1mg, Nykaa</div>
+                </div>
+              </div>
             </div>
           </div>
 
           <!-- 3. Simple Kind to Skin -->
           <div class="product-card">
-            <div class="prod-header">
-              <div class="prod-name">3. Simple Kind to Skin Micellar Cleansing Water</div>
-              <div class="prod-price">₹375 for 200ml | ₹499 for 400ml</div>
-            </div>
-            <span class="prod-badge">Best Affordable High-Volume Daily Choice</span>
-            <p>
-              Simple delivers an outstanding minimalist formula at a fraction of the cost of French pharmacy brands. Formulated with triple-purified water, niacinamide (vitamin B3) to soothe redness, panthenol (pro-vitamin B5) to hydrate, and zero artificial perfumes or colorants. It leaves skin calm and clean without any sticky residue.
-            </p>
-            <div class="prod-details">
-              <div><strong>Texture:</strong> Completely clear, refreshing liquid</div>
-              <div><strong>Key Ingredients:</strong> Niacinamide, Panthenol, Chamomile Extract</div>
-              <div><strong>Safety Rating:</strong> 🟢 Non-comedogenic, 100% Malassezia Safe</div>
-              <div><strong>Where to Buy:</strong> Nykaa, Blinkit, Amazon, Local Supermarkets</div>
+            <div class="prod-card-inner">
+              <div class="prod-img-wrap">
+                <picture>
+                  <source srcset="/acne/best-micellar-water-for-acne-prone-skin-india/images/prod-simple-micellar-water.webp" type="image/webp">
+                  <img loading="lazy" decoding="async" src="/acne/best-micellar-water-for-acne-prone-skin-india/images/prod-simple-micellar-water.jpg" alt="Simple Kind to Skin Micellar Cleansing Water 200ml bottle" width="140" height="140">
+                </picture>
+              </div>
+              <div>
+                <div class="prod-header">
+                  <div class="prod-name">3. Simple Kind to Skin Micellar Cleansing Water</div>
+                  <div class="prod-price">₹375 for 200ml | ₹499 for 400ml</div>
+                </div>
+                <span class="prod-badge">Best Affordable High-Volume Daily Choice</span>
+                <p>
+                  Simple delivers an outstanding minimalist formula at a fraction of the cost of French pharmacy brands. Formulated with triple-purified water, niacinamide (vitamin B3) to soothe redness, panthenol (pro-vitamin B5) to hydrate, and zero artificial perfumes or colorants. It leaves skin calm and clean without any sticky residue.
+                </p>
+                <div class="prod-details">
+                  <div><strong>Texture:</strong> Completely clear, refreshing liquid</div>
+                  <div><strong>Key Ingredients:</strong> Niacinamide, Panthenol, Chamomile Extract</div>
+                  <div><strong>Safety Rating:</strong> 🟢 Non-comedogenic, 100% Malassezia Safe</div>
+                  <div><strong>Where to Buy:</strong> Nykaa, Blinkit, Amazon, Local Supermarkets</div>
+                </div>
+              </div>
             </div>
           </div>
 
           <!-- 4. Garnier Pink -->
           <div class="product-card">
-            <div class="prod-header">
-              <div class="prod-name">4. Garnier Skin Naturals Micellar Water (Pink Cap)</div>
-              <div class="prod-price">₹249 for 125ml | ₹399 for 400ml</div>
-            </div>
-            <span class="prod-badge">Most Accessible Drugstore Staple (Mandatory Rinse)</span>
-            <p>
-              Found in nearly every corner pharmacy in India, this pink-cap formula is fragrance-free and uses Poloxamer 184 as its micellar cleansing agent. It effectively lifts surface dust and sunscreen. However, Poloxamer 184 can leave a faint film on acne-prone skin if not washed off, so a thorough water splash or second cleanser is strictly required.
-            </p>
-            <div class="prod-details">
-              <div><strong>Texture:</strong> Crisp aqueous solution</div>
-              <div><strong>Key Ingredients:</strong> Poloxamer 184, Glycerin, Disodium EDTA</div>
-              <div><strong>Safety Rating:</strong> 🟡 Safe only with mandatory water rinse</div>
-              <div><strong>Where to Buy:</strong> Any pharmacy, Zepto, Blinkit, Nykaa</div>
+            <div class="prod-card-inner">
+              <div class="prod-img-wrap">
+                <picture>
+                  <source srcset="/acne/best-micellar-water-for-acne-prone-skin-india/images/prod-garnier-pink-micellar.webp" type="image/webp">
+                  <img loading="lazy" decoding="async" src="/acne/best-micellar-water-for-acne-prone-skin-india/images/prod-garnier-pink-micellar.jpg" alt="Garnier Skin Naturals Micellar Cleansing Water Pink Cap bottle" width="140" height="140">
+                </picture>
+              </div>
+              <div>
+                <div class="prod-header">
+                  <div class="prod-name">4. Garnier Skin Naturals Micellar Water (Pink Cap)</div>
+                  <div class="prod-price">₹249 for 125ml | ₹399 for 400ml</div>
+                </div>
+                <span class="prod-badge">Most Accessible Drugstore Staple (Mandatory Rinse)</span>
+                <p>
+                  Found in nearly every corner pharmacy in India, this pink-cap formula is fragrance-free and uses Poloxamer 184 as its micellar cleansing agent. It effectively lifts surface dust and sunscreen. However, Poloxamer 184 can leave a faint film on acne-prone skin if not washed off, so a thorough water splash or second cleanser is strictly required.
+                </p>
+                <div class="prod-details">
+                  <div><strong>Texture:</strong> Crisp aqueous solution</div>
+                  <div><strong>Key Ingredients:</strong> Poloxamer 184, Glycerin, Disodium EDTA</div>
+                  <div><strong>Safety Rating:</strong> 🟡 Safe only with mandatory water rinse</div>
+                  <div><strong>Where to Buy:</strong> Any pharmacy, Zepto, Blinkit, Nykaa</div>
+                </div>
+              </div>
             </div>
           </div>
 
           <!-- 5. Garnier Pure Active Salicylic -->
           <div class="product-card">
-            <div class="prod-header">
-              <div class="prod-name">5. Garnier Pure Active Salicylic Acid Micellar Water</div>
-              <div class="prod-price">₹349 for 125ml</div>
-            </div>
-            <span class="prod-badge">Best for Blackhead-Prone T-Zones</span>
-            <p>
-              Combining gentle micellar cleansing with a low concentration of salicylic acid (BHA) and vitamin C glucoside. It helps loosen dead skin cells in the pores around your nose, forehead, and chin while lifting excess oil. Ideal for oily combination skin struggling with tiny congested bumps.
-            </p>
-            <div class="prod-details">
-              <div><strong>Texture:</strong> Slightly slip-rich water</div>
-              <div><strong>Key Ingredients:</strong> Salicylic Acid, Ascorbyl Glucoside, Poloxamer 184</div>
-              <div><strong>Safety Rating:</strong> 🟢 Great for congestion, rinse thoroughly</div>
-              <div><strong>Where to Buy:</strong> Nykaa, Amazon, Flipkart</div>
+            <div class="prod-card-inner">
+              <div class="prod-img-wrap">
+                <picture>
+                  <source srcset="/acne/best-micellar-water-for-acne-prone-skin-india/images/prod-garnier-salicylic-micellar.webp" type="image/webp">
+                  <img loading="lazy" decoding="async" src="/acne/best-micellar-water-for-acne-prone-skin-india/images/prod-garnier-salicylic-micellar.jpg" alt="Garnier Salicylic Acid Micellar Cleansing Water bottle" width="140" height="140">
+                </picture>
+              </div>
+              <div>
+                <div class="prod-header">
+                  <div class="prod-name">5. Garnier Pure Active Salicylic Acid Micellar Water</div>
+                  <div class="prod-price">₹349 for 125ml</div>
+                </div>
+                <span class="prod-badge">Best for Blackhead-Prone T-Zones</span>
+                <p>
+                  Combining gentle micellar cleansing with a low concentration of salicylic acid (BHA) and vitamin C glucoside. It helps loosen dead skin cells in the pores around your nose, forehead, and chin while lifting excess oil. Ideal for oily combination skin struggling with tiny congested bumps.
+                </p>
+                <div class="prod-details">
+                  <div><strong>Texture:</strong> Slightly slip-rich water</div>
+                  <div><strong>Key Ingredients:</strong> Salicylic Acid, Ascorbyl Glucoside, Poloxamer 184</div>
+                  <div><strong>Safety Rating:</strong> 🟢 Great for congestion, rinse thoroughly</div>
+                  <div><strong>Where to Buy:</strong> Nykaa, Amazon, Flipkart</div>
+                </div>
+              </div>
             </div>
           </div>
 
           <!-- 6. Minimalist Aquaporin 01% -->
           <div class="product-card">
-            <div class="prod-header">
-              <div class="prod-name">6. Minimalist Aquaporin 01% Booster Cleanser</div>
-              <div class="prod-price">₹299 for 100ml</div>
-            </div>
-            <span class="prod-badge">Best Barrier-Hydrating Alternative</span>
-            <p>
-              A homegrown Indian alternative utilizing mild plant glucosides and aquaporin-stimulating glyceryl glucoside. Designed specifically to preserve skin hydration during the cleansing step, it works well as a gentle morning cleanse or evening first-step cleanse for acne patients with peeling, sensitive barriers.
-            </p>
-            <div class="prod-details">
-              <div><strong>Texture:</strong> Silky hydrating water-gel</div>
-              <div><strong>Key Ingredients:</strong> Glyceryl Glucoside, Betaine, Wheat Amino Acids</div>
-              <div><strong>Safety Rating:</strong> 🟢 Fragrance-free, barrier-supportive</div>
-              <div><strong>Where to Buy:</strong> Minimalist Official, Nykaa, Amazon</div>
+            <div class="prod-card-inner">
+              <div class="prod-img-wrap">
+                <picture>
+                  <source srcset="/acne/best-micellar-water-for-acne-prone-skin-india/images/prod-minimalist-aquaporin.webp" type="image/webp">
+                  <img loading="lazy" decoding="async" src="/acne/best-micellar-water-for-acne-prone-skin-india/images/prod-minimalist-aquaporin.jpg" alt="Minimalist Aquaporin Booster Cleanser 100ml bottle" width="140" height="140">
+                </picture>
+              </div>
+              <div>
+                <div class="prod-header">
+                  <div class="prod-name">6. Minimalist Aquaporin 01% Booster Cleanser</div>
+                  <div class="prod-price">₹299 for 100ml</div>
+                </div>
+                <span class="prod-badge">Best Barrier-Hydrating Alternative</span>
+                <p>
+                  A homegrown Indian alternative utilizing mild plant glucosides and aquaporin-stimulating glyceryl glucoside. Designed specifically to preserve skin hydration during the cleansing step, it works well as a gentle morning cleanse or evening first-step cleanse for acne patients with peeling, sensitive barriers.
+                </p>
+                <div class="prod-details">
+                  <div><strong>Texture:</strong> Silky hydrating water-gel</div>
+                  <div><strong>Key Ingredients:</strong> Glyceryl Glucoside, Betaine, Wheat Amino Acids</div>
+                  <div><strong>Safety Rating:</strong> 🟢 Fragrance-free, barrier-supportive</div>
+                  <div><strong>Where to Buy:</strong> Minimalist Official, Nykaa, Amazon</div>
+                </div>
+              </div>
             </div>
           </div>
 
           <!-- 7. La Roche-Posay Effaclar -->
           <div class="product-card">
-            <div class="prod-header">
-              <div class="prod-name">7. La Roche-Posay Effaclar Micellar Water Ultra</div>
-              <div class="prod-price">₹1,450 for 200ml</div>
-            </div>
-            <span class="prod-badge">Premium Pharmacy Pick for Hormonal Acne</span>
-            <p>
-              Formulated with selenium-rich French thermal spring water and zinc PCA. Zinc PCA regulates sebum excretion while calming the redness associated with angry, swollen hormonal blemishes along the chin and jawline. While more expensive than domestic alternatives, its soothing profile is exceptional.
-            </p>
-            <div class="prod-details">
-              <div><strong>Texture:</strong> Crisp, purifying thermal water</div>
-              <div><strong>Key Ingredients:</strong> Zinc PCA, Thermal Spring Water, Poloxamer 188</div>
-              <div><strong>Safety Rating:</strong> 🟢 Non-comedogenic, soap-free</div>
-              <div><strong>Where to Buy:</strong> International beauty importers, Tata 1mg</div>
+            <div class="prod-card-inner">
+              <div class="prod-img-wrap">
+                <picture>
+                  <source srcset="/acne/best-micellar-water-for-acne-prone-skin-india/images/prod-lrp-effaclar-micellar.webp" type="image/webp">
+                  <img loading="lazy" decoding="async" src="/acne/best-micellar-water-for-acne-prone-skin-india/images/prod-lrp-effaclar-micellar.jpg" alt="La Roche-Posay Effaclar Micellar Water Ultra blue bottle" width="140" height="140">
+                </picture>
+              </div>
+              <div>
+                <div class="prod-header">
+                  <div class="prod-name">7. La Roche-Posay Effaclar Micellar Water Ultra</div>
+                  <div class="prod-price">₹1,450 for 200ml</div>
+                </div>
+                <span class="prod-badge">Premium Pharmacy Pick for Hormonal Acne</span>
+                <p>
+                  Formulated with selenium-rich French thermal spring water and zinc PCA. Zinc PCA regulates sebum excretion while calming the redness associated with angry, swollen hormonal blemishes along the chin and jawline. While more expensive than domestic alternatives, its soothing profile is exceptional.
+                </p>
+                <div class="prod-details">
+                  <div><strong>Texture:</strong> Crisp, purifying thermal water</div>
+                  <div><strong>Key Ingredients:</strong> Zinc PCA, Thermal Spring Water, Poloxamer 188</div>
+                  <div><strong>Safety Rating:</strong> 🟢 Non-comedogenic, soap-free</div>
+                  <div><strong>Where to Buy:</strong> International beauty importers, Tata 1mg</div>
+                </div>
+              </div>
             </div>
           </div>
 
